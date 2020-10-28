@@ -63,14 +63,14 @@ The [UFS-Weather-Model] uses a CMake build environment which parallels well with
 * Branches under the authoritative repositories are protected.
 
 ## First step
-All development on the [UFS-Weather-Model] repository **MUST** have a GitHub [Issue] created. This allows the code managers and the community to discuss the importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
+All development on the [UFS-Weather-Model] repository **MUST** have a corresponding GitHub [Issue] created. This allows the code managers and the community to discuss the proposed development importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
 
 ## Obtaining code (Using [UFS-Weather-Model] repository as an example)
 ### Before you start:
 *If you do not have a GitHub account, please get one at github.org. EMC staff can also refer to Kate Friedman’s document: “EMC GitHub Transition”:
   * [Set up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
   * [Get added to the NOAA-EMC org people list](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.8w6uqmrbvpyg)
-
+  * [GitHub at EMC](https://docs.google.com/presentation/d/16XIq0mniV1JjhrxGQ2E00mFpnzd_w9CUnpaY4_Ogi2E/edit#slide=id.p)
 ### Forking the authoritative repository
   * A fork is a copy of a repository. You manage your own fork.
   * Forks let you make changes to a project without affecting the original repository.
