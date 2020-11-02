@@ -175,6 +175,7 @@ Once all of your commits have been completed and you've passed all the regressio
     ```shell
     git remote add upstream https://github.com/ufs-community/ufs-weather-model
     ```
+   Upstream remote may be used to sync your feature branch with the latest develop/master branch in official repository
 1. Last you should check again to make sure your remotes look like above.
     
 ### Pushing Changes
