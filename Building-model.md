@@ -1,12 +1,18 @@
 This page is under construction
 ## build.sh
+- File location is `ufs-weather-model`
 - Simple wrapper that calls CMake build system
 
+## How to build using build.sh
+-
+
 ## compile.sh
-- Simple wrapper that calls build.sh
+- File location is `ufs-weather-model/tests`
+- Sets up environment variables and calls build.sh
 - Used by ufs-weather-model/tests/rt.sh
 
-## Specify build options
+## How to feed build options to compile.sh
+- For examples, see the second column of rows that start with `COMPILE` in `ufs-weather-model/tests/rt.conf`
 - Specify components to build, e.g.,
   - `S2S=Y` (include MOM6, CICE, CMEPS)
   - `WW3=Y`
