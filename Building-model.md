@@ -8,14 +8,12 @@ This page is under construction
 
 ## Specify build options
 - Specify components to build, e.g.,
-  - `MOM6=Y`
-  - `CICE=Y`
+  - `S2S=Y` (include MOM6, CICE, CMEPS)
   - `WW3=Y`
-  - `CMEPS=Y`
-- Build with CCPP, e.g.,
+- Specify CCPP suite name, e.g.,
+  - `CCPP=Y SUITES=FV3_GFS_2017`
   - `CCPP=Y SUITES=FV3_GFS_2017_coupled`
-  - `CCPP=Y SUITES=FV3_GFS_v15p2_coupled`
 - Build in debug mode
   - `DEBUG=Y`
 - Putting everything together, e.g.,
-  - `CCPP=Y SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled MOM6=Y CICE=Y WW3=Y CMEPS=Y`
+  - `CCPP=Y SUITES=FV3_GFS_2017_coupled S2S=Y WW3=Y`
