@@ -231,28 +231,62 @@ Once all of your commits have been completed and you've passed all the regressio
     ```
     * NOTE: Make sure you choose the remote of origin as that is where your personal fork of the authoritative repository is.
     * NOTE: Make sure to match the branch name you created earlier (i.e. feature/newfeaturename).
+### Creating GitHub Issues for UFS
+* All the development work needs to have an issue associated with it.
+* Two categories:
+    * Please full up all the information in  the issue template
+    * Bug report 
+        * Please detailed description and explain why it is a bug
+        * List all the steps to reproduce the case
+        * If a solution is provided, please show some results (plots etc) and create a branch to show the code changes 
+    * Feature request:
+        * Please provide a clear and concise description of the feature
+        * Please indicate the benefits of the new feature and make suggestions on who may work on it
+* NO emails!
+* Please provide further information if requested. Issues will be closed if no response for three months
+
+
 ### [Pull Requests](../pulls)
 A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the develop branch in the official repository. Users need to make a [PR] for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make [PR] to each repository up to the [UFS-Weather-Model] application repository   
 
-#### Before making a [PR]
-* Make sure that an [Issue] has been created.
-* The users feature branch should be merged with the corresponding branch in the authoritative repository with all of the conflicts resolved.
+#### Before making a UFS [PR]
+* Create an issue which will be resolved by the PR. This is mandatory.
+* All interactions with code managers regarding the PR must occur on Github. This is mandatory.
+* The user's feature branch must be up-to-date with the the corresponding branch in the authoritative repository with all of the conflicts resolved. This is mandatory.
 * Regression test needs to be passed on all of the supported platforms.
-    * Code manager(s) will run the regression test on the required platforms that users don’t have access to.
-       *If a user needs a test run on a system they do not have access to, then please note this in a draft PR. Once all tests pass, then the PR may be submitted for review.
+    * Code manager(s) will run the regression test on the required platforms that users don’t have access to. 
+    * If a user needs a test run on a system they do not have access to, then please note this in the PR. 
+* It is strongly encouraged that developers create a new regression test for any feature added and test with utest for reproducibility besides running regression test 
 
 #### Creating a [PR]
-1. Go to the your_github_account repository, choose your branch, then click on “new pull request”.
-1. In the next page, choose base repository and base branch. By default, [PR]'s are based on the parent repository default branch.
-1. Provide a Title
-1. Fill out the template provided
-1. Click on “Create Pull Request” button.
+* Go to the your_github_account repository, choose your branch, then click on “new pull request”.
+* In the next page, choose base repository and base branch. By default, PR's are based on the parent repository default branch, click “create pull request”.
+* Provide a Title. If the PR is for production or release branch, put the production or release branch at the beginning of the title. E.g. “Release/public-v2: update build script.”
+* Fill out the template
+* Click on “Create Pull Request” or “Create Draft Pull Request” button.
+
+#### PR Labeling
+Labeling helps the code managers manage the commit queue. 
+* Baseline impact : Labels of "no change" or "change"
+* Category: “bug”, “feature”, “documentation”
+* Status: Label of "draft", "ready for review", "ready for commit"
+    * Draft : draft PR serves as notice that the PR will be ready within ~10 days. It allows the code managers to start planning the commit sequence for all upcoming PRs.  It is the responsibility of the PR author to continue to merge all commits made to develop while in Draft. It is suggested to add ‘skip-ci” in commit message to skip CI test for draft PR
+    * Ready for review : The PR is open and is considered complete by the author. It is current with the develop branch for all components which are not specifically relevant to the PR. Review may lead to additional changes therefore baselines tests have not yet been run.
+    * Ready for commit : The PR is has been reviewed and changes, if needed, have been made and committed. Baselines are ready to be run.
+
 
 #### Code review
-Reviews allow collaborators to comment on the changes proposed in [PR]'s, approve the changes, or request further changes before the [PR] is merged.
-* Code managers will add reviewers.
-* At least one reviewer with write permission needs to give approval before the code can be committed.
+* Reviews allow collaborators to comment on the changes proposed in pull requests, approve the changes, or request further changes before the pull request is merged.
 * Anyone with read access can review and comment on the changes it proposes.
+* Developers are expected to address the comments made by the reviewers. 
+* Reviewers are expected to review the code promptly so that the commit will not be delayed. 
+
+#### Code Commit
+* After the code changes are reviewed and approved by at least one code reviewer, code code can be merged.
+* It is recommended that code managers also review and approve the code changes before the code is merged to the develop branch.
+* A commit queue is available at: 
+    * https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue
+* Developers will be contacted by the code managers when it is their turn to commit the code.
 
 ## Specifics for NOAA staff
 ### [Setting up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
@@ -264,6 +298,9 @@ Reviews allow collaborators to comment on the changes proposed in [PR]'s, approv
 
 ## Questions/suggestions
 Please create an [Issue] if you have any questions/suggestions.
+
+## Documentation
+[ReadTheDocs](https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0/InputsOutputs.html#model-configuration-files)
 
 <!--- URL SHORTCUTS/LINKS HERE --->
 [UFS-Weather-Model]: https://github.com/ufs-community/ufs-weather-model
