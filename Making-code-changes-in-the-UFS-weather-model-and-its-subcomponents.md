@@ -1,5 +1,42 @@
 # [UFS-Weather-Model] Code Development
 
+
+## TABLE OF CONTENTS
+* [Intro](#intro)
+    * [Build Scructure and Submodules](#build-structure-and-submodules)
+        * [UFS Repository Structure](#ufs-repository-structure)
+        * [UFS Submodules](ufs-submodules)
+        * [Notes](#notes)
+* [First step](#first-step)
+* [Setting up for development](#setting-up-for-development)
+    * [Before you start](#before-you-start)
+    * [Why use a fork?](#why-use-a-fork?)
+    * [Fork and Clone](#fork-and-clone)
+    * [Checkout and update](#checkout-and-update)
+    * [Creating branch and committing](#creating-branch-and-committing)
+* [Building with CMake](#building-with-cmake)
+    * [Why CMake?](#why-cmake?)
+    * [UFS CMake Structure](#ufs-cmake-structure)
+    * [Building UFS with CMake](#building-ufs-with-cmake)
+    * [Adding a New Subcomponent](#adding-a-new-subcomponent)
+* [Developing in subcomponents](#developing-in-subcomponents)
+    * [Bringing in your changes](#bringing-in-your-changes)
+* [Regression Testing](#regression-testing)
+* [Pushing code and PR's](#pushing-code-and-pr's)
+    * [Setting up remotes](#setting-up-remotes)
+    * [Pushing Changes](#pushing-changes)
+    * [Creating GitHub Issues for UFS](#creating-github-issues-for-ufs)
+    * [Pull Requests](#pull-requests)
+        * [Before making a UFS PR](#before-making-a-ufs-pr)
+        * [Creating a PR](creating-a-pr)
+        * [PR Labeling](#pr-labeling)
+        * [Code review](#code-review)
+        * [Code Commit](#code-commit)
+* [Specifics for NOAA staff](#specifics-for-noaa-staff)
+    * [Setting up a Github account](#setting-up-a-github-account)
+* [Questions/suggestions](#questions/suggestions)
+* [Documentation](#documentation)
+
 ## Introduction
 The development process for the [UFS-Weather-Model] has been structured to make the best use of the tools git/github provides for code development. Here is a brief summary of what's included in this page:
 
@@ -28,7 +65,7 @@ The development process for the [UFS-Weather-Model] has been structured to make 
 ## Intro
 ### Build structure and submodules
 The [UFS-Weather-Model] uses a CMake build environment which parallels well with the hierarchical code structure used in the repository.
-#### [UFS-Weather-Model] Repository Structure:
+#### UFS Repository Structure
 * Model build files:
     * CMakeLists.txt -- Top level build instructions for CMake.
     * cmake/ -- Files used by CMake in building [UFS-Weather-Model].
@@ -39,7 +76,7 @@ The [UFS-Weather-Model] uses a CMake build environment which parallels well with
     * tests/* -- Regression testing files.
 * GIT specific files:
     * .gitmodules -- Defines the submodules needed for proper build of [UFS-Weather-Model].
-#### **[UFS-Weather-Model] Submodules**
+#### UFS Submodules
 * [DATM](/NOAA-EMC/NEMSdatm)
 * [FMS](/NOAA-GFDL/FMS)
 * [NEMS](/NOAA-EMC/NEMS)
@@ -65,10 +102,10 @@ The [UFS-Weather-Model] uses a CMake build environment which parallels well with
 ## First step
 All development on the [UFS-Weather-Model] repository **MUST** have a corresponding GitHub [Issue] created. This allows the code managers and the community to discuss the proposed development importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
 
-## Setting up for development (Using [UFS-Weather-Model] repository as an example)
-### Before you start:
+## Setting up for development
+### Before you start
 * Setup a GitHub Account. Go to https://github.com and create an account. [EMC Staff](#setting-up-a-github-account)
-### Why use  a fork?
+### Why use a fork?
 * A fork is a copy of an original repository on your GitHub account. You manage your own fork.
 * Forks let you make changes to a project without affecting the original repository.
 * You can fetch updates from the original repository.
@@ -146,7 +183,7 @@ All development on the [UFS-Weather-Model] repository **MUST** have a correspond
     CMAKE_FLAGS="-DS2S=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v15p2_coupled" ./build.sh
     ```
 *If you edit source code files, just run the same command again. CMake does not need to be cleaned (as much).
-### Adding a New Subcomponent (\<component\>-interface)
+### Adding a New Subcomponent
 * Gather list of files (\<component\>_files.cmake)
     * Keep file chunks separated if they need different compile flags/definitions
 * Create CmakeLists.txt
@@ -157,7 +194,7 @@ All development on the [UFS-Weather-Model] repository **MUST** have a correspond
 
 ## Developing in subcomponents
 While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented above. The steps that follow pertain to what needs to be done inside your forked [UFS-Weather-Model] repository to bring in the changes you have made to subcomponents.
-### Bringing in your changes from subcomponents
+### Bringing in your changes
 * If you haven't cloned your fork yet using `git clone`:
     * On your fork in GitHub edit your .gitmodules file.
     * If you made changes in fv3atm that you want to bring in to test in [UFS-Weather-Model] you would edit:
@@ -202,7 +239,7 @@ While developing in subcomponents, the process of forking into your account, clo
     * NOTE: This example is for those that are using the GNU compiler. 
 * For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.
 
-## Pushing code and [PR]'s 
+## Pushing code and PR's 
 Once all of your commits have been completed and you've passed all the regression tests (if applicable) you will need to push those changes to your fork on GitHub inside the branch you created
 
 ### Setting up remotes
@@ -246,10 +283,10 @@ Once all of your commits have been completed and you've passed all the regressio
 * Please provide further information if requested. Issues will be closed if no response for three months
 
 
-### [Pull Requests](../pulls)
+### Pull Requests
 A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the develop branch in the official repository. Users need to make a [PR] for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make [PR] to each repository up to the [UFS-Weather-Model] application repository   
 
-#### Before making a UFS [PR]
+#### Before making a UFS PR
 * Create an issue which will be resolved by the PR. This is mandatory.
 * All interactions with code managers regarding the PR must occur on Github. This is mandatory.
 * The user's feature branch must be up-to-date with the the corresponding branch in the authoritative repository with all of the conflicts resolved. This is mandatory.
@@ -258,7 +295,7 @@ A [PR] tells the code managers that your code changes from your feature branch a
     * If a user needs a test run on a system they do not have access to, then please note this in the PR. 
 * It is strongly encouraged that developers create a new regression test for any feature added and test with utest for reproducibility besides running regression test 
 
-#### Creating a [PR]
+#### Creating a PR
 * Go to the your_github_account repository, choose your branch, then click on “new pull request”.
 * In the next page, choose base repository and base branch. By default, PR's are based on the parent repository default branch, click “create pull request”.
 * Provide a Title. If the PR is for production or release branch, put the production or release branch at the beginning of the title. E.g. “Release/public-v2: update build script.”
@@ -289,7 +326,8 @@ Labeling helps the code managers manage the commit queue.
 * Developers will be contacted by the code managers when it is their turn to commit the code.
 
 ## Specifics for NOAA staff
-### [Setting up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
+### Setting up a Github account
+* [Setting up a Github account](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.t3ggfsy5fsm5)
 * EMC staff can also refer to Kate Friedman’s document: [EMC GitHub Transition](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.pm01yasqs65f)
     * EMC Staff can use their personal GitHub account
     * Suggested 
