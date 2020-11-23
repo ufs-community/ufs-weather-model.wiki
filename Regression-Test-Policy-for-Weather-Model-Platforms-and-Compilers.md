@@ -9,9 +9,8 @@ Tier 1 platforms and compilers have been identified and the policy is partially 
 | NOAA **WCOSS Dell P3** with default Intel 18 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA **WCOSS Cray** with default Intel 16 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hera** with default Intel 18 software stack| EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Gaea** with default Intel 16 software stack (bcs of WCOSS Cray Intel 16) | EMC (or GFDL?)| ECM-PROD tests (rt.conf) | In progress |
-| NOAA RDHPC **Gaea** with default Intel18 software stack | EMC (or GFDL?) | EMC-PROD tests (rt.conf) | In progress |
-| NOAA RDHPC **Jet** with default Intel 18 software stack | EMC (or DTC?) | EMC-PROD tests (rt.conf) | In progress |
+| NOAA RDHPC **Gaea** with default Intel18 software stack | DTC | EMC-PROD tests (rt.conf) | In progress |
+| NOAA RDHPC **Jet** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | In progress |
 
 # Tier-2 platforms
 
