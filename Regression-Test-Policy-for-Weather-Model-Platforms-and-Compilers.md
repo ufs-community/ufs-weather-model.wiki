@@ -7,8 +7,9 @@ Tier 1 platforms and compilers have been identified and the policy is partially 
 | Platform  | Responsibility for tests | Test coverage | Status |
 | ----------| ------------------------ | ------------- | ------ |
 | NOAA **WCOSS Dell P3** with default Intel 18 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA **WCOSS Cray** with default Intel 16 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA **WCOSS Cray** with default Intel 18 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hera** with default Intel 18 software stack| EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Hera** with GNU 9.1.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 | NOAA RDHPC **Gaea** with default Intel18 software stack | DTC | EMC-PROD tests (rt.conf) | In progress |
 | NOAA RDHPC **Jet** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | In progress |
 | Orion (Mississippi) with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
@@ -19,13 +20,12 @@ Tier 2 platforms and compilers have been identified but the Tier 2 policy has no
 
 | Platform  | Responsibility for tests | Test coverage | Status |
 | ----------| ------------------------ | ------------- | ------ |
-| NCAR CISL Cheyenne with Intel19/SGI MPI software stack | DTC (proposed) | GMTB-DEV tests (rt_gmtb.conf) | In progress |
-| NCAR CISL Cheyenne with GNU 8.3.0 | DTC| GMTB-DEV tests (rt_gmtb.conf) | Implemented |
-| NOAA RDHPCS Hera with GNU 9.1.0 software stack | TBD | GMTB-DEV tests (rt_gmtb.conf) | In progress |
+| NCAR CISL Cheyenne with Intel19/SGI MPI software stack | DTC | EMC-PROD tests (rt.conf) | Implemented |
+| NCAR CISL Cheyenne with GNU 9.1.0/SGI MPI software stack  | DTC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 | Linux platforms with GNU 9.1.0 compiler and MPICH 3.3.1 MPI library (cloud platforms?) | TBD | TBD | In progress |
-| Linux platforms with Intel 19 compiler and MVAPICH2 2.3.2 MPI library (cloud platforms?) | TBD | GMTB-DEV tests (rt_gmtb.conf) | In progress |
-| macOS platforms with LLVM clang 8.0.1 + GNU gfortran 8.3.0 compiler and mpich 3.3.1 MPI library | DTC (proposed) | TBD | In progress |
-| macOS platforms with GNU gcc+gfortran 8.3.0 and mpich 3.3.1 MPI library | DTC (proposed) | TBD  | In progress |
+| Linux platforms with Intel 19 compiler and MVAPICH2 2.3.2 MPI library (cloud platforms?) | TBD | TBD | In progress |
+| macOS platforms with LLVM clang 9.x.y + GNU gfortran 9.m.n compiler and mpich 3.r.s MPI library | TBD | TBD | In progress |
+| macOS platforms with GNU gcc+gfortran 9.x.y and mpich 3.r.s MPI library | TBD | TBD  | In progress |
 
 # Tier-3 platforms
 
