@@ -12,7 +12,7 @@ Tier 1 platforms and compilers have been identified and the policy is partially 
 | NOAA RDHPC **Hera** with GNU 9.1.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 | NOAA RDHPC **Gaea** with default Intel18 software stack | DTC | EMC-PROD tests (rt.conf) | In progress |
 | NOAA RDHPC **Jet** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | In progress |
-| Orion (Mississippi) with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
+| MSU **Orion** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
 
 # Tier-2 platforms
 
