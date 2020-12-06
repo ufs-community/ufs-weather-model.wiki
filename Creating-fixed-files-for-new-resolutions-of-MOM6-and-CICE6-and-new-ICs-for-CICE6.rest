@@ -3,7 +3,7 @@
 
 In UFS, MOM6 and CICE6 always have the same grid, so implementing a new resolution requires the generation of both CICE6 and MOM6 files. In general, three steps are required implement a new resolution for the MOM6 and CICE components of ufs-weather-model. 
 
-Note: While the repo and files are referred to here as CICE5, they also apply to CICE6.
+**Note: While the repo and files are referred to here as CICE5, they also apply to CICE6.**
 
 1. Using the MOM6 supergrid file for the desired grid, create the CICE6 grid files and a file containing a complete description of the MOM6 tripole grid at the desired resolution.
 
