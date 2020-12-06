@@ -12,8 +12,7 @@ Step 1. Create the SCRIP files containing the land mask
 
 To generate the mapped ocean mask, the file ``Ct.mxnew_SCRIP_land.nc`` must be available. This file may have already been created when an 
 icemesh file for the desired resolution was generated 
-([[Step 2.2 |https://github.com/DeniseWorthen/ufs-weather-model/wiki/Creating-new-resolutions-for-MOM6-and-CICE6-and-new-ICs-for-CICE6]]). 
-If the icemesh file does not yet exist, create it as documented in the link. For resolution ``mxnew``, this file will be named ``Ct.mxnew_SCRIP_land.nc``
+([[Step 2.2 |https://github.com/ufs-community/ufs-weather-model/wiki/Creating-fixed-files-for-new-resolutions-of-MOM6-and-CICE6-and-new-ICs-for-CICE6]]). If the icemesh file does not yet exist, create it as documented in the link. For resolution ``mxnew``, this file will be named ``Ct.mxnew_SCRIP_land.nc``
 
 ----------------------------------------------------------
 Step 2. Create the conservative mapping weights
