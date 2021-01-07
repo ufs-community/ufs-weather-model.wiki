@@ -1,5 +1,3 @@
-This page is under construction, and as such, the information below is not up-to-date.
-
 ## Prerequisites
 -  NCEPLIBS and third party libraries need to be installed on the new platform
 -  An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files#diff-d5a6f6c488061ae89c0bc5bf95df88ad)
@@ -7,9 +5,7 @@ This page is under construction, and as such, the information below is not up-to
 ## Files to be changed/added
 ### ufs-weather-model
 - `modulefiles/<machine>.<compiler>/fv3`
-- `tests/compile.sh`, if necessary
 - An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files) for `stampede.intel`
-- To compile, `cd tests` followed by `./compile.sh ../FV3 stampede.intel 'MAKE_OPT'`, see [here for details](https://github.com/ufs-community/ufs-s2s-model/wiki/Building-UFS-S2S-model-using-compile.sh-script)
 
 ### CICE
 - `CICE-interface/CICE/configuration/scripts/forapps/ufs/comp_ice.backend.clean`
