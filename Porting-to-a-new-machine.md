@@ -5,9 +5,8 @@ This page is under construction, and as such, the information below is not up-to
 -  An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files#diff-d5a6f6c488061ae89c0bc5bf95df88ad)
  
 ## Files to be changed/added
-### S2S
+### ufs-weather-model
 - `modulefiles/<machine>.<compiler>/fv3`
-- `conf/configure.fv3.<machine>.<compiler>`
 - `tests/compile.sh`, if necessary
 - An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files) for `stampede.intel`
 - To compile, `cd tests` followed by `./compile.sh ../FV3 stampede.intel 'MAKE_OPT'`, see [here for details](https://github.com/ufs-community/ufs-s2s-model/wiki/Building-UFS-S2S-model-using-compile.sh-script)
