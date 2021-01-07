@@ -1,4 +1,6 @@
-NOTE: THIS PAGE IS UNDER CONSTURCTION
+### NOTE: THIS PAGE IS UNDER CONSTRUCTION
+
+**Update 01/06/2021:** On January 6, 2021, the argument `-f` was removed. Adding it will force `rt.sh` to exit immediately. The default for `rt.sh` is to run the full regression tests in `rt.conf` unless `-l xyz.conf` is provided.
 
 ## Shell script-based Regression Test: rt.sh
 - Set of simple shell script files and input files
