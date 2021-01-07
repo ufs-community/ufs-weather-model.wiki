@@ -12,10 +12,6 @@ This page is under construction, and as such, the information below is not up-to
 - An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files) for `stampede.intel`
 - To compile, `cd tests` followed by `./compile.sh ../FV3 stampede.intel 'MAKE_OPT'`, see [here for details](https://github.com/ufs-community/ufs-s2s-model/wiki/Building-UFS-S2S-model-using-compile.sh-script)
 
-### MOM6 (mkmf)
-- `MOM6-interface/mkmf/templates/<machine>-<compiler>.mk`
-- An example can be seen [here](https://github.com/NOAA-EMC/mkmf/pull/10/files) for `stampede-intel`
-
 ### CICE
 - `CICE-interface/CICE/configuration/scripts/forapps/ufs/comp_ice.backend.clean`
 - `CICE-interface/CICE/configuration/scripts/forapps/ufs/comp_ice.backend.libcice`
