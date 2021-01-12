@@ -8,6 +8,8 @@
 
 * ### [Porting to a new Machine](https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/porting-to-a-new-machine)
 
+* ### [Creating fixed files for new resolutions of MOM6 and CICE6 and new ICs for CICE6](https://github.com/ufs-community/ufs-weather-model/wiki/Creating-fixed-files-for-new-resolutions-of-MOM6-and-CICE6-and-new-ICs-for-CICE6)
+
 * ### [Creating new mapped ocean mask files for FV3](https://github.com/ufs-community/ufs-weather-model/wiki/Creating-new-mapped-ocean-mask-files-for-FV3)
 
 Debug mode
