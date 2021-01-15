@@ -10,6 +10,11 @@ This page is under construction
   module use modulefiles/<machine>.<compiler> (i.e. orion.intel, hera.intel, hera.gnu)
   module load fv3 (or fv3_debug)
 ```
+
+* NOTE: On platform GAEA, you must first set up the lmod environment:
+```
+   source /lustre/f2/pdata/esrl/gsd/contrib/lua-5.1.4.9/init/init_lmod.sh
+```
 ### 2) Build command, one line or multi-line
 
    * export before the call to build.sh, for example: 
