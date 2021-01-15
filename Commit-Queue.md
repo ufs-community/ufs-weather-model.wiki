@@ -2,10 +2,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Denise | [#354](https://github.com/ufs-community/ufs-weather-model/pull/354) |1/6 | | |
-| Dom | [#353](https://github.com/ufs-community/ufs-weather-model/pull/353) | 1/7 | | |
-| Dom   | [#337](https://github.com/ufs-community/ufs-weather-model/issues/337) | 1/8 | | |
-| Denise  | [#345](https://github.com/NCAR/ccpp-physics/pull/345) |1/12 | | |
+| Jun/Dustin | [#378](https://github.com/ufs-community/ufs-weather-model/pull/378) |1/19 | | |
+| Valery | [#227](https://github.com/NOAA-EMC/fv3atm/pull/227) | 1/22 | | |
+| Kate   | [#369](https://github.com/ufs-community/ufs-weather-model/issues/369) | 1/25 | | |
+| Mikyung/Jiande  | |1/27 | | |
+| Jun | [#364](https://github.com/ufs-community/ufs-weather-model/pull/364) |1/29| | |
 
 
 
