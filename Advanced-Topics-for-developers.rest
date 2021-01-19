@@ -1,19 +1,19 @@
-* ### [Debug Mode](https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers#Debug-Mode)
+* `Debug Mode <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers#Debug-Mode>`_
 
-* ### [Change number of PEs for subcomponents](https://github.com/ufs-community/ufs-weather-model/wiki/Advance-Topics/changing-the-number-of-pes-for-fv3)
+* `Change number of PEs for subcomponents <https://github.com/ufs-community/ufs-weather-model/wiki/Advance-Topics/changing-the-number-of-pes-for-fv3>`_
 
-* ### [Using the CMEPS mediator to understand the coupling fields](https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/using-the-cmeps-mediator-to-understand-the-coupling-fields-under-construction)
+* `Using the CMEPS mediator to understand the coupling fields <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/using-the-cmeps-mediator-to-understand-the-coupling-fields-under-construction>`_
 
-* ### [Profiling Timing Across Components](https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/profiling-timing-across-components)
+* `Profiling Timing Across Components <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/profiling-timing-across-components>`_
 
-* ### [Porting to a new Machine](https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/porting-to-a-new-machine)
+* `Porting to a new Machine <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/porting-to-a-new-machine>`_
 
-* ### [Creating fixed files for new resolutions of MOM6 and CICE6 and new ICs for CICE6](https://github.com/ufs-community/ufs-weather-model/wiki/Creating-fixed-files-for-new-resolutions-of-MOM6-and-CICE6-and-new-ICs-for-CICE6)
+* `Creating fixed files for new resolutions of MOM6 and CICE6 and new ICs for CICE6 <https://github.com/ufs-community/ufs-weather-model/wiki/Creating-fixed-files-for-new-resolutions-of-MOM6-and-CICE6-and-new-ICs-for-CICE6>`_
 
-* ### [Creating new mapped ocean mask files for FV3](https://github.com/ufs-community/ufs-weather-model/wiki/Creating-new-mapped-ocean-mask-files-for-FV3)
+* `Creating new mapped ocean mask files for FV3 <https://github.com/ufs-community/ufs-weather-model/wiki/Creating-new-mapped-ocean-mask-files-for-FV3>`_
 
 Debug mode
-
+######################################
 
 To compile the coupled model in debug mode, compile using the DEBUG=Y. See ``tests/tests/rt.conf`` for the command syntax. For example,
 
