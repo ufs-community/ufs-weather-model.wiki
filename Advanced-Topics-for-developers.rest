@@ -2,11 +2,11 @@
 
 * `Change number of PEs for FV3 or CICE6 <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers#changing-the-number-of-pes-for-fv3>`_
 
-* `Using the CMEPS mediator to understand the coupling fields <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers/_edit#using-the-cmeps-mediator-to-understand-the-coupling-fields-under-construction>`_
+* `Using the CMEPS mediator to understand the coupling fields <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers/#using-the-cmeps-mediator-to-understand-the-coupling-fields-under-construction>`_
 
-* `Profiling Timing Across Components <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/profiling-timing-across-components>`_
+* `Profiling Timing Across Components <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers/#profiling-timing-across-components>`_ 
 
-* `Porting to a new Machine <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/porting-to-a-new-machine>`_
+* `Porting to a new Machine <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers/#porting-to-a-new-machine>`_
 
 * `Creating fixed files for new resolutions of MOM6 and CICE6 and new ICs for CICE6 <https://github.com/ufs-community/ufs-weather-model/wiki/Creating-fixed-files-for-new-resolutions-of-MOM6-and-CICE6-and-new-ICs-for-CICE6>`_
 
