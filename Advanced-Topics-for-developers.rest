@@ -1,8 +1,8 @@
 * `Debug Mode <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers#Debug-Mode>`_
 
-* `Change number of PEs for subcomponents <https://github.com/ufs-community/ufs-weather-model/wiki/Advance-Topics/changing-the-number-of-pes-for-fv3>`_
+* `Change number of PEs for FV3 or CICE6 <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers#changing-the-number-of-pes-for-fv3>`_
 
-* `Using the CMEPS mediator to understand the coupling fields <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/using-the-cmeps-mediator-to-understand-the-coupling-fields-under-construction>`_
+* `Using the CMEPS mediator to understand the coupling fields <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics-for-developers/_edit#using-the-cmeps-mediator-to-understand-the-coupling-fields-under-construction>`_
 
 * `Profiling Timing Across Components <https://github.com/ufs-community/ufs-weather-model/wiki/Advanced-Topics/profiling-timing-across-components>`_
 
