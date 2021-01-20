@@ -24,18 +24,27 @@ This page is under construction
   ./build.sh
 ```
 
-  * on one-line, two examples:
+  * build using one-line command, several examples:
+
+Build the ufs-weather model in S2S mode (coupled to ice/ocean): 
 ```
     CMAKE_FLAGS="-DS2S=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v15p2_coupled" ./build.sh > output 2>&1 &
- 
-or 
-
-   CMAKE_FLAGS="-DS2S=ON -DDEBUG=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled" BUILD_VERBOSE=1 BUILD_JOBS=1 
-   BUILD_DIR=test_cpld ./build.sh > output 2>&1 &
-
 ```
 
-Executable will be build/ufs_model
+Build the ufs-weather model in S2S mode (coupled to ice/ocean) with debugging flags turned on, with verbose build messages, using a single build job and a specified build directory:
+
+```
+   CMAKE_FLAGS="-DS2S=ON -DDEBUG=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled" BUILD_VERBOSE=1 BUILD_JOBS=1 
+   BUILD_DIR=test_cpld ./build.sh > output 2>&1 &
+```
+
+Build the ufs-model in S2S mode including the wave model (WW3):
+ 
+```
+   CMAKE_FLAGS="-DS2S=ON, WW3=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled,FV3_GFS_v16beta_coupled" ./build.sh >output 2>&1 &
+```
+
+In each case, the executable will be build/ufs_model
 
 If you edit source code files, just run the same command again. CMake does not need to be cleaned (as much).
 
