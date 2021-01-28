@@ -22,6 +22,7 @@
 * [Developing in subcomponents](#developing-in-subcomponents)
     * [Bringing in your changes](#bringing-in-your-changes)
 * [Regression Testing](#regression-testing)
+    * [Adding a new test in rt.conf](#Adding-a-new-test-in-rt.conf)
 * [Pushing code and PR's](#pushing-code-and-pr's)
     * [Setting up remotes](#setting-up-remotes)
     * [Pushing Changes](#pushing-changes)
@@ -229,6 +230,7 @@ While developing in subcomponents, the process of forking into your account, clo
         git checkout origin/<your_branch_name>
         ```
         * NOTE: You can verify your branch by typing in `git branch`.
+
 ## Regression Testing
 * Regression testing is your way to prove to us that the changes you are proposing through a [PR] do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository and run the regression tests:
     ```
@@ -237,8 +239,14 @@ While developing in subcomponents, the process of forking into your account, clo
     ./rt.sh -fe -l rt_gnu.conf
     ```
     * NOTE: This example is for those that are using the GNU compiler. 
-* For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.
+* For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.  
 
+### Adding a new test in rt.conf
+rt.conf contains test cases with operational or pre-operational model configurations. All the tests in rt.conf will be tested in every code update. Below are the requirements to add a feature test in rt.conf:  
+*  The feature is based on the latest version of operation model and is targeting for future operational model implementation.
+*  The test case has been tested successfully on the platforms developers have access to. Details on how to conduct the test and testing results should be provided in their issue or PR. 
+*  The test case has been tested successfully on at least one of operational platforms and at least one NOAA R&D machine. Developers can contact UFS code managers if they don't have access to the operational or NOAA R&D platforms.
+ 
 ## Pushing code and PR's 
 Once all of your commits have been completed and you've passed all the regression tests (if applicable) you will need to push those changes to your fork on GitHub inside the branch you created
 
