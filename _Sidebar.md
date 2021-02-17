@@ -9,6 +9,9 @@
   1. [Run the Test Case](Getting-Started#4-run-the-test-case)
   1. [Check Your Results](Getting-Started#5-check-your-results)
 
+### [[UFS Weather Model v1.1 User's Guide|https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0]]
+
+
 ### Developer Information
   * [Commit Queue](Commit-Queue)
   * [Templates for issues and pull requests available](Templates-for-issues-and-pull-requests-available)
