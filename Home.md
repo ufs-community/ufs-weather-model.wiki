@@ -11,6 +11,7 @@ Depending on what you are doing, you may need different versions of the User's G
 
 | Version | Description |
 | :---    | :--- |
+| [Tag ufs-v2.0.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v2.0.0) | Documentation for the most recent release and the version currently used in the [UFS Short Range Weather App](https://github.com/ufs-community/ufs-srweather-app/wiki) |
 | [Tag ufs-v1.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0) | Documentation for the most recent release and the version currently used in the [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section and [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment). |
 | [Latest]( https://ufs-weather-model.readthedocs.io/en/latest/ ) | Documentation for the head of the development. This may have gaps and errors. | 
 
