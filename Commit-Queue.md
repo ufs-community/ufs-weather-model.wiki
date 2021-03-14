@@ -2,12 +2,13 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Dom | [#425](https://github.com/ufs-community/ufs-weather-model/pull/425) | 3/3 | done | |
-| Jiande  | [#439](https://github.com/ufs-community/ufs-weather-model/pull/439) |3/4 | done | |
-| Phil/Mikyung | [#372](https://github.com/ufs-community/ufs-weather-model/pull/372), [#441](https://github.com/ufs-community/ufs-weather-model/pull/441) | 3/5 |delayed | |
-| Denise | [#426](https://github.com/ufs-community/ufs-weather-model/pull/426), [#422](https://github.com/ufs-community/ufs-weather-model/pull/422) | 3/9 | | |
-| Jun | [#364](https://github.com/ufs-community/ufs-weather-model/pull/364)| 3/11 | | |
-|Jessica | [#435](https://github.com/ufs-community/ufs-weather-model/pull/435)| 3/15 | | |
+| Jiande  | [#458](https://github.com/ufs-community/ufs-weather-model/pull/458) |3/12 | done | |
+| Jessica/Denise | [#435](https://github.com/ufs-community/ufs-weather-model/pull/435) [#383](https://github.com/ufs-community/ufs-weather-model/pull/383)|3/15 | | |
+| Phil/Mikyung | [#372](https://github.com/ufs-community/ufs-weather-model/pull/372), [#441](https://github.com/ufs-community/ufs-weather-model/pull/441) | 3/17 | | |
+| Dom | [#448](https://github.com/ufs-community/ufs-weather-model/pull/348)| 3/19 | | |
+| Bin | [#471](https://github.com/ufs-community/ufs-weather-model/pull/471)| 3/22 | | |
+| Anning | [#451](https://github.com/ufs-community/ufs-weather-model/pull/451) [#453](https://github.com/ufs-community/ufs-weather-model/pull/453)| 3/24 | | |
+
 
 
 
