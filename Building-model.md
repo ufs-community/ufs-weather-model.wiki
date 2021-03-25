@@ -74,12 +74,12 @@ If you edit source code files, just run the same command again. CMake does not n
 ## How to feed build options to compile.sh
 - For examples, see the second column of rows that start with `COMPILE` in `ufs-weather-model/tests/rt.conf`
 - Specify components to build, e.g.,
-  - `S2S=Y` (include MOM6, CICE, CMEPS)
-  - `WW3=Y`
+  - `APP=S2S` (include ATM, MOM6, CICE, CMEPS)
+  - `APP=S2SW` (include ATM, MOM6, CICE6, WAVES, CMEPS)
 - Specify CCPP suite name, e.g.,
   - `CCPP=Y SUITES=FV3_GFS_2017`
   - `CCPP=Y SUITES=FV3_GFS_2017_coupled`
 - Build in debug mode
   - `DEBUG=Y`
 - Putting everything together, e.g.,
-  - `CCPP=Y SUITES=FV3_GFS_2017_coupled S2S=Y WW3=Y`
+  - `CCPP=Y SUITES=FV3_GFS_2017_coupled APP=S2SW`
