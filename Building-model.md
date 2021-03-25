@@ -19,29 +19,47 @@ This page is under construction
 
    * export before the call to build.sh, for example: 
 ```
-  export CMAKE_FLAGS="-DS2S=ON -DDATM=ON"
-  export CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v15p2_coupled"
+  export CMAKE_FLAGS="-DAPP=S2S"
+  export CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v16_coupled"
   ./build.sh
 ```
 
   * build using one-line command, several examples:
 
-Build the ufs-weather model in S2S mode (coupled to ice/ocean): 
-```
-    CMAKE_FLAGS="-DS2S=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v15p2_coupled" ./build.sh > output 2>&1 &
-```
-
-Build the ufs-weather model in S2S mode (coupled to ice/ocean) with debugging flags turned on, with verbose build messages, using a single build job and a specified build directory:
+Build the ufs-weather-model ATM app (standalone ATM):
 
 ```
-   CMAKE_FLAGS="-DS2S=ON -DDEBUG=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled" BUILD_VERBOSE=1 BUILD_JOBS=1 
+    CMAKE_FLAGS="-DAPP=ATM" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v16_coupled" ./build.sh > output 2>&1 &
+```
+
+Build the ufs-weather-model ATMW app (standalone ATM with waves):
+
+```
+    CMAKE_FLAGS="-DAPP=ATMW" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v16_coupled" ./build.sh > output 2>&1 &
+```
+
+Build the ufs-weather-model S2S app (atm/ice/ocean): 
+```
+    CMAKE_FLAGS="-DAPP=S2S" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v16_coupled" ./build.sh > output 2>&1 &
+```
+
+Build the ufs-weather-model S2S app (coupled atm/ice/ocean) with debugging flags turned on, with verbose build messages, using a single build job and a specified build directory:
+
+```
+   CMAKE_FLAGS="-DAPP=S2S -DDEBUG=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled" BUILD_VERBOSE=1 BUILD_JOBS=1 
    BUILD_DIR=test_cpld ./build.sh > output 2>&1 &
 ```
 
-Build the ufs-model in S2S mode including the wave model (WW3):
+Build the ufs-weather-model S2SW app (coupled atm/ice/ocean/waves):
  
 ```
-   CMAKE_FLAGS="-DS2S=ON, WW3=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled,FV3_GFS_v16beta_coupled" ./build.sh >output 2>&1 &
+   CMAKE_FLAGS="-DAPP=S2SW" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled,FV3_GFS_v16beta_coupled" ./build.sh >output 2>&1 &
+```
+
+Build the ufs-weather-model NemsDATM app (NemsDATM/ocean/ice): 
+
+```
+   CMAKE_FLAGS="-DAPP=DATM_NEMS" ./build.sh >output 2>&1 &
 ```
 
 In each case, the executable will be build/ufs_model
