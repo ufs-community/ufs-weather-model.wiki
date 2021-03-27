@@ -8,7 +8,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Dom | [#567](https://github.com/NCAR/ccpp-physics/pull/567)| 4/2 | | |
 | Denise | [#475](https://github.com/ufs-community/ufs-weather-model/pull/475)|4/5 | | |
 | Dusan | [#482](https://github.com/ufs-community/ufs-weather-model/pull/482)|4/7| | |
-| Jiande | MOM6 update, EMC MOM6 freeze ends| 4/9 | | |
+| Jiande | [#489](https://github.com/ufs-community/ufs-weather-model/pull/489)| 4/9 | | |
 | Yihua | [#454](https://github.com/ufs-community/ufs-weather-model/pull/454)|4/12 | | |
 
 
