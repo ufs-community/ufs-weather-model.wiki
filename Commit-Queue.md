@@ -2,8 +2,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Anning | [#451](https://github.com/ufs-community/ufs-weather-model/pull/451) | 3/26 | | |
-| Kate | [#481](https://github.com/ufs-community/ufs-weather-model/pull/481)|3/29 | | |
+| Anning | [#451](https://github.com/ufs-community/ufs-weather-model/pull/451) | 3/26 |done | |
+| Kate | [#481](https://github.com/ufs-community/ufs-weather-model/pull/481)|3/30 | | |
 | Xu |[#483](https://github.com/ufs-community/ufs-weather-model/pull/483)| 3/31 | | |
 | Dom | [#567](https://github.com/NCAR/ccpp-physics/pull/567)| 4/2 | | |
 | Denise | [#475](https://github.com/ufs-community/ufs-weather-model/pull/475)|4/5 | | |
