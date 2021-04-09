@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Dom | [#567](https://github.com/NCAR/ccpp-physics/pull/567)| 3/31 | done | |
 | Denise | [#475](https://github.com/ufs-community/ufs-weather-model/pull/475)|4/5 | done | |
 | Xu |[#483](https://github.com/ufs-community/ufs-weather-model/pull/483)| 4/8 | done | |
-| Denise/Dusan | [#482](https://github.com/ufs-community/ufs-weather-model/pull/482)|4/9| | |
+| Denise/Dusan | [#492](https://github.com/ufs-community/ufs-weather-model/pull/492)|4/9| | |
 | Jiande | [#489](https://github.com/ufs-community/ufs-weather-model/pull/489)| 4/12 | | |
 | Yihua | [#454](https://github.com/ufs-community/ufs-weather-model/pull/454)|4/14 | | |
 
