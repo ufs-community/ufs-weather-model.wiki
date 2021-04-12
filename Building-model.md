@@ -7,8 +7,8 @@ This page is under construction
 
 ### 1) load the required modules
 ```
-  module use modulefiles/<machine>.<compiler> (i.e. orion.intel, hera.intel, hera.gnu)
-  module load fv3 (or fv3_debug)
+  module use modulefiles
+  module load ufs_platform.compiler
 ```
 
 * NOTE: On platform GAEA, you must first set up the lmod environment:
