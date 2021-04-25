@@ -2,15 +2,15 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Denise/Dusan | [#492](https://github.com/ufs-community/ufs-weather-model/pull/492)|4/9| done | |
-| Dom/Jiande | [#488](https://github.com/ufs-community/ufs-weather-model/pull/488),[#514](https://github.com/ufs-community/ufs-weather-model/pull/514)| 4/12 | done | |
-| Dom | [#507](https://github.com/ufs-community/ufs-weather-model/pull/507), [#508](https://github.com/ufs-community/ufs-weather-model/pull/508), [#479](https://github.com/ufs-community/ufs-weather-model/pull/479) | 4/14 | done| |)
-| Rahul | [#524](https://github.com/ufs-community/ufs-weather-model/pull/524) | 4/16 | done | |)
-| Yihua | [#532](https://github.com/ufs-community/ufs-weather-model/pull/532)|4/19 | done | |
-| Jun | [#513](https://github.com/ufs-community/ufs-weather-model/pull/513)|4/20 | done| |
-| Bin| [#505](https://github.com/ufs-community/ufs-weather-model/pull/505)|4/21 | done | |
-| Dusan | [#531](https://github.com/ufs-community/ufs-weather-model/pull/531)|4/22 | | |
-| Laurie | [#521](https://github.com/ufs-community/ufs-weather-model/pull/521) |4/23 | | |
+| Laurie | [#521](https://github.com/ufs-community/ufs-weather-model/pull/521) |4/26 | | |
+| Denise | [#522](https://github.com/ufs-community/ufs-weather-model/pull/522) | 4/27 | | |
+| Dom/Minsuk | [#535](https://github.com/ufs-community/ufs-weather-model/pull/535), [#541](https://github.com/ufs-community/ufs-weather-model/pull/541) | 4/28| | |
+| Dom | [#527](https://github.com/ufs-community/ufs-weather-model/pull/527) | 4/29 | | |)
+| Dustin | [#515](https://github.com/ufs-community/ufs-weather-model/pull/515)| 5/3 | | |)
+| Denise/Jessica | [#533](https://github.com/ufs-community/ufs-weather-model/pull/533), [#542](https://github.com/ufs-community/ufs-weather-model/pull/542) | 5/4 | | |)
+| Bin | [#538](https://github.com/ufs-community/ufs-weather-model/pull/538) | 5/6 |  | |)
+| Dusan | [#534](https://github.com/ufs-community/ufs-weather-model/pull/534)|4/22 | | |
+
 
 
 
