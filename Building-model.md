@@ -8,7 +8,7 @@ This page is under construction
 ### 1) load the required modules
 ```
   module use modulefiles
-  module load ufs_platform.compiler
+  module load ufs_${platform}.${compiler}
 ```
 
 * NOTE: On platform GAEA, you must first set up the lmod environment:
