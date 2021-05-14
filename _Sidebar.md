@@ -15,6 +15,7 @@
 
 ### Developer Information
   * [Commit Queue](Commit-Queue)
+  * [News](News)
   * [Templates for issues and pull requests available](Templates-for-issues-and-pull-requests-available)
   * [Making code changes in the UFS weather model using the GitHub repository](Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
   * [Building model](Building-model)
