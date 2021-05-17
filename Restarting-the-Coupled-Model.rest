@@ -84,7 +84,7 @@ Restart Control Parameters and Settings
      - Set **fhrot** as described below and set ``input.nml`` parameters::
        
         warm_start =.T. 
-        make_nh =.T.
+        make_nh =.F.
         na_init = 0
         external_ic = F
         nggps_ic = F
