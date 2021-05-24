@@ -20,13 +20,13 @@ Restart Control Parameters and Settings
      - ``ww3_multi.inp``: the checkpoint restart line needs to be updated with desired frequency of restart, time to start restarts and time to end restarts. 
    * - restart filenames
      - checkpoint restarts are named *timestamp.filename.nc*. Final restarts are named *filename.nc*
-     - *ufs.s2s.cpl.r.timestamp.nc*
+     - *ufs.cpld.cpl.r.timestamp.nc*
      - checkpoint restarts are named *MOM.res.timestampX.nc*, where X=(none,_1,_2 etc) depending on file size. Final restarts are named *MOM.resX.nc* 
      - *iced_timestamp.nc*
      - ${YYYYMMDD}.${HH}0000.restart.${ww3grid} where YYYYMMDD is the year month and day and HH is the hour of the valid time of the restart and ww3grid is the WW3 grid extension 
    * - restart write location
      - RESTART
-     - RESTART. Controlled in ``nems.configure`` using **case_name** = ./RESTART/ufs.s2s
+     - RESTART. Controlled in ``nems.configure`` using **case_name** = ./RESTART/ufs.cpld
      - RESTART. Controlled in ``MOM_input_nml`` (located in input.nml) using **restart_output_dir** = 'RESTART/'
      - RESTART. Controlled in ``ice_in``, using **restart_dir** = ./RESTART
      - main run directory 
@@ -49,7 +49,7 @@ Restart Control Parameters and Settings
 
      - ::
 
-        ufs.s2s.cpl.r.timestamp.nc
+        ufs.cpld.cpl.r.timestamp.nc
         rpointer.cpl
 
        where *timestamp* is the time of the restart. 
