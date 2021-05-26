@@ -8,7 +8,7 @@ Another minor change is that the configuration variable "cpl" in model_configure
 
 PR#534 was merged to the ufs-weather-model repository to speed up compiling the model executable. The FMS submodule has been moved out of the ufs-weather-model repository, it is built as a library and used as a prebuilt library in ufs-weather-model build system. This code update significantly reduced the compile time in many UFS applications.   
 
-Developers are encouraged to merge their branches to the top develop branch to take advantage of this new feature.  Currently the FMS library is available on the tier-1 UFS support platforms. Developers using these systems should be able to build the model after the merge without additional code changes. Developers using other platforms will need to build the FMS library before building the model executable.
+Developers are encouraged to merge their branches to the top develop branch to take advantage of this new feature.  Currently the FMS library is available on the tier-1 UFS supported platforms. Developers using these systems should be able to build the model after the merge without additional code changes. Developers using other platforms will need to build the FMS library before building the model executable.
 
 ### 20200717
 
