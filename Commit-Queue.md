@@ -2,14 +2,20 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-|Denise | [#585](https://github.com/ufs-community/ufs-weather-model/pull/585) [#549](https://github.com/ufs-community/ufs-weather-model/pull/549)|5/25 | done | |
-| Bin | [#599](https://github.com/ufs-community/ufs-weather-model/pull/599)|5/26 |done | |
-| Dom | [#529](https://github.com/ufs-community/ufs-weather-model/pull/529)|5/28 |done | |
-| Jun | [#561](https://github.com/ufs-community/ufs-weather-model/pull/561)|6/2 | done | |
-| Minsuk | [#603](https://github.com/ufs-community/ufs-weather-model/pull/603) (from previous #560)|6/3 | | |
-| Denise | [#610](https://github.com/ufs-community/ufs-weather-model/pull/610) |6/4 | | |
-| Denise/Jessica | [#584](https://github.com/ufs-community/ufs-weather-model/pull/584) [#573](https://github.com/ufs-community/ufs-weather-model/pull/573)|6/7 | | |
-| Lisa | [#589](https://github.com/ufs-community/ufs-weather-model/pull/589)|6/7 | | |
+| Denise | [#584](https://github.com/ufs-community/ufs-weather-model/pull/584)|6/7 | done | |
+| Dusan | [#600](https://github.com/ufs-community/ufs-weather-model/pull/600)|6/8 | done | |
+| Dom | [#595](https://github.com/ufs-community/ufs-weather-model/pull/595)|6/10 | | |
+| Jessica | [#573](https://github.com/ufs-community/ufs-weather-model/pull/573)|6/11 | | |
+| Lisa | [#589](https://github.com/ufs-community/ufs-weather-model/pull/589)|6/14 | | |
+| Raffaele | [#591](https://github.com/ufs-community/ufs-weather-model/pull/591)|6/16 | | |
+| Jongil | [#592](https://github.com/ufs-community/ufs-weather-model/pull/592)|6/17 | | |
+| Eric | [#594](https://github.com/ufs-community/ufs-weather-model/pull/591)|6/18 | | |
+| Dustin | [#605](https://github.com/ufs-community/ufs-weather-model/pull/605)|6/21 | | |
+| Moorthi | [#606](https://github.com/ufs-community/ufs-weather-model/pull/606)|6/23 | | |
+| Ali | [#620](https://github.com/ufs-community/ufs-weather-model/pull/620)|6/24 | | |
+
+
+
 
 
 
