@@ -1,3 +1,10 @@
+### 20210610
+
+UFS-weather-model code commit tutorial was given by Dom and Laurie on June 9/10. The recordings of the tutorial are available at:
+
+https://github.com/ufs-community/ufs-weather-model/wiki/UFS-weather-model-code-commit-tutorial-recordings
+
+ 
 ### 20210526
 
 Recently two changes on NEMS driver cleanup (PR#533) and the fv3-jedi coupling (#586) were committed to the ufs-weather-model develop branch. Due to these changes, an updated NUOPC field dictionary file "fd_nems.yaml" is now required for all the ufs-weather-model application runs. This file is currently located in [ufs-weather-model/tests/parm/fd_nems.yaml](https://github.com/ufs-community/ufs-weather-model/blob/develop/tests/parm/fd_nems.yaml) in the  ufs-weather-model repository. Please copy this file to your run directory when you update model code with the latest ufs-weather-model develop branch. 
