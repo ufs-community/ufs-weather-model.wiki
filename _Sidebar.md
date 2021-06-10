@@ -17,6 +17,7 @@
   * [Commit Queue](Commit-Queue)
   * [News](News)
   * [Making code changes in the UFS weather model using the GitHub repository](Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
+  * [UFS weather model code commit tutorial recordings](UFS-weather-model-code-commit-tutorial-recordings)
   * [Building model](Building-model)
   * [Running regression tests](Running-regression-test-using-rt.sh)
   * [Running unit tests](Running-unit-tests-using-utest)
