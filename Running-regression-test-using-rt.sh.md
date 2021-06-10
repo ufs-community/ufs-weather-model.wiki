@@ -8,7 +8,8 @@
 - Run only (workaround)
 - Supports Rocoto and ecFlow workflow managers
 - ./rt.sh -f to run full regression tests
-- ./rt.sh -c to create new baselines
+- ./rt.sh -c to create new baselines (in your own directory)
+- ./rt.sh -m to verify your own baselines that you created beforehand with -c
 - Regression test root directory: ufs-weather-model/tests
 
 ## rt.sh related Files
