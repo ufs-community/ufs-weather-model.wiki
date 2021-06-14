@@ -10,9 +10,11 @@ Tier 1 platforms and compilers have been identified and the policy is partially 
 | NOAA **WCOSS Cray** with default Intel 18 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hera** with default Intel 18 software stack| EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hera** with GNU 9.1.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
-| NOAA RDHPC **Gaea** with default Intel18 software stack | DTC | EMC-PROD tests (rt.conf) | In progress |
-| NOAA RDHPC **Jet** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | In progress |
+| NOAA RDHPC **Gaea** with default Intel18 software stack | DTC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Jet** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | MSU **Orion** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NCAR CISL Cheyenne with Intel19/SGI MPI software stack | DTC | EMC-PROD tests (rt.conf) | Implemented |
+| NCAR CISL Cheyenne with GNU 9.1.0/SGI MPI software stack  | DTC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 
 # Tier-2 platforms
 
@@ -20,8 +22,6 @@ Tier 2 platforms and compilers have been identified but the Tier 2 policy has no
 
 | Platform  | Responsibility for tests | Test coverage | Status |
 | ----------| ------------------------ | ------------- | ------ |
-| NCAR CISL Cheyenne with Intel19/SGI MPI software stack | DTC | EMC-PROD tests (rt.conf) | Implemented |
-| NCAR CISL Cheyenne with GNU 9.1.0/SGI MPI software stack  | DTC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 | Linux platforms with GNU 9.1.0 compiler and MPICH 3.3.1 MPI library (cloud platforms?) | TBD | TBD | In progress |
 | Linux platforms with Intel 19 compiler and MVAPICH2 2.3.2 MPI library (cloud platforms?) | TBD | TBD | In progress |
 | macOS platforms with LLVM clang 9.x.y + GNU gfortran 9.m.n compiler and mpich 3.r.s MPI library | TBD | TBD | In progress |
@@ -29,11 +29,7 @@ Tier 2 platforms and compilers have been identified but the Tier 2 policy has no
 
 # Tier-3 platforms
 
-| Platform  |
-| ----------|
-| PGI       |
 
-**Note about the PGI compiler:** even though a compiler template is provided, the code managers may decide to remove workarounds specifically for the PGI compiler from the codebase; in this case the code compiler may decide to provide notes (e.g. in the form of a README) on the modifications that were removed from the code.
 
 A few other platforms and compilers have been identified for possible addition to Tier 3 in the future
 
