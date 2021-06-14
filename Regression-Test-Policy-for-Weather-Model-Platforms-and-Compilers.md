@@ -10,11 +10,11 @@ Tier 1 platforms and compilers have been identified and the policy is partially 
 | NOAA **WCOSS Cray** with default Intel 18 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hera** with default Intel 18 software stack| EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hera** with GNU 9.1.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
-| NOAA RDHPC **Gaea** with default Intel18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Gaea** with default Intel18 software stack | EMC/DTC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Jet** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | MSU **Orion** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NCAR CISL Cheyenne with Intel19/SGI MPI software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NCAR CISL Cheyenne with GNU 9.1.0/SGI MPI software stack  | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
+| NCAR CISL Cheyenne with Intel19/SGI MPI software stack | EMC/DTC | EMC-PROD tests (rt.conf) | Implemented |
+| NCAR CISL Cheyenne with GNU 9.1.0/SGI MPI software stack  | EMC/DTC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 | AWS with docker container using GNU 9.1.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 
 # Tier-2 platforms
