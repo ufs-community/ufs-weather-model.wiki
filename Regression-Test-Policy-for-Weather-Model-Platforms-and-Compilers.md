@@ -13,7 +13,7 @@ The regression test policy for the UFS weather model follows the general princip
 | MSU **Orion** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NCAR CISL **Cheyenne** with Intel19/SGI MPI software stack | EMC/DTC | EMC-PROD tests (rt.conf) | Implemented |
 | NCAR CISL **Cheyenne** with GNU 9.1.0/SGI MPI software stack  | EMC/DTC | EMC-PROD tests (rt_gnu.conf) | Implemented |
-| AWS with docker container using GNU 9.1.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
+| AWS with docker container using GNU 9.3.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 
 # Tier-2 platforms
 
