@@ -2,8 +2,6 @@ The regression test policy for the UFS weather model follows the general princip
 
 # Tier-1 platforms
 
-Tier 1 platforms and compilers have been identified and the policy is partially implemented. Portability for systems marked "in progress" are expected to be completed by the first public release of the UFS medium range weather application. In addition, the NCAR Cheyenne with the GNU compiler currently marked as Tier 2 will migrate to Tier 1 by Dec 2019 for UFS release.
-
 | Platform  | Responsibility for tests | Test coverage | Status |
 | ----------| ------------------------ | ------------- | ------ |
 | NOAA **WCOSS Dell P3** with default Intel 18 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
@@ -19,8 +17,6 @@ Tier 1 platforms and compilers have been identified and the policy is partially 
 
 # Tier-2 platforms
 
-Tier 2 platforms and compilers have been identified but the Tier 2 policy has not been implemented yet.
-
 | Platform  | Responsibility for tests | Test coverage | Status |
 | ----------| ------------------------ | ------------- | ------ |
 | Linux platforms with GNU 9.1.0 compiler and MPICH 3.3.1 MPI library (cloud platforms?) | TBD | TBD | Implemented |
@@ -29,10 +25,6 @@ Tier 2 platforms and compilers have been identified but the Tier 2 policy has no
 | macOS platforms with GNU gcc+gfortran 9.x.y and mpich 3.r.s MPI library | TBD | TBD  | Implemented |
 
 # Tier-3 platforms
-
-
-
-A few other platforms and compilers have been identified for possible addition to Tier 3 in the future
 
 * Linux platforms with other combinations and/or other versions of the Intel or GNU compiler and MPI libraries than listed above.
 * NAG compiler.
