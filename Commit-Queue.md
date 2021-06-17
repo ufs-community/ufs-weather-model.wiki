@@ -8,12 +8,12 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Jessica | [#573](https://github.com/ufs-community/ufs-weather-model/pull/573)|6/11 | done | |
 | Lisa | [#589](https://github.com/ufs-community/ufs-weather-model/pull/589)|6/14 |done | |
 | Eric | [#594](https://github.com/ufs-community/ufs-weather-model/pull/594)|6/16 |done | |
-| Wen | [#646](https://github.com/ufs-community/ufs-weather-model/pull/646)|6/17 | | |
-| Raffaele | [#591](https://github.com/ufs-community/ufs-weather-model/pull/591)| | |delayed, need to install libraries |
-| Jongil | [#592](https://github.com/ufs-community/ufs-weather-model/pull/592)|6/18 | | |
-| Moorthi | [#606](https://github.com/ufs-community/ufs-weather-model/pull/606)|6/22 | | |
-| Ali | [#620](https://github.com/ufs-community/ufs-weather-model/pull/620)|6/23 | | |
-| Dustin | [#605](https://github.com/ufs-community/ufs-weather-model/pull/605)|6/24 | | |
+| Wen | [#646](https://github.com/ufs-community/ufs-weather-model/pull/646)|6/17 | done | |
+| Jongil | [#592](https://github.com/ufs-community/ufs-weather-model/pull/592)|6/21 | | |
+| Raffaele | [#591](https://github.com/ufs-community/ufs-weather-model/pull/591)| 6/22 | |
+| Moorthi | [#606](https://github.com/ufs-community/ufs-weather-model/pull/606)|6/24 | | |
+| Ali | [#620](https://github.com/ufs-community/ufs-weather-model/pull/620)|6/25 | | |
+| Dustin | [#605](https://github.com/ufs-community/ufs-weather-model/pull/605)|6/28 | | |
 
 
 
