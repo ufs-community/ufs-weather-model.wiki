@@ -2,18 +2,15 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Denise | [#584](https://github.com/ufs-community/ufs-weather-model/pull/584)|6/7 | done | |
-| Dusan | [#600](https://github.com/ufs-community/ufs-weather-model/pull/600)|6/8 | done | |
-| Dom | [#595](https://github.com/ufs-community/ufs-weather-model/pull/595)|6/10 | done | |
-| Jessica | [#573](https://github.com/ufs-community/ufs-weather-model/pull/573)|6/11 | done | |
-| Lisa | [#589](https://github.com/ufs-community/ufs-weather-model/pull/589)|6/14 |done | |
-| Eric | [#594](https://github.com/ufs-community/ufs-weather-model/pull/594)|6/16 |done | |
-| Wen | [#646](https://github.com/ufs-community/ufs-weather-model/pull/646)|6/17 | done | |
-| Jongil | [#592](https://github.com/ufs-community/ufs-weather-model/pull/592)| | on hold | |
-| Raffaele | [#591](https://github.com/ufs-community/ufs-weather-model/pull/591)| | waiting for libraries to be installed | |
-| Moorthi | [#606](https://github.com/ufs-community/ufs-weather-model/pull/606)|6/23 | | |
 | Ali | [#620](https://github.com/ufs-community/ufs-weather-model/pull/620)|6/25 | | |
-| Dustin | [#605](https://github.com/ufs-community/ufs-weather-model/pull/605)|6/28 | | |
+| Jongil | [#592](https://github.com/ufs-community/ufs-weather-model/pull/592)| 6/28| | |
+| Raffaele | [#591](https://github.com/ufs-community/ufs-weather-model/pull/591)| 6/30 | | |
+| Moorthi | [#606](https://github.com/ufs-community/ufs-weather-model/pull/606)| on hold | | |
+| Bin/Rahul | [#642](https://github.com/ufs-community/ufs-weather-model/pull/642), [#611](https://github.com/ufs-community/ufs-weather-model/pull/611), [#615](https://github.com/ufs-community/ufs-weather-model/pull/615)|7/2 | | |
+| Dom/Minsuk/Dustin/Helin/Denis | [#658](https://github.com/ufs-community/ufs-weather-model/pull/658), [#619](https://github.com/ufs-community/ufs-weather-model/pull/619), [#593](https://github.com/ufs-community/ufs-weather-model/pull/593), [#605](https://github.com/ufs-community/ufs-weather-model/pull/605), [#665](https://github.com/ufs-community/ufs-weather-model/pull/665) |7/6 | | |
+| Dusan | [#654](https://github.com/ufs-community/ufs-weather-model/pull/654)| 7/7 | | |
+| Denise | [#639](https://github.com/ufs-community/ufs-weather-model/pull/639)| 7/8 | | |
+| Sam | [#660](https://github.com/ufs-community/ufs-weather-model/pull/660)| 7/9 | | |
 
 
 
