@@ -3,14 +3,14 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
 | Ali | [#620](https://github.com/ufs-community/ufs-weather-model/pull/620)|on hold | | |
-| Raffaele | [#591](https://github.com/ufs-community/ufs-weather-model/pull/591)| 6/29 | | |
-| Jongil | [#592](https://github.com/ufs-community/ufs-weather-model/pull/592)| 6/30| | |
-| Moorthi | [#606](https://github.com/ufs-community/ufs-weather-model/pull/606)| on hold | | |
-| Bin/Rahul | [#642](https://github.com/ufs-community/ufs-weather-model/pull/642), [#611](https://github.com/ufs-community/ufs-weather-model/pull/611), [#615](https://github.com/ufs-community/ufs-weather-model/pull/615)|7/2 | | |
-| Dom/Minsuk/Dustin/Helin/Denise | [#658](https://github.com/ufs-community/ufs-weather-model/pull/658), [#619](https://github.com/ufs-community/ufs-weather-model/pull/619), [#593](https://github.com/ufs-community/ufs-weather-model/pull/593), [#605](https://github.com/ufs-community/ufs-weather-model/pull/605), [fv3 #325](https://github.com/NOAA-EMC/fv3atm/pull/325), [#665](https://github.com/ufs-community/ufs-weather-model/pull/665) |7/6 | | |
-| Dusan | [#654](https://github.com/ufs-community/ufs-weather-model/pull/654)| 7/7 | | |
-| Denise | [#639](https://github.com/ufs-community/ufs-weather-model/pull/639)| 7/8 | | |
-| Sam | [#660](https://github.com/ufs-community/ufs-weather-model/pull/660)| 7/9 | | |
+| Raffaele | [#591](https://github.com/ufs-community/ufs-weather-model/pull/591)| 7/1 | | |
+| Jongil | [#592](https://github.com/ufs-community/ufs-weather-model/pull/592)| 7/2| | |
+| Bin/Rahul | [#642](https://github.com/ufs-community/ufs-weather-model/pull/642), [#611](https://github.com/ufs-community/ufs-weather-model/pull/611), [#615](https://github.com/ufs-community/ufs-weather-model/pull/615)|7/6 | | |
+| Dom/Minsuk/Dustin/Helin/Denise | [#658](https://github.com/ufs-community/ufs-weather-model/pull/658), [#619](https://github.com/ufs-community/ufs-weather-model/pull/619), [#593](https://github.com/ufs-community/ufs-weather-model/pull/593), [#605](https://github.com/ufs-community/ufs-weather-model/pull/605), [fv3 #325](https://github.com/NOAA-EMC/fv3atm/pull/325), [#665](https://github.com/ufs-community/ufs-weather-model/pull/665) |7/7 | | |
+| Moorthi | [#606](https://github.com/ufs-community/ufs-weather-model/pull/606)| 7/8 | | |
+| Dusan | [#654](https://github.com/ufs-community/ufs-weather-model/pull/654)| 7/9 | | |
+| Denise | [#639](https://github.com/ufs-community/ufs-weather-model/pull/639)| 7/12 | | |
+| Sam | [#660](https://github.com/ufs-community/ufs-weather-model/pull/660)| 7/13 | | |
 
 
 
