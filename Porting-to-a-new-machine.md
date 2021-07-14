@@ -19,3 +19,8 @@
 - `WW3/model/bin/w3_setup`
 - `WW3/model/bin/cmplr.env`
 - An example can be seen [here](https://github.com/NOAA-EMC/WW3/pull/256/files) for `stampede`
+
+### NEMS
+- `NEMS/src/conf/module-setup.sh.inc`
+- `NEMS/src/conf/module-setup.csh.inc`
+- An example can be seen [here](https://github.com/NOAA-EMC/NEMS/pull/63/files) for `stampede`
