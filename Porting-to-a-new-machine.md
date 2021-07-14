@@ -8,12 +8,6 @@
 - `cmake/configure_<machine>.<compiler>.cmake` if necessary
 - An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files) for `stampede.intel`
 
-### CICE
-- `CICE-interface/CICE/configuration/scripts/forapps/ufs/comp_ice.backend.clean`
-- `CICE-interface/CICE/configuration/scripts/forapps/ufs/comp_ice.backend.libcice`
-- `CICE-interface/CICE/configuration/scripts/machines/Macros.<machine>_<compiler>`
-- An example can be seen [here](https://github.com/NOAA-EMC/CICE/pull/19/files) for `stampede_intel`
-
 ### WW3
 - `WW3/model/esmf/Makefile`
 - `WW3/model/bin/w3_setup`
