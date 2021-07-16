@@ -2,7 +2,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Dusan | [#654](https://github.com/ufs-community/ufs-weather-model/pull/654)| 7/16 | | |
+| Dusan | [#654](https://github.com/ufs-community/ufs-weather-model/pull/654)| 7/16 |done | |
 | Denise | [#639](https://github.com/ufs-community/ufs-weather-model/pull/639)| 7/19 | | |
 | Sam | [#660](https://github.com/ufs-community/ufs-weather-model/pull/660)| 7/20 | | |
 | Phil | [#668](https://github.com/ufs-community/ufs-weather-model/pull/668)| 7/21 | | |
