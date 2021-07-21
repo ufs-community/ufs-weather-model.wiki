@@ -4,7 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :---  | :---                | :---                    | :---   | :---    |
 | Dusan | [#654](https://github.com/ufs-community/ufs-weather-model/pull/654)| 7/16 |done | |
 | Denise | [#639](https://github.com/ufs-community/ufs-weather-model/pull/639)| 7/20 |done | |
-| Sam | [#660](https://github.com/ufs-community/ufs-weather-model/pull/660)| 7/21 | | |
+| Sam | [#660](https://github.com/ufs-community/ufs-weather-model/pull/660)| 7/21 | done | |
 | Phil | [#668](https://github.com/ufs-community/ufs-weather-model/pull/668)| 7/22 | | |
 | Dom/Helin | [#670](https://github.com/ufs-community/ufs-weather-model/pull/670), [fv3 #336](https://github.com/NOAA-EMC/fv3atm/pull/336), [fv3 #325](https://github.com/NOAA-EMC/fv3atm/pull/325)| 7/26 | | |
 | Dom/Man | [fv3 #317](https://github.com/NOAA-EMC/fv3atm/pull/317) | 7/27 | | |
