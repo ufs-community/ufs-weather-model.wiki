@@ -7,9 +7,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Sam | [#660](https://github.com/ufs-community/ufs-weather-model/pull/660)| 7/21 | done | |
 | Phil | [#668](https://github.com/ufs-community/ufs-weather-model/pull/668)| 7/22 | done | |
 | Dom/Helin | [#670](https://github.com/ufs-community/ufs-weather-model/pull/670), [fv3 #336](https://github.com/NOAA-EMC/fv3atm/pull/336), [fv3 #325](https://github.com/NOAA-EMC/fv3atm/pull/325)| 7/23 | done | |
-| Dom/Man | [fv3 #317](https://github.com/NOAA-EMC/fv3atm/pull/317) | 7/26 | | |
-| Dom/Grant | [fv3 #337](https://github.com/NOAA-EMC/fv3atm/pull/337)| 7/28 | | |
-| Dusan | [#685](https://github.com/ufs-community/ufs-weather-model/pull/685)| 7/29 | | |
+| Dusan | [#685](https://github.com/ufs-community/ufs-weather-model/pull/685)| 7/26 | | |
+| Dom/Man | [fv3 #317](https://github.com/NOAA-EMC/fv3atm/pull/317) | 7/28 | | |
+| Dom/Grant | [fv3 #337](https://github.com/NOAA-EMC/fv3atm/pull/337)| 7/29 | | |
 | Jun | [#691](https://github.com/ufs-community/ufs-weather-model/pull/691)| 7/30 | | |
 
 
