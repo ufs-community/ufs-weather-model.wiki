@@ -10,8 +10,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Dusan | [#685](https://github.com/ufs-community/ufs-weather-model/pull/685)| 7/26 |done | |
 | Jun | [#691](https://github.com/ufs-community/ufs-weather-model/pull/691)| 7/27 | done | |
 | Denise | [#708](https://github.com/ufs-community/ufs-weather-model/pull/708)| 7/28 | done | |
-| Dom/Grant | [fv3 #337](https://github.com/NOAA-EMC/fv3atm/pull/337)| 7/29 | | |
-| Kate/Henry | [#714](https://github.com/ufs-community/ufs-weather-model/pull/714) | 7/30 | | |
+| Dom/Grant | [fv3 #337](https://github.com/NOAA-EMC/fv3atm/pull/337)| 7/29 | done | |
+| Ali | [#620](https://github.com/ufs-community/ufs-weather-model/pull/620)| 7/30 | | |
+| Kate/Henry | [#714](https://github.com/ufs-community/ufs-weather-model/pull/714) |  | place holder| |
 | Dom/Man | [fv3 #317](https://github.com/NOAA-EMC/fv3atm/pull/317) |  | on hold | |
 
 
