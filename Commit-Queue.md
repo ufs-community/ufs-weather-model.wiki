@@ -7,9 +7,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Kate/Henry | [#714](https://github.com/ufs-community/ufs-weather-model/pull/714) |  |on hold | |
 | Bin | [#715](https://github.com/ufs-community/ufs-weather-model/pull/715)| 8/5 |done | |
 | Jun | [#724](https://github.com/ufs-community/ufs-weather-model/pull/724)| 8/6 |done | |
-| Moorthi | [#723](https://github.com/ufs-community/ufs-weather-model/pull/723)| 8/9 | | |
-| Raffaele | [#725](https://github.com/ufs-community/ufs-weather-model/pull/724)| 8/10 | | |
+| Moorthi | [#723](https://github.com/ufs-community/ufs-weather-model/pull/723)| 8/9 |done | |
 | Dom | [#726](https://github.com/ufs-community/ufs-weather-model/pull/726)| 8/11 | | |
+| Raffaele | [#732](https://github.com/ufs-community/ufs-weather-model/pull/732)| 8/12 | | |
 
 
 
