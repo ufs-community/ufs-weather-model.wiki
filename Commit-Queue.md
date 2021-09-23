@@ -10,6 +10,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Ali |[#790](https://github.com/ufs-community/ufs-weather-model/pull/790) | 9/22 |  done | change results |
 | Rahul/Dusan |[#800](https://github.com/ufs-community/ufs-weather-model/pull/800), [#812](https://github.com/ufs-community/ufs-weather-model/pull/812) | 9/23 |  done | does not change results |
 | Jun/Dusan |[#819](https://github.com/ufs-community/ufs-weather-model/pull/819), [#809](https://github.com/ufs-community/ufs-weather-model/pull/809) | 9/24 |   | does not change results | 
+| Mike |[#798](https://github.com/ufs-community/ufs-weather-model/pull/798) | 9/27 |   | change results |
 
 
 
