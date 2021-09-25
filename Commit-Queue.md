@@ -2,15 +2,26 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Wen | [#773](https://github.com/ufs-community/ufs-weather-model/pull/773) | 9/13 | done  |  change results|
-| Minsuk/Brian | [#794](https://github.com/ufs-community/ufs-weather-model/pull/794) | 9/13 | done  |  does not change results|
-| Rahul/Dom/Denise | [#791](https://github.com/ufs-community/ufs-weather-model/pull/791), [#784](https://github.com/ufs-community/ufs-weather-model/pull/784) | 9/14  |done |  does not change results |
-| Denise | [#757](https://github.com/ufs-community/ufs-weather-model/pull/757) | 9/20 | done  | change results, job waiting on orion  | 
-| Denise/Jiande | [#816](https://github.com/ufs-community/ufs-weather-model/pull/816), [#803](https://github.com/ufs-community/ufs-weather-model/pull/803) | 9/21 | done  | does not change results |
-| Ali |[#790](https://github.com/ufs-community/ufs-weather-model/pull/790) | 9/22 |  done | change results |
-| Rahul/Dusan |[#800](https://github.com/ufs-community/ufs-weather-model/pull/800), [#812](https://github.com/ufs-community/ufs-weather-model/pull/812) | 9/23 |  done | does not change results |
-| Jun/Dusan |[#819](https://github.com/ufs-community/ufs-weather-model/pull/819), [#809](https://github.com/ufs-community/ufs-weather-model/pull/809) | 9/24 |   | does not change results | 
-| Mike |[#798](https://github.com/ufs-community/ufs-weather-model/pull/798) | 9/27 |   | change results |
+| Jun/Dusan |[#819](https://github.com/ufs-community/ufs-weather-model/pull/819), [#809](https://github.com/ufs-community/ufs-weather-model/pull/809) | 9/24 | Done  | does not change results |
+| Jun |[#828](https://github.com/ufs-community/ufs-weather-model/pull/828) | 9/27 |   | change results |
+| Mike |[#798](https://github.com/ufs-community/ufs-weather-model/pull/798) | 9/28 |   | change results |
+| Phil |[#832](https://github.com/ufs-community/ufs-weather-model/pull/832) | 9/29 |   | change results |
+| Dom/Dusan |[#804](https://github.com/ufs-community/ufs-weather-model/pull/804)  | 9/30 |   | does not change results |
+| Raffaele |[#126](https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere/pull/126) (need UFS PR) | 10/1 |   | change results |
+| Dustin | [#820](https://github.com/ufs-community/ufs-weather-model/pull/820) | 10/4 |   | change results |
+| Moorthi | [#821](https://github.com/ufs-community/ufs-weather-model/pull/821) | 10/5 |   | change results |
+| Minsuk | [#829](https://github.com/ufs-community/ufs-weather-model/pull/829) | 10/6 |   | does not change results |
+| Dom | [#831](https://github.com/ufs-community/ufs-weather-model/pull/831) | 10/7 |   | change results |
+| Ruiyu | [#382](https://github.com/NOAA-EMC/fv3atm/pull/382) (Need UFS PR) | 10/8 |   | does not change results |
+
+
+
+
+
+
+
+
+
 
 
 
