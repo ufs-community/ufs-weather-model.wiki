@@ -12,7 +12,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Moorthi | [#821](https://github.com/ufs-community/ufs-weather-model/pull/821) | 10/5 |   | change results |
 | Minsuk | [#829](https://github.com/ufs-community/ufs-weather-model/pull/829) | 10/6 |   | does not change results |
 | Dom | [#831](https://github.com/ufs-community/ufs-weather-model/pull/831) | 10/7 |   | change results |
-| Ruiyu | [#382](https://github.com/NOAA-EMC/fv3atm/pull/382) (Need UFS PR) | 10/8 |   | does not change results |
+| Ruiyu | [#382](https://github.com/NOAA-EMC/fv3atm/pull/382) (Need UFS PR) | 10/8 |   | change results |
 
 
 
