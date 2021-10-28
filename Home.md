@@ -33,11 +33,12 @@ The ufs-weather-model repository supports several UFS applications. It contains 
 |      └── atmos_cubed_sphere|           [https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere](https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere)|
 |      └──  ccpp/ccpp-framework         |      [https://github.com/NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework)|
 |      └── ccpp/ccpp-physics            |        [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
-|\|── DATM                        |      [https://github.com/NOAA-EMC/NEMSdatm](https://github.com/NOAA-EMC/NEMSdatm)|
 |\|── CDEPS-interface/CDEPS       |      [https://github.com/NOAA-EMC/CDEPS](https://github.com/NOAA-EMC/CDEPS)|
 |\|── MOM6-interface/MOM6         |      [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
 |\|── CICE-interface/CICE         |      [https://github.com/NOAA-EMC/CICE](https://github.com/NOAA-EMC/CICE)|
 |\|── WW3                         |      [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
+|\|── GOCART                      |      [https://github.com/GEOS-ESM/GOCART](https://github.com/GEOS-ESM/GOCART)|
+|\|── HYCOM-interface/HYCOM       |      [https://github.com/NOAA-EMC/HYCOM-src](https://github.com/NOAA-EMC/HYCOM-src)|
 |\|── stochastic_physics          |      [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
 |\|── CMakeModules                |      [https://github.com/NOAA-EMC/CMakeModules](https://github.com/NOAA-EMC/CMakeModules)|
 
