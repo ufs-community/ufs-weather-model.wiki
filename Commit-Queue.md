@@ -6,7 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Rusty | [#870](https://github.com/ufs-community/ufs-weather-model/pull/870) | 10/19 | done  | does not change results |
 | Moorthi | [#821](https://github.com/ufs-community/ufs-weather-model/pull/821) | 10/22 | done   | change results |
 | Dom/Ali | [#850](https://github.com/ufs-community/ufs-weather-model/pull/850), [#860](https://github.com/ufs-community/ufs-weather-model/pull/860) | 10/25 | done | change ww3 meta data, ruc results |
-| Kate/Wen | [#714](https://github.com/ufs-community/ufs-weather-model/pull/714), [#841](https://github.com/ufs-community/ufs-weather-model/pull/841), | 10/27 |   | change results |
+| Kate/Wen | [#714](https://github.com/ufs-community/ufs-weather-model/pull/714), [#841](https://github.com/ufs-community/ufs-weather-model/pull/841), | 10/27 |  done | change results |
 | Ruiyu/Jiande | [#863](https://github.com/ufs-community/ufs-weather-model/pull/863), [#877](https://github.com/ufs-community/ufs-weather-model/pull/877) | 10/29 | | change results |
 | Dom/Denise | [#831](https://github.com/ufs-community/ufs-weather-model/pull/831), [#775](https://github.com/ufs-community/ufs-weather-model/pull/775), [#866](https://github.com/ufs-community/ufs-weather-model/pull/866) | 11/1 |   | change results |
 | Bin | [#846](https://github.com/ufs-community/ufs-weather-model/pull/846) | 11/3 |   | current results |
