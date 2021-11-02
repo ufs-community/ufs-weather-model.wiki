@@ -9,9 +9,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Kate/Wen | [#714](https://github.com/ufs-community/ufs-weather-model/pull/714), [#841](https://github.com/ufs-community/ufs-weather-model/pull/841), | 10/27 |  done | change results |
 | Ruiyu/Jiande | [#863](https://github.com/ufs-community/ufs-weather-model/pull/863), [#877](https://github.com/ufs-community/ufs-weather-model/pull/877) | 10/28 | done | change results |
 | Dom/Denise | [#831](https://github.com/ufs-community/ufs-weather-model/pull/831), [#775](https://github.com/ufs-community/ufs-weather-model/pull/775), [#866](https://github.com/ufs-community/ufs-weather-model/pull/866) | 10/29 | done  | change results |
-| Bin | [#846](https://github.com/ufs-community/ufs-weather-model/pull/846) | 11/1 |   | does not change non-HAFS test results |
-| Denise/Jessica | [#868](https://github.com/ufs-community/ufs-weather-model/pull/868), [#880](https://github.com/ufs-community/ufs-weather-model/pull/880) | 11/2 |   | does not change results |
-| Dom | [#875](https://github.com/ufs-community/ufs-weather-model/pull/875) | 11/3 |   | does not change results |
+| Bin | [#846](https://github.com/ufs-community/ufs-weather-model/pull/846) | 11/2 | done  | does not change non-HAFS test results |
+| Denise/Jessica | [#868](https://github.com/ufs-community/ufs-weather-model/pull/868), [#880](https://github.com/ufs-community/ufs-weather-model/pull/880) | 11/3 |   | does not change results |
+| Dom | [#875](https://github.com/ufs-community/ufs-weather-model/pull/875) | 11/4 |   | does not change results |
 
 
 
