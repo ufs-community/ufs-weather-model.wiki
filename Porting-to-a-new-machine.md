@@ -4,7 +4,8 @@
  
 ## Files to be changed/added
 ### ufs-weather-model
-- `modulefiles/<machine>.<compiler>/fv3`
+- `modulefiles/ufs_<machine>.<compiler>`
+- `modulefiles/ufs_<machine>.<compiler>_debug`
 - `cmake/configure_<machine>.<compiler>.cmake` if necessary
 - An example can be seen [here](https://github.com/ufs-community/ufs-s2s-model/pull/213/files) for `stampede.intel`
 
