@@ -2,8 +2,8 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Denise/Dusan/Minsuk | [#904](https://github.com/ufs-community/ufs-weather-model/pull/904), [#910](https://github.com/ufs-community/ufs-weather-model/pull/910) | 11/22 |   | does not change results |
-| Ruiyu | [#923](https://github.com/ufs-community/ufs-weather-model/pull/923) | 11/23 |   | does not change results |
+| Denise/Dusan/Minsuk | [#904](https://github.com/ufs-community/ufs-weather-model/pull/904), [#910](https://github.com/ufs-community/ufs-weather-model/pull/910) | 11/22 | done  | does not change results |
+| Ruiyu | [#923](https://github.com/ufs-community/ufs-weather-model/pull/923) | 11/23 | done  | does not change results |
 | Dom | [#907](https://github.com/ufs-community/ufs-weather-model/pull/907) | 11/29 |   | does not change results |
 | Helin | [#927](https://github.com/ufs-community/ufs-weather-model/pull/927) | 12/1 |   |  change results |
 | Dustin | [#926](https://github.com/ufs-community/ufs-weather-model/pull/926) | 12/3 |   | change results |
