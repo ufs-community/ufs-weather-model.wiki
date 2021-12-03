@@ -2,13 +2,14 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Denise/Dusan/Minsuk | [#904](https://github.com/ufs-community/ufs-weather-model/pull/904), [#910](https://github.com/ufs-community/ufs-weather-model/pull/910) | 11/22 | done  | change results |
-| Ruiyu | [#923](https://github.com/ufs-community/ufs-weather-model/pull/923) | 11/23 | done  | does not change results |
-| Dom | [#907](https://github.com/ufs-community/ufs-weather-model/pull/907) | 11/24 | done  | does not change results |
-| Ratko/Mike| [#917](https://github.com/ufs-community/ufs-weather-model/pull/917), [#918](https://github.com/ufs-community/ufs-weather-model/pull/918) | 12/1 | done  | change results |
-| Helin | [#927](https://github.com/ufs-community/ufs-weather-model/pull/927) | 12/2 | done  |  change results |
-| Dustin | [#926](https://github.com/ufs-community/ufs-weather-model/pull/926) | 12/3  |  | change results |
 | Jun/Dom/Moorthi | [#921](https://github.com/ufs-community/ufs-weather-model/pull/921) | 12/6 |   | change results |
+| Dustin | [#926](https://github.com/ufs-community/ufs-weather-model/pull/926) | 12/7  |  | change results |
+| Dom | [#929](https://github.com/ufs-community/ufs-weather-model/pull/929) | 12/9  |  | change results |
+| Dom | [#937](https://github.com/ufs-community/ufs-weather-model/pull/937) | 12/13  |  | change results |
+| Dom | [#943](https://github.com/ufs-community/ufs-weather-model/pull/943) | 12/14  |  | change results |
+| Denise | [#935](https://github.com/ufs-community/ufs-weather-model/pull/935) | 12/15  |  | change results |
+| Minsuk/Dusan/Bin/Denise | [#928](https://github.com/ufs-community/ufs-weather-model/pull/928), [#931](https://github.com/ufs-community/ufs-weather-model/pull/931), [#939](https://github.com/ufs-community/ufs-weather-model/pull/939), [#932](https://github.com/ufs-community/ufs-weather-model/pull/932) | 12/17  |  | does not change results |
+
 
 
 
