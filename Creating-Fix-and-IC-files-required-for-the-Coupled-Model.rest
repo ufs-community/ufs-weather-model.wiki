@@ -12,7 +12,7 @@ For the UFS coupled model application S2S or S2SW, the following fix files are r
 
 Since MOM6 creates the model grid at runtime (including adjusting the land mask, if required), the required files for CICE and UFSAtm must be created in a pre-processing step using only the MOM6 supergrid, topography and land mask files as input. This allows the mapped ocean mask (used for creating of the ATM ICs) and the CICE6 grid and mask files to be consistent with the run-time configuration of MOM6.
 
-As of Sept 1, 2021, the previous multi-step procedure explained has been replaced with the process described below. 
+As of Sept 1, 2021, the previous multi-step procedure has been replaced with the process described below. 
 
 ---------------------------------------------------------------------------------------------------------------------------------
 Generating the grid files
