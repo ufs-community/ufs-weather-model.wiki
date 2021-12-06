@@ -10,6 +10,8 @@ For the UFS coupled model application S2S or S2SW, the following fix files are r
 
 * The ESMF regridding weights required to remap the CICE6 or MOM6 output from tripole grid to a rectilinear grid (optional).
 
+Since MOM6 creates the model grid at runtime (including adjusting the land mask, if required), the required files for CICE and UFSAtm must be created in a pre-processing step using only the MOM6 supergrid, topography and land mask files as input.
+
 As of Sept 1, 2021, the previous multi-step procedure explained has been replaced with the process described below. 
 
 ---------------------------------------------------------------------------------------------------------------------------------
@@ -18,7 +20,7 @@ Generating the grid files
 
 Clone the `GridGen <https://github.com/DeniseWorthen/GridGen.git>`_ repo. The GridGen repository contains a fortran code which
 
-#. reads the MOM6 supergrid and ocean mask file
+#. reads the MOM6 supergrid and ocean mask file and optionally creates the required ``topo_edits`` file if the land mask for MOM6 is to be changed at runtime.
 #. creates a master grid file containing all stagger locations of the grid fully defined
 #. creates the CICE6 grid variables and writes the required CICE6 grid file
 #. creates a SCRIP file for the center stagger (tracer) grid points and a second SCRIP file also containing the land mask
