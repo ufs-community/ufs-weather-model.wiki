@@ -76,9 +76,7 @@ The exact list of files produced by the *run_gridgen.sh* script will vary depend
    :header: "File name", "Function"
    :widths: 60, 60
 
-   ufs.[Default_filename].nc, Topo-edits required for UFS application. These are appended to the existing default topo edits file and implemented at run time with the parameter flag ``ALLOW_LANDMASK_CHANGES=true``
-
-
+   ufs.[Default_filename].nc, Topo-edits required for UFS application. These are appended to the existing default topo edits file and implemented at run time with the parameter flag ``ALLOW_LANDMASK_CHANGES=true``. All files produced by the *run_gridgen.sh* will be consistent  with this run-time land mask.
 
 ---------------------------------------------------------------------------------------------------------------------------------
 Creating the CICE6 IC 
