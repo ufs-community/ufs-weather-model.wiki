@@ -2,9 +2,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Jun/Dom/Moorthi | [#921](https://github.com/ufs-community/ufs-weather-model/pull/921) | 12/6 |   | change results |
-| Dustin | [#926](https://github.com/ufs-community/ufs-weather-model/pull/926) | 12/7  |  | change results |
-| Dom | [#929](https://github.com/ufs-community/ufs-weather-model/pull/929) | 12/9  |  | change results |
+| Jun/Dom/Moorthi | [#921](https://github.com/ufs-community/ufs-weather-model/pull/921) | 12/6 |  Done | change results |
+| Dustin | [#926](https://github.com/ufs-community/ufs-weather-model/pull/926) | 12/9  |  | change results |
+| Dom | [#929](https://github.com/ufs-community/ufs-weather-model/pull/929) | 12/10  |  | change results |
 | Dom | [#937](https://github.com/ufs-community/ufs-weather-model/pull/937) | 12/13  |  | change results |
 | Dom | [#943](https://github.com/ufs-community/ufs-weather-model/pull/943) | 12/14  |  | change results |
 | Denise | [#935](https://github.com/ufs-community/ufs-weather-model/pull/935) | 12/15  |  | change results |
