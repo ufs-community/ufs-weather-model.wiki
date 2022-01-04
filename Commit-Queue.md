@@ -12,7 +12,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Bin/Jiande | [#976](https://github.com/NCAR/ccpp-physics/pull/976), [#974](https://github.com/NCAR/ccpp-physics/pull/974) | 12/29 | Done | add new test, does not change current results |
 | Dom | [#947](https://github.com/NCAR/ccpp-physics/pull/947)  | 12/30  | Done | change results |
 | Wen | [#968](https://github.com/NCAR/ccpp-physics/pull/968)  | 1/3  | Done | change results |
-| Sam/Grant/Raffaele | [#968](https://github.com/NCAR/ccpp-physics/pull/981)  | 1/4  |  | change results |
+| Sam/Grant/Raffaele | [#981](https://github.com/NCAR/ccpp-physics/pull/981)  | 1/4  |  | change results |
 | Greg | [#809](https://github.com/NCAR/ccpp-physics/pull/809)  | 1/5 |  | change results |
 | Raffaele | [#812](https://github.com/NCAR/ccpp-physics/pull/812)  |  1/7 |  | change results |
 
