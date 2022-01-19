@@ -3,7 +3,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
 | Greg | [#1005](https://github.com/ufs-community/ufs-weather-model/pull/1005)(ccpp,[#809](https://github.com/NCAR/ccpp-physics/pull/809))  | 1/18 | done | change results |
-| Chunxi/Dave | [#995](https://github.com/ufs-community/ufs-weather-model/pull/995), [#992](https://github.com/ufs-community/ufs-weather-model/pull/992)  |  1/19 | | does not change current baseline |
+| Chunxi/Dave | [#995](https://github.com/ufs-community/ufs-weather-model/pull/995), [#992](https://github.com/ufs-community/ufs-weather-model/pull/992)  |  1/19 | Done | does not change current baseline |
 | Dom | [#1000](https://github.com/ufs-community/ufs-weather-model/pull/1000)  | 1/20 |  | change results |
 | Bin | [#1004](https://github.com/ufs-community/ufs-weather-model/pull/1004), [#1008](https://github.com/ufs-community/ufs-weather-model/pull/1008)   | 1/21 | | does not change results |
 | Minsuk | [#1009](https://github.com/ufs-community/ufs-weather-model/pull/1009)  | 1/24 |  | does not change current baseline |
