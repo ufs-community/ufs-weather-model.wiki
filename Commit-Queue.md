@@ -11,6 +11,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Dom | [#1013](https://github.com/ufs-community/ufs-weather-model/pull/1013)  | 1/26 | Done | does not change results |
 | Jun | [#1018](https://github.com/ufs-community/ufs-weather-model/pull/1018)  | 1/27 |  | does not change results |
 | Ali | [#1022](https://github.com/ufs-community/ufs-weather-model/pull/1022)  | 1/28 |  | does not change results |
+| Grant | [#1025](https://github.com/ufs-community/ufs-weather-model/pull/1025)  | 1/31 |  | does not change current results | 
 | Jeff | [#982](https://github.com/ufs-community/ufs-weather-model/pull/982)  |  | on hold | change results |
 
 
