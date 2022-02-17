@@ -8,6 +8,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Raffaele | [#1049](https://github.com/ufs-community/ufs-weather-model/pull/1049)  | 2/18 |  | does not change results |
 | Denise | [#1045](https://github.com/ufs-community/ufs-weather-model/pull/1045)  | 2/22 |  | does not change results |
 | Matt | [#1050](https://github.com/ufs-community/ufs-weather-model/pull/1050)  | 2/23 |  | change results |
+| Ted | [#1032](https://github.com/ufs-community/ufs-weather-model/pull/1032)  | 2/24 |  | change results |
 
 
 
