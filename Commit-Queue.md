@@ -5,7 +5,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Bin | [#1070](https://github.com/ufs-community/ufs-weather-model/pull/1070) | 3/14 | Done | does not current change results|
 | Jessica | [#1089](https://github.com/ufs-community/ufs-weather-model/pull/1089)  | 3/16 | Done | does not change results |
 | Dušan | [#1073](https://github.com/ufs-community/ufs-weather-model/pull/1073)  | 3/17 | Done |  change results |
-| Ratko | [#1084](https://github.com/ufs-community/ufs-weather-model/pull/1084)  | 3/17 | |  does not change current results |
+| Ratko | [#1084](https://github.com/ufs-community/ufs-weather-model/pull/1084)  | 3/17 | Done |  does not change current results |
 | Dusan | [#1087](https://github.com/ufs-community/ufs-weather-model/pull/1087)  | 3/18 | |  change results |
 | Denise | [#909](https://github.com/ufs-community/ufs-weather-model/pull/909)  | 3/22 | on hold, ICs not ready |  change results |
 | Dustin | [#1090](https://github.com/ufs-community/ufs-weather-model/pull/1090)  | 3/21 | on hold until cpld decomposition issue is resolved |  change results |
