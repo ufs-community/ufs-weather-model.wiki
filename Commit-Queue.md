@@ -6,11 +6,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Helin | [#1095](https://github.com/ufs-community/ufs-weather-model/pull/1095)  |3/29  | Done |  change results |
 | Mike | [#1110](https://github.com/ufs-community/ufs-weather-model/pull/1110)  | 3/30 | Done |  change results |
 | Dušan | [#1146](https://github.com/ufs-community/ufs-weather-model/pull/1146)  | 3/31 | Done |  does not change results |
-| Bin | [#1104](https://github.com/ufs-community/ufs-weather-model/pull/1104)  | 3/31 |  |  current results |
+| Bin | [#1104](https://github.com/ufs-community/ufs-weather-model/pull/1104)  | 3/31 | GOCART test failed, on hold |  current results |
 | Chunxi | [#1120](https://github.com/ufs-community/ufs-weather-model/pull/1120)  | 4/1 |  |  change results |
 | Brian/Jong |  [#1137](https://github.com/ufs-community/ufs-weather-model/pull/1137), [#1141](https://github.com/ufs-community/ufs-weather-model/pull/1141)  | 4/4 |  |  change results |
 | Dustin | [#1090](https://github.com/ufs-community/ufs-weather-model/pull/1090) | 4/5 |  |  change results|
-| Dom | [#1130](https://github.com/ufs-community/ufs-weather-model/pull/1130)  | 4/6 |  |  does not change results |
+| Dom/Jiande | [#1130](https://github.com/ufs-community/ufs-weather-model/pull/1130),[#1149](https://github.com/ufs-community/ufs-weather-model/pull/1149)   | 4/6 |  |  does not change results |
 
 
 
