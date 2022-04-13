@@ -7,7 +7,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Dom/Jessica | [#1130](https://github.com/ufs-community/ufs-weather-model/pull/1130), [#1142](https://github.com/ufs-community/ufs-weather-model/pull/1142)  | 4/12 | Done |  does not change results |
 | Jeff | [#1152](https://github.com/ufs-community/ufs-weather-model/pull/1152)  | 4/13 | on hold |  issue with gnu compiler, change results|
 | Denise | [#909](https://github.com/ufs-community/ufs-weather-model/pull/909)  | 4/14  |  |  change results |
-| Clara | [#1143](https://github.com/ufs-community/ufs-weather-model/pull/1143)  | 4/15  |  |  does not change results |
+| Clara | [#1143](https://github.com/ufs-community/ufs-weather-model/pull/1143)  | 4/15  |  |  change results |
 | Bin | [#1156](https://github.com/ufs-community/ufs-weather-model/pull/1156)  | 4/18  |  |  does not change results |
 | Yunheng | [#1164](https://github.com/ufs-community/ufs-weather-model/pull/1164)  | 4/19  |  |  does not change current results |
 
