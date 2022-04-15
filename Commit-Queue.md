@@ -6,10 +6,11 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Bin | [#1104](https://github.com/ufs-community/ufs-weather-model/pull/1104)  | 4/11  | Done |  current results |
 | Dom/Jessica | [#1130](https://github.com/ufs-community/ufs-weather-model/pull/1130), [#1142](https://github.com/ufs-community/ufs-weather-model/pull/1142)  | 4/12 | Done |  does not change results |
 | Denise | [#909](https://github.com/ufs-community/ufs-weather-model/pull/909)  | 4/15  |  |  change results |
-| Jeff | [#1152](https://github.com/ufs-community/ufs-weather-model/pull/1152)  | 4/15 | |  issue with gnu compiler, change results|
-| Clara | [#1143](https://github.com/ufs-community/ufs-weather-model/pull/1143)  | 4/18  |  |  change results |
-| Bin | [#1156](https://github.com/ufs-community/ufs-weather-model/pull/1156)  | 4/19  |  |  does not change results |
-| Yunheng | [#1164](https://github.com/ufs-community/ufs-weather-model/pull/1164)  | 4/20  |  |  does not change current results |
+| Jeff | [#1152](https://github.com/ufs-community/ufs-weather-model/pull/1152)  | 4/18 |  |  change results|
+| Jongil/Chunxi | [#1176](https://github.com/ufs-community/ufs-weather-model/pull/1176)  | 4/19 | | change results|
+| Clara | [#1143](https://github.com/ufs-community/ufs-weather-model/pull/1143)  | 4/20  |  |  change results |
+| Bin | [#1156](https://github.com/ufs-community/ufs-weather-model/pull/1156)  | 4/20  |  |  does not change results |
+| Yunheng | [#1164](https://github.com/ufs-community/ufs-weather-model/pull/1164)  | 4/21  |  |  does not change current results |
 
 
 
