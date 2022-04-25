@@ -3,7 +3,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
 | Grant | [#1175](https://github.com/ufs-community/ufs-weather-model/pull/1175)  | 4/22 | Done |  change results|
-| Ted | [#1158](https://github.com/ufs-community/ufs-weather-model/pull/1158)  | 4/25  |  |  change results |
+| Ted | [#1158](https://github.com/ufs-community/ufs-weather-model/pull/1158)  | 4/25  | on hold  |  issue with regional_3km_wofs decomposition test, change results |
 | Clara | [#1143](https://github.com/ufs-community/ufs-weather-model/pull/1143)  | 4/26  |  |  change results |
 | Bin | [#1156](https://github.com/ufs-community/ufs-weather-model/pull/1156)  | 4/27  |  |  does not change results |
 | Yunheng | [#1164](https://github.com/ufs-community/ufs-weather-model/pull/1164)  | 4/28  |  |  does not change current results |
