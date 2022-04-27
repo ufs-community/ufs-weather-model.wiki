@@ -3,11 +3,15 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
 | Grant | [#1175](https://github.com/ufs-community/ufs-weather-model/pull/1175)  | 4/22 | Done |  change results|
-| Ted | [#1158](https://github.com/ufs-community/ufs-weather-model/pull/1158)  | 4/25  | on hold  |  issue with regional_3km_wofs decomposition test, change results |
-| Clara | [#1143](https://github.com/ufs-community/ufs-weather-model/pull/1143)  | 4/26  |  |  change results |
+| Ted | [#1158](https://github.com/ufs-community/ufs-weather-model/pull/1158)  | 4/25  | on hold  |  issue with regional_3km_wofs decomposition/restart test, change results |
+| Clara | [#1143](https://github.com/ufs-community/ufs-weather-model/pull/1143)  | 4/26  | on hold |  waiting for ORT to finish, change results |
 | Bin | [#1156](https://github.com/ufs-community/ufs-weather-model/pull/1156)  | 4/27  |  |  does not change results |
 | Yunheng | [#1164](https://github.com/ufs-community/ufs-weather-model/pull/1164)  | 4/28  |  |  does not change current results |
 | Li | [#1182](https://github.com/ufs-community/ufs-weather-model/pull/1182)  | 4/29  |  |  does not change current results |
+| Dusan | [#1171](https://github.com/ufs-community/ufs-weather-model/pull/1171)  | 5/2  |  |  change current results |
+| Denise | [#1189](https://github.com/ufs-community/ufs-weather-model/pull/1189)  | 5/3  |  |  does not change current results |
+| Chunxi | [#1196](https://github.com/ufs-community/ufs-weather-model/pull/1196)  | 5/4  |  |  change current results |
+
 
 
 
