@@ -8,8 +8,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Sam | [#1206](https://github.com/ufs-community/ufs-weather-model/pull/1206)  | 5/25  |  |  does not change results |
 | Bin | [#1227](https://github.com/ufs-community/ufs-weather-model/pull/1227)  | 5/25  |  |  does not change results |
 | Lisa | [#1187](https://github.com/ufs-community/ufs-weather-model/pull/1187)  | 5/26  |  |  change results |
-| Ufuk | [#1157](https://github.com/ufs-community/ufs-weather-model/pull/1157)  |  Pending on ORT |  | does not change current change results |
+| Denise | [#1218](https://github.com/ufs-community/ufs-weather-model/pull/1218)  | 5/27  |  |  change results |
+| Jianping | [#1212](https://github.com/ufs-community/ufs-weather-model/pull/1212)  | 5/27  |  |  change results |
 | Jesse | [#1077](https://github.com/ufs-community/ufs-weather-model/pull/1077)  | Pending on app testing  |  | does not change results |
+| Ufuk | [#1157](https://github.com/ufs-community/ufs-weather-model/pull/1157)  |  Pending on ORT |  | does not change current change results |
 
 
 
