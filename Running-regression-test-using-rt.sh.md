@@ -92,6 +92,7 @@ rt.sh calls:
     * -r: use Rocoto workflow manager
     * -e: use ecFlow workflow manager
     * -h: display help (same as ./rt.sh)
+* Developers may need to change the QUEUE or ACCNR in ufs-weather-model/tests/rt.sh to run rt.sh.
 
 ## Run Full Regression Tests
 * If you make code changes that are not expected to change simulation results, you can run full regression tests afterward to demonstrate your changes do not break anything
