@@ -22,7 +22,6 @@ This page is under construction
   export CMAKE_FLAGS="-DAPP=S2S -DCCPP_SUITES=FV3_GFS_2017_coupled,FV3_GFS_v16_coupled"
   ./build.sh
 ```
-
   * build using one-line command, several examples:
 
 Build the ufs-weather-model ATM app (standalone ATM):
@@ -61,7 +60,7 @@ Build the ufs-weather-model NemsDATM app (NemsDATM/ocean/ice):
    CMAKE_FLAGS="-DAPP=DATM_NEMS" ./build.sh >output 2>&1 &
 ```
 
-In each case, the executable will be build/ufs_model
+In each case, the executable will be build/ufs_model. The CCPP_SUITES file used must be an existing SDF. To be sure you are using a current SDF, reference the available options in tests/rt.conf or check the files located in ``FV3/ccpp/suites``.
 
 If you edit source code files, just run the same command again. CMake does not need to be cleaned (as much).
 
