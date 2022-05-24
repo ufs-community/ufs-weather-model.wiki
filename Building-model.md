@@ -68,6 +68,7 @@ If you edit source code files, just run the same command again. CMake does not n
 - File location is `ufs-weather-model/tests`
 - Sets up environment variables and calls build.sh
 - Used by ufs-weather-model/tests/rt.sh
+- Most useful for debugging purposes, when repetitive compilation is desired for use within a sandbox (run directory).
 
 ## How to feed build options to compile.sh
 - For examples, see the second column of rows that start with `COMPILE` in `ufs-weather-model/tests/rt.conf`
@@ -82,6 +83,17 @@ If you edit source code files, just run the same command again. CMake does not n
   - `-DCCPP_SUITES=FV3_GFS_v16`
   - `-DCCPP_SUITES=FV3_GFS_v16_coupled_p8`
 - Build in debug mode
-  - `DEBUG=Y`
+  - `DDEBUG=ON`
 - Putting build options together, e.g.,
   - `-DCCPP_SUITES=FV3_GFS_v16_coupled_p8 -DAPP=S2SWA`
+
+ Example:
+
+```
+./compile.sh hera.intel '-DAPP=S2SWA -DCCPP_SUITES=FV3_GFS_v16_coupled_nsstNoahmpUGWPv1,FV3_GFS_v17_coupled_p8' '' YES NO 2>&1 | tee compile.log
+```
+
+This will compile the S2SWA application on Hera using the Intel compiler and two SDFs. It will clean the entire build directory prior to starting compilation, but will not clean the build directory afterwards. 
+
+
+
