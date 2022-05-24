@@ -3,13 +3,13 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
 | Jun | [#1221](https://github.com/ufs-community/ufs-weather-model/pull/1221)  | 5/21  | Done |  change results |
-| Ali | [#1228](https://github.com/ufs-community/ufs-weather-model/pull/1221) | 5/23  |  |  does not change results |
-| Grant | [#924](https://github.com/ufs-community/ufs-weather-model/pull/924)  | 5/24  |  |  does not change results |
-| Sam | [#1206](https://github.com/ufs-community/ufs-weather-model/pull/1206)  | 5/25  |  |  does not change results |
-| Bin | [#1227](https://github.com/ufs-community/ufs-weather-model/pull/1227)  | 5/25  |  |  does not change results |
-| Jianping | [#1212](https://github.com/ufs-community/ufs-weather-model/pull/1212)  | 5/25 |  |  does not change results |
-| Lisa | [#1187](https://github.com/ufs-community/ufs-weather-model/pull/1187)  | 5/26  |  |  does not change current results |
-| Denise | [#1218](https://github.com/ufs-community/ufs-weather-model/pull/1218)  | 5/27  |  |  change results |
+| Ali | [#1228](https://github.com/ufs-community/ufs-weather-model/pull/1221) | 5/23  | RT issue, on hold | does not change results |
+| Grant | [#924](https://github.com/ufs-community/ufs-weather-model/pull/924)  | 5/25  |  |  does not change results |
+| Sam | [#1206](https://github.com/ufs-community/ufs-weather-model/pull/1206)  | 5/26  |  |  does not change results |
+| Bin | [#1227](https://github.com/ufs-community/ufs-weather-model/pull/1227)  | 5/26  |  |  does not change results |
+| Jianping | [#1212](https://github.com/ufs-community/ufs-weather-model/pull/1212)  | 5/26 |  |  does not change results |
+| Lisa | [#1187](https://github.com/ufs-community/ufs-weather-model/pull/1187)  | 5/27  |  |  does not change current results |
+| Denise | [#1218](https://github.com/ufs-community/ufs-weather-model/pull/1218)  | 5/31  |  |  change results |
 | Jesse | [#1077](https://github.com/ufs-community/ufs-weather-model/pull/1077)  | Pending on app testing  |  | does not change results |
 | Ufuk | [#1157](https://github.com/ufs-community/ufs-weather-model/pull/1157)  |  Pending on ORT |  | does not change current results |
 
