@@ -12,6 +12,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Denise | [#1218](https://github.com/ufs-community/ufs-weather-model/pull/1218)  | 5/31  |  |  change results |
 | Jesse | [#1077](https://github.com/ufs-community/ufs-weather-model/pull/1077)  | Pending on app testing  |  | does not change results |
 | Ufuk | [#1157](https://github.com/ufs-community/ufs-weather-model/pull/1157)  |  Pending on ORT |  | does not change current results |
+| Denise | [#1131](https://github.com/ufs-community/ufs-weather-model/pull/1131)  | Pending on #1228  |  |  change results |
 
 
 
