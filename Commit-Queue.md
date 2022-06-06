@@ -8,6 +8,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Chunxi | [#1192](https://github.com/ufs-community/ufs-weather-model/pull/1192)  | 6/9  |  | change results |
 | Ufuk | [#1157](https://github.com/ufs-community/ufs-weather-model/pull/1157)  |  6/10 |  | does not change current results |
 | Helin | [#1224](https://github.com/ufs-community/ufs-weather-model/pull/1224)  | 6/13  |  | change results |
+| Jiande | MOM6 update   | coming  |  | change results |
 
 
 
