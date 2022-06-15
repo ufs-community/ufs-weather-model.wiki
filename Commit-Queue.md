@@ -9,6 +9,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Sam | [#1266](https://github.com/ufs-community/ufs-weather-model/pull/1266)  | 6/14  | Done  | change results |
 | Helin | [#1224](https://github.com/ufs-community/ufs-weather-model/pull/1224)  | 6/15  |  | change results |
 | Jiande/Dom | [#1256](https://github.com/ufs-community/ufs-weather-model/pull/1256), [#1230](https://github.com/ufs-community/ufs-weather-model/pull/1230)   | 6/16  |  | does not change results |
+| Sam | [#1257](https://github.com/ufs-community/ufs-weather-model/pull/1257)  | 6/17  |  | change results |
 | Chunxi | [#1192](https://github.com/ufs-community/ufs-weather-model/pull/1192)  |   | on hold, ORT issue | change results |
 
 
