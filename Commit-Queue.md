@@ -6,7 +6,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Jiande | [#1256](https://github.com/ufs-community/ufs-weather-model/pull/1256)  | 6/21  | Done | does not change results |
 | Dom | [#1230](https://github.com/ufs-community/ufs-weather-model/pull/1230)  | 6/21  | Done | does not change results |
 | Denise | [#1273](https://github.com/ufs-community/ufs-weather-model/pull/1273)  | 6/21  |  | does not change results |
-| Denise | [#1279](https://github.com/ufs-community/ufs-weather-model/pull/1279)  | 6/21  |  | does not change results |
+| Denise | [#1279](https://github.com/ufs-community/ufs-weather-model/pull/1279)  | 6/21  | Done | does not change results |
 | Dusan | [#1265](https://github.com/ufs-community/ufs-weather-model/pull/1265)   | 6/23  |  | change results |
 | Brian | [#1272](https://github.com/ufs-community/ufs-weather-model/pull/1272)   | 6/23  |  | change results |
 | Rusty/Jun | [#1275](https://github.com/ufs-community/ufs-weather-model/pull/1275)  | 6/27  |  | does not change results |
