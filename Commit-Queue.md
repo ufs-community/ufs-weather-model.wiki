@@ -4,7 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :---  | :---                | :---                    | :---   | :---    |
 | Chunxi | [#1192](https://github.com/ufs-community/ufs-weather-model/pull/1192)  | 7/05  | Open  | change results |
 | Denise | [#1292](https://github.com/ufs-community/ufs-weather-model/pull/1292)  | 7/06-07  | Open | change results |
-| Chunxi | [#1303](https://github.com/ufs-community/ufs-weather-model/pull/1303)  | 7/07-08  | Open | change results |
+| Chunxi | [#1303](https://github.com/ufs-community/ufs-weather-model/pull/1303)  | 7/07-08  | Draft | change results |
 | Wen    | [#1286](https://github.com/ufs-community/ufs-weather-model/pull/1286)  |  7/08 | Open | change results |
 | Sam    | [#1215](https://github.com/ufs-community/ufs-weather-model/pull/1215)  |  7/11 | Open | change results |
 | Denise | [#1269](https://github.com/ufs-community/ufs-weather-model/pull/1269)  |  7/12 | Open | change results |
