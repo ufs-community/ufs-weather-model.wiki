@@ -4,16 +4,15 @@ The regression test policy for the UFS weather model follows the general princip
 
 | Platform  | Responsibility for tests | Test coverage | Status |
 | ----------| ------------------------ | ------------- | ------ |
-| NOAA **WCOSS Dell P3** with default Intel 18 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA **WCOSS Cray** with default Intel 18 software stack  | EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Hera** with default Intel 18 software stack| EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Hera** with GNU 9.1.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
-| NOAA RDHPC **Gaea** with default Intel18 software stack | EMC/DTC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Jet** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
-| MSU **Orion** with default Intel 18 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NCAR CISL **Cheyenne** with Intel19/SGI MPI software stack | EMC/DTC | EMC-PROD tests (rt.conf) | Implemented |
-| NCAR CISL **Cheyenne** with GNU 9.1.0/SGI MPI software stack  | EMC/DTC | EMC-PROD tests (rt_gnu.conf) | Implemented |
-| AWS with docker container using GNU 9.3.0 software stack | EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
+| NOAA WCOSS2 with default Intel 19 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Hera** with default Intel 2022 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Hera** with GNU 9.1.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt_gnu.conf) | Implemented |
+| NOAA RDHPC **Gaea** with default Intel 2021 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Jet** with default Intel 2022 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| MSU **Orion** with default Intel 2022 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
+| NCAR CISL **Cheyenne** with Intel2022/SGI MPI software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NCAR CISL **Cheyenne** with GNU 10.1.0/SGI MPI software stack  | EPIC/EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
+| AWS with docker container using GNU 9.3.0 software stack | EPIC/EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 
 # Tier-2 platforms
 
