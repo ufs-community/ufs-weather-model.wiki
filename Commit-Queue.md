@@ -2,17 +2,13 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Chunxi | [#1192](https://github.com/ufs-community/ufs-weather-model/pull/1192)  | 7/05  | Done  | change results |
-| Denise | [#1292](https://github.com/ufs-community/ufs-weather-model/pull/1292)  | 7/06-07  | Done | change results |
-| Chunxi | [#1311](https://github.com/ufs-community/ufs-weather-model/pull/1311)  | 7/07-08  | Done | change results, nic ice file size |
-| Wen    | [#1286 + #1272](https://github.com/ufs-community/ufs-weather-model/pull/1286)  |  7/13 | Done | change results |
 | Sam    | [#1215](https://github.com/ufs-community/ufs-weather-model/pull/1215)  |  7/14 | Open | add new BL |
-| Denise | [#1269](https://github.com/ufs-community/ufs-weather-model/pull/1269)  |  7/15 | Open | change results |
-| Jiande | [#1302](https://github.com/ufs-community/ufs-weather-model/pull/1302)  |  7/18 | Open | change results |
-| Bin    | [#1287](https://github.com/ufs-community/ufs-weather-model/pull/1287)  |  7/19 | Open | change results |
-| Brian  | [#1272](https://github.com/ufs-community/ufs-weather-model/pull/1272)  |   | Done | change results |
-
-
+| Denise | [#1269](https://github.com/ufs-community/ufs-weather-model/pull/1269)  |  7/18 | Open | change results |
+| Jiande | [#1302](https://github.com/ufs-community/ufs-weather-model/pull/1302)  |  7/19 | Open | change results |
+| Bin    | [#1287](https://github.com/ufs-community/ufs-weather-model/pull/1287)  |  7/20 | Open | change results |
+| Dusan/David  | [#1307](https://github.com/ufs-community/ufs-weather-model/pull/1307) + [#1319](https://github.com/ufs-community/ufs-weather-model/pull/1319)  | 7/22  | Open |  |
+| Dusan/Jun  | [#1317](https://github.com/ufs-community/ufs-weather-model/pull/1317) + [#1328](https://github.com/ufs-community/ufs-weather-model/pull/1328) + [#1305](https://github.com/ufs-community/ufs-weather-model/pull/1305) | 7/25  | Open |  |
+| Dom  | [#1330](https://github.com/ufs-community/ufs-weather-model/pull/1330)    | 7/26  | Open |  |
 
 
 
