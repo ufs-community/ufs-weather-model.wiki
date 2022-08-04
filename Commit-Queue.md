@@ -4,7 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :---  | :---                | :---                    | :---   | :---    |
 |Jessica| [#1353](https://github.com/ufs-community/ufs-weather-model/pull/1353)    | 7/29  | Done | change result/new input |
 | Bin/Dom/Brian   | [#1338](https://github.com/ufs-community/ufs-weather-model/pull/1338) + [#1330](https://github.com/ufs-community/ufs-weather-model/pull/1330) + [#1349](https://github.com/ufs-community/ufs-weather-model/pull/1349)   | 8/02  | Open |       |
-| Ali/Jun  | [#1341](https://github.com/ufs-community/ufs-weather-model/pull/1341)+[#1328](https://github.com/ufs-community/ufs-weather-model/pull/1328)    | 8/04  | Open |  |
+| Ali/Jun  | [#1364](https://github.com/ufs-community/ufs-weather-model/pull/1364)+[#1328](https://github.com/ufs-community/ufs-weather-model/pull/1328)    | 8/04  | Open |  |
 | Jun   | [#1305](https://github.com/ufs-community/ufs-weather-model/pull/1305)    | 8/08  | Open |       |
 | Jiande| [#1358](https://github.com/ufs-community/ufs-weather-model/pull/1358)    | 8/09  | Open |       |
 | Wen   | [#1360](https://github.com/ufs-community/ufs-weather-model/pull/1360)    | 8/10  | Open |       |
