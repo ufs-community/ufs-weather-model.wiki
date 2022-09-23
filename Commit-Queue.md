@@ -9,7 +9,6 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Dustin  | [#1394](https://github.com/ufs-community/ufs-weather-model/pull/1394)    | 9/16  | On hold |       |
 | Denise  | [#1407](https://github.com/ufs-community/ufs-weather-model/pull/1407)    | 9/19  | On hold | BL change      |
 | Dusan  | [#1414](https://github.com/ufs-community/ufs-weather-model/pull/1414)    | 9/19  | Done | BL change      |
-| Grant   | [#1410](https://github.com/ufs-community/ufs-weather-model/pull/1410)    | 9/20  | Open | BL change      |
 
 
 
