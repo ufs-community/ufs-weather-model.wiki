@@ -2,12 +2,10 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Grant   | [#1384](https://github.com/ufs-community/ufs-weather-model/pull/1384)    | 9/09-12  | Done |   BL change    |
-| Denise/Jiande   | [#1388](https://github.com/ufs-community/ufs-weather-model/pull/1388) + [#1401](https://github.com/ufs-community/ufs-weather-model/pull/1401)   | 9/12-13  | Done |   BL change    |
-| Denise  | [#1366](https://github.com/ufs-community/ufs-weather-model/pull/1366)    | 9/15  | Done |       |
-| Brian   | [#1405](https://github.com/ufs-community/ufs-weather-model/pull/1405)    | 9/14  | Done |       |
-| Denise  | [#1407](https://github.com/ufs-community/ufs-weather-model/pull/1407)    | 9/19  | On hold | BL change      |
-| Dusan  | [#1414](https://github.com/ufs-community/ufs-weather-model/pull/1414)    | 9/19  | Done | BL change      |
+| Jun/Sam/Ratko   | [#1425](https://github.com/ufs-community/ufs-weather-model/pull/1425) + [#1431](https://github.com/ufs-community/ufs-weather-model/pull/1431) +  [#1418](https://github.com/ufs-community/ufs-weather-model/pull/1418) | 9/26-27  | Open |       |
+| Dusan   | [#1434](https://github.com/ufs-community/ufs-weather-model/pull/1434)   | 9/28  | Open |   BL change    |
+| Sam  | [#1437](https://github.com/ufs-community/ufs-weather-model/pull/1437)    | 9/29  | Open |       |
+| Chunxi   | [#1438](https://github.com/ufs-community/ufs-weather-model/pull/1438)    | 9/30  | Open |       |
 
 
 
