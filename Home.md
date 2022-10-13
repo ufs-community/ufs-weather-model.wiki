@@ -32,7 +32,7 @@ The ufs-weather-model repository supports several UFS applications. It contains 
 |\|── fv3atm                    |        [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm)|
 |      └── atmos_cubed_sphere|           [https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere](https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere)|
 |      └──  ccpp/ccpp-framework         |      [https://github.com/NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework)|
-|      └── ccpp/ccpp-physics            |        [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
+|      └── ccpp/ccpp-physics            |        [https://github.com/ufs-community/ccpp-physics](https://github.com/ufs-community/ccpp-physics)|
 |\|── CDEPS-interface/CDEPS       |      [https://github.com/NOAA-EMC/CDEPS](https://github.com/NOAA-EMC/CDEPS)|
 |\|── MOM6-interface/MOM6         |      [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
 |\|── CICE-interface/CICE         |      [https://github.com/NOAA-EMC/CICE](https://github.com/NOAA-EMC/CICE)|
