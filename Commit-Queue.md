@@ -7,9 +7,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Michael   |  [#1488](https://github.com/ufs-community/ufs-weather-model/pull/1488)  | 12/19  | Done |  BL change      |
 | Dusan/Bin   |  [#1523](https://github.com/ufs-community/ufs-weather-model/pull/1523) + [#1541](https://github.com/ufs-community/ufs-weather-model/pull/1541) | 12/21  | Done |      |
 | Denise   |  [#1527](https://github.com/ufs-community/ufs-weather-model/pull/1527)  | 01/03  | Open | BL change     |
-| Eric  |  [#1529](https://github.com/ufs-community/ufs-weather-model/pull/1529)  | 12/27  | Open | BL change     |
-| Dusan/Brian/Phil   |  [#1535](https://github.com/ufs-community/ufs-weather-model/pull/1535) + [#1538](https://github.com/ufs-community/ufs-weather-model/pull/1538) + [#1547](https://github.com/ufs-community/ufs-weather-model/pull/1547)| 12/29  | Open |      |
-| Dustin   |  [#1522](https://github.com/ufs-community/ufs-weather-model/pull/1522) | 12/30  | Open |      |
+| Eric  |  [#1529](https://github.com/ufs-community/ufs-weather-model/pull/1529)  | 12/27  | On hold | BL change     |
+| Dusan/Brian/Phil   |  [#1535](https://github.com/ufs-community/ufs-weather-model/pull/1535) + [#1538](https://github.com/ufs-community/ufs-weather-model/pull/1538) | 12/29  | Open |      |
+| Dustin/Phil   |  [#1522](https://github.com/ufs-community/ufs-weather-model/pull/1522) + [#1547](https://github.com/ufs-community/ufs-weather-model/pull/1547) | 12/30  | Open |      |
 
 
 
