@@ -2,12 +2,12 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | Name	| Pull request number | Estimated Commit Date	| Status | Comment |
 | :---  | :---                | :---                    | :---   | :---    |
-| Dusan   |  [#1467](https://github.com/ufs-community/ufs-weather-model/pull/1467) | 12/14  | On hold |       |
-| Eric  |  [#1529](https://github.com/ufs-community/ufs-weather-model/pull/1529)  | 12/27  | On hold | BL change     |
-| Bin   |  [#1544](https://github.com/ufs-community/ufs-weather-model/pull/1544)  | 01/12  | Open |      |
-
-
-
+| Bin   |  [#1544](https://github.com/ufs-community/ufs-weather-model/pull/1544)  | 01/12  | Open | BL change     |
+| Eric  |  [#1529](https://github.com/ufs-community/ufs-weather-model/pull/1529)  | 01/17  | Open | BL change     |
+| Denise   |  [#1562](https://github.com/ufs-community/ufs-weather-model/pull/1562)  | 01/18  | Open |  BL change    |
+| David   |  [#1563](https://github.com/ufs-community/ufs-weather-model/pull/1563)  | 01/19  | Open |  BL change    |
+| Dusan   |  [#1566](https://github.com/ufs-community/ufs-weather-model/pull/1566)  | 01/23  | Open |      |
+| Kris   |  [#1531](https://github.com/ufs-community/ufs-weather-model/pull/1531)  | 01/24  | Open |      |
 
 
 
