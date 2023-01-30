@@ -4,7 +4,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | :--  | :---       | :---              | :---       | :---          | :---   | :---        | :---    |
 |  [#1582](https://github.com/ufs-community/ufs-weather-model/pull/1582) | Brian/Jong | Chunxi   | 01/26 |  Ready: upstream review done    | Done | YES | HR1 code fix
 | [#1529](https://github.com/ufs-community/ufs-weather-model/pull/1529) | | Eric  | 01/30  |  NOAHMP: not reviewed<br />FV3: not reviewed    | Waiting | YES     |
-| [#1570](https://github.com/ufs-community/ufs-weather-model/pull/1570) | | Denise   | 01/31 |      | Waiting |      |
+| [#1570](https://github.com/ufs-community/ufs-weather-model/pull/1570) | Zach/Brian | Denise   | 01/31 |      | Waiting |      |
 | [#1571](https://github.com/ufs-community/ufs-weather-model/pull/1571) | | Dustin   | 02/01  |     | Waiting | YES     |
 | [#1578](https://github.com/ufs-community/ufs-weather-model/pull/1578) | | Sadegh   | 02/02  |     | Waiting |      |
 
