@@ -8,13 +8,13 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | Dustin   |  [#1571](https://github.com/ufs-community/ufs-weather-model/pull/1571)  | 02/01  |     | Open | BL change     |
 | Sadegh   |  [#1578](https://github.com/ufs-community/ufs-weather-model/pull/1578)  | 02/02  |     | Open |      |
 
-| CM Assigned| Submitted by.	| PR # | Testing On | Review Status | Status | BL Changes? | Comment |
-| :---       | :---  | :---                | :---                         | :---          | :---   | :---        | :---    |
-| | Chunxi   |  [#1582](https://github.com/ufs-community/ufs-weather-model/pull/1582)  | 01/26 |  Ready: upstream review done    | Done | YES | HR1 code fix
-| | Eric  |  [#1529](https://github.com/ufs-community/ufs-weather-model/pull/1529)  | 01/30  |  NOAHMP: not reviewed<br />FV3: not reviewed    | Waiting | YES     |
-| | Denise   |  [#1570](https://github.com/ufs-community/ufs-weather-model/pull/1570)  | 01/31 |      | Waiting |      |
-| | Dustin   |  [#1571](https://github.com/ufs-community/ufs-weather-model/pull/1571)  | 02/01  |     | Waiting | YES     |
-| | Sadegh   |  [#1578](https://github.com/ufs-community/ufs-weather-model/pull/1578)  | 02/02  |     | Waiting |      |
+| PR # | CM Assigned| Submitted by.	| Testing On | Review Status | Status | BL Changes? | Comment |
+| :--  | :---       | :---              | :---       | :---          | :---   | :---        | :---    |
+|  [#1582](https://github.com/ufs-community/ufs-weather-model/pull/1582) |  | Chunxi   | 01/26 |  Ready: upstream review done    | Done | YES | HR1 code fix
+| [#1529](https://github.com/ufs-community/ufs-weather-model/pull/1529) | | Eric  | 01/30  |  NOAHMP: not reviewed<br />FV3: not reviewed    | Waiting | YES     |
+| [#1570](https://github.com/ufs-community/ufs-weather-model/pull/1570) | | Denise   | 01/31 |      | Waiting |      |
+| [#1571](https://github.com/ufs-community/ufs-weather-model/pull/1571) | | Dustin   | 02/01  |     | Waiting | YES     |
+| [#1578](https://github.com/ufs-community/ufs-weather-model/pull/1578) | | Sadegh   | 02/02  |     | Waiting |      |
 
 
 
