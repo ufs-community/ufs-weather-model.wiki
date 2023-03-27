@@ -2,13 +2,9 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR # | CM Assigned| Submitted by.	| Testing On | Review Status | Status | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---          | :---   | :---        | :---    |
-| [#1625](https://github.com/ufs-community/ufs-weather-model/pull/1625) |   Zach/Brian       |  Jessica | 03/09  |  reviewed  | Done |    |    |
-| [#1547](https://github.com/ufs-community/ufs-weather-model/pull/1547) |   Zach/Brian         |  Phil    | 03/13  |    reviewed       | Done |    BL change (one case)       |      |
-| [#1654](https://github.com/ufs-community/ufs-weather-model/pull/1654) |   Zach/Fernando/Brian         |  Grant/Jili    | 03/14  |    reviewed       | Done |           |      |
-| [#1636](https://github.com/ufs-community/ufs-weather-model/pull/1636) |            |  Joe     | 03/23  |     in review          | Open | BL change |      |
-| [#1642](https://github.com/ufs-community/ufs-weather-model/pull/1642) + [#1361](https://github.com/ufs-community/ufs-weather-model/pull/1361) |            |  Sam     | 03/21  |     reviewed      | Done | BL change |      |
-| [#1633](https://github.com/ufs-community/ufs-weather-model/pull/1633) |            |  Dusan   | 03/22  |    in review       | Open |           |      |
-| [#1656](https://github.com/ufs-community/ufs-weather-model/pull/1656) |   Jong     |  Brian   | 03/20  |     reviewed      | Done |           |      |
+| [#1658](https://github.com/ufs-community/ufs-weather-model/pull/1658) + [#1636](https://github.com/ufs-community/ufs-weather-model/pull/1636) |   Jong/Brian         |  Sam/Joe     | 03/24  |     reviewed      | Open | BL change |      |
+| [#1633](https://github.com/ufs-community/ufs-weather-model/pull/1633) + [#1673](https://github.com/ufs-community/ufs-weather-model/pull/1673)|            |  Dusan/Jessica   | 03/27  |           | Open |           |      |
+| [#1660](https://github.com/ufs-community/ufs-weather-model/pull/1660) |        |  Sam   | 03/28  |           | Open |           |      |
 
 
 
