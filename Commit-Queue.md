@@ -3,7 +3,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR # | CM Assigned| Submitted by.	| Testing On | Review Status | Status | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---          | :---   | :---        | :---    |
 | [#1658](https://github.com/ufs-community/ufs-weather-model/pull/1658) + [#1636](https://github.com/ufs-community/ufs-weather-model/pull/1636) |   Jong/Brian         |  Sam/Joe     | 03/24  |     reviewed      | Done | BL change |      |
-| [#1633](https://github.com/ufs-community/ufs-weather-model/pull/1633) + [#1673](https://github.com/ufs-community/ufs-weather-model/pull/1673)|   Zach/Brian         |  Dusan/Jessica   | 03/27  |           | Open |           |      |
+| [#1633](https://github.com/ufs-community/ufs-weather-model/pull/1633) + [#1673](https://github.com/ufs-community/ufs-weather-model/pull/1673)|   Zach/Brian         |  Dusan/Jessica   | 03/27  |    reviewed       | Open |           |      |
 | [#1660](https://github.com/ufs-community/ufs-weather-model/pull/1660) + [#1646](https://github.com/ufs-community/ufs-weather-model/pull/1646) |        |  Sam/Tanya   | 03/28-29  |           | Open |    BL change       |      |
 | [#1672](https://github.com/ufs-community/ufs-weather-model/pull/1672) |        |  Denise| 03/30  |           | Open |           |      |
 | [#1677](https://github.com/ufs-community/ufs-weather-model/pull/1677) |        |  Lisa  | 04/03  |           | Open |           |      |
