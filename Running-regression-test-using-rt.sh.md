@@ -1,6 +1,6 @@
 ### NOTE: THIS PAGE IS UNDER CONSTRUCTION
 
-**Update 05/31/2023:** On May 31st, 2023, the argument `-a` was added for users to provide their HPC account to access the queues. Intel/GNU tests are now in the same rt.conf. opnReqTests script will run only supported cases if -c is not provided. Logs now provide hash information.
+**Update 05/31/2023:** On May 31st, 2023, Major updates to this wiki were made. The most recent RT changes bring in: the argument `-a` was added for users to provide their HPC account to access the queues. Intel/GNU tests are now in the same rt.conf. opnReqTests script will run only supported cases if -c is not provided. Logs now provide hash information.
 
 **Update 01/06/2021:** On January 6, 2021, the argument `-f` was removed. Adding it will force `rt.sh` to exit immediately. The default for `rt.sh` is to run the full regression tests in `rt.conf` unless `-l xyz.conf` is provided.
 
@@ -108,26 +108,24 @@ rt.sh calls:
   * -n  run single test <name>"
   * -r  use Rocoto workflow manager"
   * -w  for weekly_test, skip comparing baseline results"
-  * -d  delete run direcotries that are not used by other tests"
+  * -d  delete run directories that are not used by other tests"
 
 ## Run Full Regression Tests
 * If you make code changes that are not expected to change simulation results, you can run full regression tests afterward to demonstrate your changes do not break anything
-* Currently, there are 14 standard regression tests on Hera and Orion
-* In ufs-s2s-model/tests/ directory, use any one of the following:
-    * $ ./rt.sh -f >output 2>&1 &
-    * $ ./rt.sh -f -e (use ecFlow)
-    * $ ./rt.sh -fr (use Rocoto)
-    * $ ./rt.sh -fek (use ecFlow, keep run directory for post-run diagnosis)
+* Currently, there are over 150 standard regression tests built and run on supported TIER-1 platforms.
+* In ufs-weather-model/tests/ directory, use any one of the following:
+    * $ ./rt.sh -a <account> >output 2>&1 & (run rt.sh using HPC account <account>)
+    * $ ./rt.sh -e >output 2>&1 &(use ecFlow)
+    * $ ./rt.sh -r >output 2>&1 &(use Rocoto)
+    * $ ./rt.sh -ek >output 2>&1 &(use ecFlow, keep run directory for post-run diagnosis)
 
 ## Run a Single Regression Test
 * Create a file, say my_test.conf, with a single COMPILE and a single RUN
     * $ cp rt.conf my_test.conf
     * $ vi my_test.conf
     * $ ./rt.sh -l my_test.conf
-* Or make a copy of original rt.conf file
-    * $ cp rt.conf rt.conf.orig
-    * $ vi rt.conf
-    * $ ./rt.sh -f
+* Or use -n option
+    * $ ./rt.sh -n cpld_control_p8 >output 2>&1 &
 
 ## Create a New Baseline of Existing Test 
 
@@ -163,17 +161,17 @@ rt.sh calls:
 * $ cp ../NEMS/exe/NEMS.x fcst_0.exe
 * $ cp ../NEMS/src/conf/modules.nems modules.fcst_0
     * This module file needs to be identical to the one you used for build
-* $ ./rt.sh -f
+* $ ./rt.sh
 * This approach does not work with workflow managers because RUN depends on COMPILE
 
 ## Output Files and Log Files for Diagnosis
 * Summary files
-   * Hera: RegressionTests_hera.intel.log, Compile_hera.intel.log
-   * Orion: RegressionTests_orion.intel.log, Compile_orion.intel.log
+   * Hera: RegressionTests_hera.log
+   * Orion: RegressionTests_orion.log
    * MISSING file, MISSING baseline, OK, NOT OK...
 * ./rt.sh >output 2>&1 &: output of rt.sh
-* Log files in log_hera.intel/ and log_orion.intel/
-    * compile_*.log: output of compile.sh and GNUmakefile
+* Log files in log_hera/ and log_orion/
+    * compile_*.log: output of compile.sh
     * run_*.log: output of run_test.sh
 * Run directory RUNDIR_ROOT/
     * <test-name> subdir: contains all files necessary for simulation, e.g., sbatch job_card
