@@ -2,7 +2,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 
 | PR # | CM Assigned| Submitted by.	| Testing On | Review Status | Status | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---          | :---   | :---        | :---    |
-| [#1769](https://github.com/ufs-community/ufs-weather-model/pull/1769) |              |  Sam     | 06/16  |    | Open          |BL Change| on-going    |
+| [#1769](https://github.com/ufs-community/ufs-weather-model/pull/1769) |   Zach/Brian |  Sam     | 06/16  |    | Open          |BL Change| on-going    |
 | [#1795](https://github.com/ufs-community/ufs-weather-model/pull/1795) |              |  Haiqin  | 06/20  |    | Open          |BL Change| need approval for BL change cases    |
 | [#1775](https://github.com/ufs-community/ufs-weather-model/pull/1775) |              |  Jili    | 06/21  |    | Open          |         | need logs, revert ccpp #76 change |
 | [#1776](https://github.com/ufs-community/ufs-weather-model/pull/1776) |              |  Bin     | 06/22  |    | Open          |BL Change|     |
