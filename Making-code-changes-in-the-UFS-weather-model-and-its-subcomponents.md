@@ -26,6 +26,7 @@
 * [Pushing code and PR's](#pushing-code-and-pr's)
     * [Setting up remotes](#setting-up-remotes)
     * [Pushing Changes](#pushing-changes)
+    * [Syncing latest HEAD](#syncing-latest-head)
     * [Creating GitHub Issues for UFS](#creating-github-issues-for-ufs)
     * [Pull Requests](#pull-requests)
         * [Before making a UFS PR](#before-making-a-ufs-pr)
@@ -276,6 +277,29 @@ Once all of your commits have been completed and you've passed all the regressio
     ```
     * NOTE: Make sure you choose the remote of origin as that is where your personal fork of the authoritative repository is.
     * NOTE: Make sure to match the branch name you created earlier (i.e. feature/newfeaturename).
+### Syncing latest HEAD
+1. Add a remote pointing to the authoritative repository, if you haven't done so already:
+   ```shell
+   git remote add upstream https://github.com/ufs-community/ufs-weather-model
+   ```
+2. Fetch the authoritative repository using:
+   ```shell
+   git fetch upstream
+   ```
+3. Merge the upstream/develop branch into your branch:
+   ```shell
+   git merge upstream/develop
+   ```
+4. Push back to your fork:
+   ```shell
+   git push origin BRANCH_NAME
+   * where BRANCH_NAME is the name of the branch that you are actively working
+   ```
+5. Moving forward, you can use:
+   ```shell
+   git remote update
+   ```
+to update the upstream branches and resync.
 ### Creating GitHub Issues for UFS
 * All the development work needs to have an issue associated with it.
 * Two categories:
