@@ -3,7 +3,7 @@ The issue numbers and pull request number below refer to the issues/PRs in the g
 | PR # | CM Assigned| Submitted by.	| Testing On | Review Status | Status | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---          | :---   | :---        | :---    |
 | [#1831](https://github.com/ufs-community/ufs-weather-model/pull/1831) |              |  Dusan  | 07/24     |        | merged |BL Change|  |
-| [#1842](https://github.com/ufs-community/ufs-weather-model/pull/1842) |              |  Denise |07/31-08/01|        | Open ||  |
+| [#1842](https://github.com/ufs-community/ufs-weather-model/pull/1842) |              |  Denise |07/31-08/01|        | merged||  |
 | [#1734](https://github.com/ufs-community/ufs-weather-model/pull/1734) |              |  Grant  |08/01-08/02|        | Open |BL Change|  |
 | [#1823](https://github.com/ufs-community/ufs-weather-model/pull/1823) |              |  Jun    |08/03|              | Open, on hold |BL Change| need to attach hera or cheyenne test log |
 | [#1834](https://github.com/ufs-community/ufs-weather-model/pull/1834) |              |  Dusan    |08/04|              | Open | | need to test and can be combined |
