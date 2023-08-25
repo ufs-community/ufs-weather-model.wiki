@@ -15,7 +15,7 @@
 | [#1853](https://github.com/ufs-community/ufs-weather-model/pull/1853) |              | Dusan | 08/18 | Open, on hold | No | No | need FV3atm pr approval |
 | [#1707](https://github.com/ufs-community/ufs-weather-model/pull/1707) |              | Cameron | Priority | Merged | No | Yes |
 | [#1773](https://github.com/ufs-community/ufs-weather-model/pull/1773) |              | Denise | 08/24 | Open | No | Yes |  | 
-| [#1880](https://github.com/ufs-community/ufs-weather-model/pull/1880) |              | Sam | 08/25 | Open | No | Yes |  | 
+| [#1880](https://github.com/ufs-community/ufs-weather-model/pull/1880) |              | Sam | 08/25 | Open, priority | No | Yes |  | 
 
 ## Waiting (Ready but PR author is unavailable)
 | PR # | Submitted by.	| Date | Status | New Input Data? | BL Changes? | Comment |
