@@ -11,7 +11,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#1834](https://github.com/ufs-community/ufs-weather-model/pull/1834) |              | Dusan | 08/16 | Open, on hold | No | No |  |
-| [#1844 + 1863](https://github.com/ufs-community/ufs-weather-model/pull/1844) |              | Sam | 08/17 | Open | No | Yes | need hera test log |
+| [#1844 + 1863](https://github.com/ufs-community/ufs-weather-model/pull/1844) |              | Sam | 08/17 | Merged | No | Yes | need hera test log |
 | [#1853](https://github.com/ufs-community/ufs-weather-model/pull/1853) |              | Dusan | 08/18 | Open, on hold | No | No | need FV3atm pr approval |
 | [#1707](https://github.com/ufs-community/ufs-weather-model/pull/1707) |              | Cameron | Priority | Merged | No | Yes |
 | [#1773](https://github.com/ufs-community/ufs-weather-model/pull/1773) |              | Denise | 08/22 | Open | No | Yes |  | 
