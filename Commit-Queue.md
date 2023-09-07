@@ -11,7 +11,7 @@
 | [#1853](https://github.com/ufs-community/ufs-weather-model/pull/1853) |            | Dusan | 08/29 | Merged           | No | No  |  |
 | [#1834](https://github.com/ufs-community/ufs-weather-model/pull/1834) |            | Dusan | 08/29 | Merged           | No | No  |  |
 | [#1871](https://github.com/ufs-community/ufs-weather-model/pull/1871) |            | Jessica | 08/31 | Merged | Yes | Yes | Changes on WCOSS2 |
-| [#1823](https://github.com/ufs-community/ufs-weather-model/pull/1823) |            | Jun | 09/06 | Open | No | No |  |
+| [#1823](https://github.com/ufs-community/ufs-weather-model/pull/1823) |            | Jun | 09/06 | Merged | No | No |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
