@@ -16,7 +16,7 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#1876](https://github.com/ufs-community/ufs-weather-model/pull/1876) |              | Jili  | 09/07 | Open | No  | No   |  |
+| [#1876](https://github.com/ufs-community/ufs-weather-model/pull/1876) |              | Jili  | 09/07 | Open, on-going | No  | No   |  |
 | [#1870](https://github.com/ufs-community/ufs-weather-model/pull/1870) |              | Lisa  | 09/04 | Merged | No  | No   |  |
 
 
