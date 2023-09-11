@@ -6,17 +6,14 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#1880](https://github.com/ufs-community/ufs-weather-model/pull/1880) |            | Sam   | 08/25 | Merged | No | Yes |  | 
-| [#1467](https://github.com/ufs-community/ufs-weather-model/pull/1467) |            | Dusan | 08/28 | Merged | No | No |  |
-| [#1853](https://github.com/ufs-community/ufs-weather-model/pull/1853) |            | Dusan | 08/29 | Merged           | No | No  |  |
-| [#1834](https://github.com/ufs-community/ufs-weather-model/pull/1834) |            | Dusan | 08/29 | Merged           | No | No  |  |
-| [#1871](https://github.com/ufs-community/ufs-weather-model/pull/1871) |            | Jessica | 08/31 | Merged | Yes | Yes | Changes on WCOSS2 |
-| [#1823](https://github.com/ufs-community/ufs-weather-model/pull/1823) |            | Jun | 09/06 | Merged | No | No |  |
+| [#1876](https://github.com/ufs-community/ufs-weather-model/pull/1876) |            | Jili  | 09/07 | Open, on-going | No  | No   |  |
+| [#1890](https://github.com/ufs-community/ufs-weather-model/pull/1890) |            | Mathew| 09/11-9/12 | Open | No | No |  | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#1876](https://github.com/ufs-community/ufs-weather-model/pull/1876) |              | Jili  | 09/07 | Open, on-going | No  | No   |  |
-| [#1870](https://github.com/ufs-community/ufs-weather-model/pull/1870) |              | Lisa  | 09/04 | Merged | No  | No   |  |
+| [#1773](https://github.com/ufs-community/ufs-weather-model/pull/1773) |              | Cameron  | 09/14 | Open | No  | No   |  |
+| [#1887](https://github.com/ufs-community/ufs-weather-model/pull/1887) |              | Zach     | 09/15 | Draft| No  | No   |  |
+| [#1891](https://github.com/ufs-community/ufs-weather-model/pull/1891) |              | Grant    | 09/18 | Open | No  | No   |  |
 
 
