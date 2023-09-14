@@ -12,8 +12,8 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#1773](https://github.com/ufs-community/ufs-weather-model/pull/1773) |              | Cameron  | 09/14 | Open | No  | No   |  |
-| [#1887](https://github.com/ufs-community/ufs-weather-model/pull/1887) |              | Zach     | 09/15 | Draft| No  | No   |  |
+| [#1773](https://github.com/ufs-community/ufs-weather-model/pull/1773) |              | Cameron  | 09/16 | Open | No  | No   |  |
+| [#1887](https://github.com/ufs-community/ufs-weather-model/pull/1887) |              | Zach     | 09/15 | Open| No  | No   |  |
 | [#1891](https://github.com/ufs-community/ufs-weather-model/pull/1891) |              | merged    | 09/18 | Open | No  | No   |  |
 
 
