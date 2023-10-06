@@ -11,7 +11,7 @@
 | [#1910](https://github.com/ufs-community/ufs-weather-model/pull/1910) |            | Phil | 09/26 | Merged | No  | No   |  |
 | [#1913](https://github.com/ufs-community/ufs-weather-model/pull/1913) |            | Haiqin | 09/27 | Merged | No  | Yes   |  |
 | [#1894](https://github.com/ufs-community/ufs-weather-model/pull/1894) |            | Denise| 10/03 | Merge | No | Yes |  | 
-| [#1906](https://github.com/ufs-community/ufs-weather-model/pull/1906) |            | Denise| 10/04 | open | No | No |  | 
+| [#1906](https://github.com/ufs-community/ufs-weather-model/pull/1906) |            | Denise| 10/04 | Merged | No | No |  | 
 | [#1904](https://github.com/ufs-community/ufs-weather-model/pull/1904) |            | Lisa| 10/03 | Merged | No | No |  | 
 
 ## Planned
