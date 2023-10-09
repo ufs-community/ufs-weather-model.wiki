@@ -11,10 +11,11 @@
 | [#1920](https://github.com/ufs-community/ufs-weather-model/pull/1920) |            | Dom | 10/11 | Open | No | Yes |  | 
 | [#1915](https://github.com/ufs-community/ufs-weather-model/pull/1915) |            | Anning | 10/12 | Open | No | Yes |  | 
 | [#1923](https://github.com/ufs-community/ufs-weather-model/pull/1923) + [#1937](https://github.com/ufs-community/ufs-weather-model/pull/1937)|            | Mike/Jessica | 10/13-10/16 | Open | No | Yes |  |
-
+| [#1907](https://github.com/ufs-community/ufs-weather-model/pull/1907) |            | Brian | 10/17 | Open | No | Yes |  |
+| [#1932](https://github.com/ufs-community/ufs-weather-model/pull/1932) |            | Dusan | 10/18 | Open | No | No |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#1912](https://github.com/ufs-community/ufs-weather-model/pull/1912) |              | Zach     | 10/17 | Draft | No  | No   |  |
+| [#1912](https://github.com/ufs-community/ufs-weather-model/pull/1912) |              | Zach     | 10/19 | Draft | No  | No   |  |
 
