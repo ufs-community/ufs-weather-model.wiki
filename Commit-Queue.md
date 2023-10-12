@@ -8,9 +8,9 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#1925](https://github.com/ufs-community/ufs-weather-model/pull/1906) |            | Denise| 10/06 | merged | No | No |  | 
 | [#1916](https://github.com/ufs-community/ufs-weather-model/pull/1916) |            | Jun | 10/10 | merged | Yes | No |  | 
-| [#1920](https://github.com/ufs-community/ufs-weather-model/pull/1920) |            | Dom | 10/11 | Open | No | Yes |  | 
+| [#1920](https://github.com/ufs-community/ufs-weather-model/pull/1920) |            | Dom | 10/13 | Open | No | Yes |  | 
 | [#1915](https://github.com/ufs-community/ufs-weather-model/pull/1915) |            | Anning | 10/12 | Open | No | Yes |  | 
-| [#1923](https://github.com/ufs-community/ufs-weather-model/pull/1923) + [#1937](https://github.com/ufs-community/ufs-weather-model/pull/1937)|            | Mike/Jessica | 10/13-10/16 | Open | No | Yes |  |
+| [#1923](https://github.com/ufs-community/ufs-weather-model/pull/1923) + [#1937](https://github.com/ufs-community/ufs-weather-model/pull/1937)|            | Mike/Jessica | 10/16 | Open | No | Yes |  |
 | [#1907](https://github.com/ufs-community/ufs-weather-model/pull/1907) |            | Brian | 10/17 | open | No | Yes |  |
 | [#1932](https://github.com/ufs-community/ufs-weather-model/pull/1932) |            | Dusan | 10/18 | Open | No | No |  |
 
