@@ -24,13 +24,15 @@ The regression test policy for the UFS weather model follows the general princip
 
 | Platforms   | WCOSS2   | ufs_common: Hera/Gaea/Jet/Orion/Cheyenne/AWS       |
 | :---        | :---     | :---       | 
-| jasper | 2.0.32| 2.0.32|
-| zlib   |1.2.13|1.2.13|
+| jasper | 2.0.25| 2.0.32|
+| zlib   |1.2.11|1.2.13|
 | libpng |1.6.37|1.6.37|
 | hdf5 |1.14.0|1.14.0|
-| netcdf-c |4.9.2|4.9.2|
-| netcdf-fortran |4.6.0|4.6.0|
-| parallelio |2.5.10|2.5.10|
+| netcdf |4.9.2||
+| netcdf-c ||4.9.2|
+| netcdf-fortran ||4.6.0|
+| pio |2.5.10||
+| parallelio ||2.5.10|
 | esmf |8.4.2|8.4.2|
 | fms |2023.01|2023.01|
 | bacio |2.4.1|2.4.1|
