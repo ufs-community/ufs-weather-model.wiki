@@ -24,7 +24,6 @@ The regression test policy for the UFS weather model follows the general princip
 
 | Platforms   | WCOSS2   | ufs_common: Hera/Gaea/Jet/Orion/Cheyenne/AWS       |
 | :---        | :---     | :---       | 
-| jasper      | Intel 19 | Intel 2022 | 
 | jasper | 2.0.32| 2.0.32|
 | zlib   |1.2.13|1.2.13|
 | libpng |1.6.37|1.6.37|
