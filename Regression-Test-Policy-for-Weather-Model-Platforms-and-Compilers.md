@@ -20,14 +20,21 @@ The regression test policy for the UFS weather model follows the general princip
 | Compiler    | Intel 19 | Intel 2022 | GNU 9.1.0 | Intel 2021 | Intel 2022 | Intel 2022 | Intel 2022 | GNU 10.1.0 | GNU 9.3.0 |
 | MPI         |          |            |           |            |            |            |            |            |           |
 | Python      |          |            |           |            |            |            |            |            |           |
-|             |          |            |           |            |            |            |            |            |           |
-|             |          |            |           |            |            |            |            |            |           |
-|             |          |            |           |            |            |            |            |            |           |
-|             |          |            |           |            |            |            |            |            |           |
-|             |          |            |           |            |            |            |            |            |           |
-|             |          |            |           |            |            |            |            |            |           |
-|             |          |            |           |            |            |            |            |            |           |
-|             |          |            |           |            |            |            |            |            |           |
+
+
+| Platforms   | WCOSS2   | ufs_common: Hera/Gaea/Jet/Orion/Cheyenne/AWS       |
+| :---        | :---     | :---       | 
+| jasper      | Intel 19 | Intel 2022 | 
+| libpng      |          |            | 
+|             |          |            | 
+|             |          |            | 
+|             |          |            | 
+|             |          |            | 
+|             |          |            | 
+|             |          |            | 
+|             |          |            | 
+|             |          |            | 
+|             |          |            | 
 
 
 
