@@ -18,13 +18,25 @@ The regression test policy for the UFS weather model follows the general princip
 | Platforms   | Compilers | MPI    | Python |
 | :---        | :---      | :---   | :---   |
 | WCOSS2      | Intel 19  |        |        |
-| **Hera**    | Intel 2022|        |        |
-| **Hera**    | GNU 9.1.0 |        |        |
-| **Gaea**    | Intel 2021|        |        |
-| **Jet**     | Intel 2022|        |        |
-| **Orion**   | Intel 2022|        |        |
-| **Cheyenne**| Intel2022 |        |        |
-| **Cheyenne**| GNU 10.1.0|        |        |
+| Hera        | Intel 2022|        |        |
+| Hera        | GNU 9.1.0 |        |        |
+| Gaea        | Intel 2021|        |        |
+| Jet         | Intel 2022|        |        |
+| Orion       | Intel 2022|        |        |
+| Cheyenne    | Intel 2022|        |        |
+| Cheyenne    | GNU 10.1.0|        |        |
+| AWS         | GNU 9.3.0 |        |        |
+
+| Platforms   | Compilers | MPI    | Python |
+| :---        | :---      | :---   | :---   |
+| WCOSS2      | Intel 19  |        |        |
+| Hera        | Intel 2022|        |        |
+| Hera        | GNU 9.1.0 |        |        |
+| Gaea        | Intel 2021|        |        |
+| Jet         | Intel 2022|        |        |
+| Orion       | Intel 2022|        |        |
+| Cheyenne    | Intel 2022|        |        |
+| Cheyenne    | GNU 10.1.0|        |        |
 | AWS         | GNU 9.3.0 |        |        |
 
 # Tier-2 platforms
