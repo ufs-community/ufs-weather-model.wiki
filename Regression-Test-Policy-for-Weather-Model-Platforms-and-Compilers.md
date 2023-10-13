@@ -14,6 +14,19 @@ The regression test policy for the UFS weather model follows the general princip
 | NCAR CISL **Cheyenne** with GNU 10.1.0/SGI MPI software stack  | EPIC/EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 | AWS with docker container using GNU 9.3.0 software stack | EPIC/EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 
+# Status of supported software library stack 
+| Platforms   | Compilers | MPI    | Python |
+| :---        | :---      | :---   | :---   |
+| WCOSS2      | Intel 19  |        |        |
+| **Hera**    | Intel 2022|        |        |
+| **Hera**    | GNU 9.1.0 |        |        |
+| **Gaea**    | Intel 2021|        |        |
+| **Jet**     | Intel 2022|        |        |
+| **Orion**   | Intel 2022|        |        |
+| **Cheyenne**| Intel2022 |        |        |
+| **Cheyenne**| GNU 10.1.0|        |        |
+| AWS         | GNU 9.3.0 |        |        |
+
 # Tier-2 platforms
 
 | Platform  | Responsibility for tests | Test coverage | Status |
