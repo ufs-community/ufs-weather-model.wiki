@@ -15,29 +15,21 @@ The regression test policy for the UFS weather model follows the general princip
 | AWS with docker container using GNU 9.3.0 software stack | EPIC/EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
 
 # Status of supported software library stack 
-| Platforms   | Compilers | MPI    | Python |
-| :---        | :---      | :---   | :---   |
-| WCOSS2      | Intel 19  |        |        |
-| Hera        | Intel 2022|        |        |
-| Hera        | GNU 9.1.0 |        |        |
-| Gaea        | Intel 2021|        |        |
-| Jet         | Intel 2022|        |        |
-| Orion       | Intel 2022|        |        |
-| Cheyenne    | Intel 2022|        |        |
-| Cheyenne    | GNU 10.1.0|        |        |
-| AWS         | GNU 9.3.0 |        |        |
+| Platforms   | WCOSS2   | Hera       | Hera      | Gaea       | Jet        | Orion      | Cheyenne   | Cheyenne   | AWS       |
+| :---        | :---     | :---       | :---      | :---       | :---       | :---       | :---       | :---       | :---      |
+| Compiler    | Intel 19 | Intel 2022 | GNU 9.1.0 | Intel 2021 | Intel 2022 | Intel 2022 | Intel 2022 | GNU 10.1.0 | GNU 9.3.0 |
+| MPI         |          |            |           |            |            |            |            |            |           |
+| Python      |          |            |           |            |            |            |            |            |           |
+|             |          |            |           |            |            |            |            |            |           |
+|             |          |            |           |            |            |            |            |            |           |
+|             |          |            |           |            |            |            |            |            |           |
+|             |          |            |           |            |            |            |            |            |           |
+|             |          |            |           |            |            |            |            |            |           |
+|             |          |            |           |            |            |            |            |            |           |
+|             |          |            |           |            |            |            |            |            |           |
+|             |          |            |           |            |            |            |            |            |           |
 
-| Platforms   | Compilers | MPI    | Python |
-| :---        | :---      | :---   | :---   |
-| WCOSS2      | Intel 19  |        |        |
-| Hera        | Intel 2022|        |        |
-| Hera        | GNU 9.1.0 |        |        |
-| Gaea        | Intel 2021|        |        |
-| Jet         | Intel 2022|        |        |
-| Orion       | Intel 2022|        |        |
-| Cheyenne    | Intel 2022|        |        |
-| Cheyenne    | GNU 10.1.0|        |        |
-| AWS         | GNU 9.3.0 |        |        |
+
 
 # Tier-2 platforms
 
