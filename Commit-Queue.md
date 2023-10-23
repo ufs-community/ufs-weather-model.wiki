@@ -13,8 +13,9 @@
 | [#1851](https://github.com/ufs-community/ufs-weather-model/pull/1851) + [#1948](https://github.com/ufs-community/ufs-weather-model/pull/1948)|            | Dustin/Denise | 10/27 | Open | No | No |  | 
 | [#1924](https://github.com/ufs-community/ufs-weather-model/pull/1924) |            | Ted | 10/30 | Open | No | Yes |  |
 | [#1940](https://github.com/ufs-community/ufs-weather-model/pull/1940) |            | Tanya | 10/31 | open | No | Yes |  |
-| [#1945](https://github.com/ufs-community/ufs-weather-model/pull/1945) |            | Joe | 11/01 | Open | No | Yes |  |
-| [#1946](https://github.com/ufs-community/ufs-weather-model/pull/1946) |            | Dusan | 11/02 | Open | No | No |  |
+| [#1942](https://github.com/ufs-community/ufs-weather-model/pull/1942) |            | Denise | 11/01 | open | No | Yes |  |
+| [#1945](https://github.com/ufs-community/ufs-weather-model/pull/1945) |            | Joe | 11/02 | Open | No | Yes |  |
+| [#1946](https://github.com/ufs-community/ufs-weather-model/pull/1946) |            | Dusan | 11/03 | Open | No | No |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
