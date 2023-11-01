@@ -15,7 +15,7 @@
 | [#1940](https://github.com/ufs-community/ufs-weather-model/pull/1940) |    Jong        | Tanya | 11/02 | open | No | Yes | ccpp pr reviw/approval |
 | [#1942](https://github.com/ufs-community/ufs-weather-model/pull/1942) |    Zach        | Denise | 11/03 | open | No | Yes |  |
 | [#1945](https://github.com/ufs-community/ufs-weather-model/pull/1945) |    Fernando        | Joe | 11/06 | Open | No | Yes | need test log |
-| [#1946](https://github.com/ufs-community/ufs-weather-model/pull/1946) |    Zach        | Dusan | 11/07 | Open | No | No |  |
+| [#1946](https://github.com/ufs-community/ufs-weather-model/pull/1946) + [#1972](https://github.com/ufs-community/ufs-weather-model/pull/1972)|    Zach        | Dusan/Jiande | 11/07 | Open | No | No |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
