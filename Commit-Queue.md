@@ -12,7 +12,7 @@
 | [#1941](https://github.com/ufs-community/ufs-weather-model/pull/1941) + [#1940](https://github.com/ufs-community/ufs-weather-model/pull/1940) + [#1945](https://github.com/ufs-community/ufs-weather-model/pull/1945) |    Fernando        | Sam/Tanya/Joe | 11/08-11/09 | open | No | Yes |  |
 | [#1953](https://github.com/ufs-community/ufs-weather-model/pull/1953) |    Zach        | Xiaqiong | 11/13 | open | No | Yes |  |
 | [#1965](https://github.com/ufs-community/ufs-weather-model/pull/1965) |    Jong        | Lisa | 11/14 | open | No | No |  |
-| [#1967](https://github.com/ufs-community/ufs-weather-model/pull/1967) |    Fernando        | Jessica | 11/15 | open | No | Yes |  |
+| [#1967](https://github.com/ufs-community/ufs-weather-model/pull/1967) |    Fernando        | Jessica | 11/15 | open | No | No |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
