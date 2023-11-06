@@ -4,7 +4,7 @@
 * Older PR's get priority. Special priority will be discussed bi-weekly.
 
 ## Top of commit queue (meets requirements)
-| PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component review | Comment |
+| PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#1924](https://github.com/ufs-community/ufs-weather-model/pull/1924) |     Fernando       | Ted | 11/01 | Open | No | Yes |  |  |
 | [#1942](https://github.com/ufs-community/ufs-weather-model/pull/1942) |    Zach        | Denise | 11/06 | open | No | Yes |  |  |
