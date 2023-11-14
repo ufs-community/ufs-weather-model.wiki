@@ -17,5 +17,5 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#1912](https://github.com/ufs-community/ufs-weather-model/pull/1912) |       Jong       | Zach     |  | Draft | No  | No   |  |
+|  |              |      |  | Draft | No  | No   |  |
 
