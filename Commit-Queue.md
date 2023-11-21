@@ -7,7 +7,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2001](https://github.com/ufs-community/ufs-weather-model/pull/2001) |    Zach        | Denise | 11/17 | open | No | Yes | | Bug fix  |
-| [#1967](https://github.com/ufs-community/ufs-weather-model/pull/1967) + [#1998](https://github.com/ufs-community/ufs-weather-model/pull/1998)|    Fernando        | Jessica/Rahul | 11/20 | open | No | No | | Add pdlib BLs for some RDHPCS  |
+| [#1967](https://github.com/ufs-community/ufs-weather-model/pull/1967) |    Fernando        | Jessica | 11/20 | open | No | No | | Add pdlib BLs for some RDHPCS  |
 | [#1979](https://github.com/ufs-community/ufs-weather-model/pull/1979) |    Jong        | Jessica | 11/21 | open | No | Yes |   |  |
 | [#1990](https://github.com/ufs-community/ufs-weather-model/pull/1990) |    Zach        | Dusan | 11/22 | open | No | Yes |   |  |
 | [#1993](https://github.com/ufs-community/ufs-weather-model/pull/1993) |    Fernando        | Denise | 11/27 | open | No | No |   |  |
