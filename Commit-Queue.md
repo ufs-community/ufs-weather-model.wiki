@@ -8,11 +8,11 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2001](https://github.com/ufs-community/ufs-weather-model/pull/2001) |    Zach        | Denise | 11/17 | merged | No | Yes | | Bug fix  |
 | [#1967](https://github.com/ufs-community/ufs-weather-model/pull/1967) |    Fernando        | Jessica | 11/20 | Merged | No | No | | Add pdlib BLs for some RDHPCS  |
-| [#1979](https://github.com/ufs-community/ufs-weather-model/pull/1979) |    Jong        | Jessica | 11/30 | open | No | Yes |   |  |
+| [#1979](https://github.com/ufs-community/ufs-weather-model/pull/1979) |    Jong        | Jessica | 11/31 | open | No | Yes |   |  |
 | [#1990](https://github.com/ufs-community/ufs-weather-model/pull/1990) |    Zach        | Dusan | 11/24 | Merged | No | Yes |   |  |
 | [#1993](https://github.com/ufs-community/ufs-weather-model/pull/1993) |    Fernando        | Denise | 11/27 | open | No | No |   |  |
-| [#1996](https://github.com/ufs-community/ufs-weather-model/pull/1996) |    Zach        | Eric | 11/28 | open | No | Yes | Need pre-test log and review  |  |
-| [#1997](https://github.com/ufs-community/ufs-weather-model/pull/1997) |    Jong        | Jili | 11/29 | open | No | No | Need pre-test log and review  |  |
+| [#1996](https://github.com/ufs-community/ufs-weather-model/pull/1996) |    Zach        | Eric | 11/29 | open | No | Yes | Need pre-test log and review  |  |
+| [#1997](https://github.com/ufs-community/ufs-weather-model/pull/1997) |    Jong        | Jili | 11/30 | open | No | No | Need pre-test log and review  |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
