@@ -245,7 +245,6 @@ While developing in subcomponents, the process of forking into your account, clo
     cd tests
     ./rt.sh -e -a <account> 
     ```
-    * NOTE: This example is for those that are using the GNU compiler. 
 * For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.  
 
 ### Adding a new test in rt.conf
