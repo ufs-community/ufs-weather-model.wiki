@@ -242,9 +242,8 @@ While developing in subcomponents, the process of forking into your account, clo
 ## Regression Testing
 * Regression testing is your way to prove to us that the changes you are proposing through a [PR] do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository and run the regression tests:
     ```
-    setenv RT_COMPILER GNU
     cd tests
-    ./rt.sh -fe -l rt_gnu.conf
+    ./rt.sh -e -a <account> 
     ```
     * NOTE: This example is for those that are using the GNU compiler. 
 * For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.  
