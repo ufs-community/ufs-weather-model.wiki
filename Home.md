@@ -29,7 +29,6 @@ The `ufs-weather-model` repository supports several UFS applications. It contain
 | Hierarchy of repositories        |      Authoritative repo URL      |
 | :--- | :--- |
 |ufs-weather-model        |              [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)|
-|\|── NEMS                |              [https://github.com/NOAA-EMC/NEMS](https://github.com/NOAA-EMC/NEMS) |
 |\|── CMEPS-interface | [https://github.com/NOAA-EMC/CMEPS](https://github.com/NOAA-EMC/CMEPS) |
 |\|── fv3atm                    |        [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm)|
 |      └── atmos_cubed_sphere|           [https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere](https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere)|
@@ -41,6 +40,7 @@ The `ufs-weather-model` repository supports several UFS applications. It contain
 |\|── WW3                         |      [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
 |\|── GOCART                      |      [https://github.com/GEOS-ESM/GOCART](https://github.com/GEOS-ESM/GOCART)|
 |\|── HYCOM-interface/HYCOM       |      [https://github.com/NOAA-EMC/HYCOM-src](https://github.com/NOAA-EMC/HYCOM-src)|
+|\|── NOAHMP-interface/NOAHMP     |      [https://github.com/NOAA-EMC/noahmp](https://github.com/NOAA-EMC/noahmp)|
 |\|── stochastic_physics          |      [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
 |\|── CMakeModules                |      [https://github.com/NOAA-EMC/CMakeModules](https://github.com/NOAA-EMC/CMakeModules)|
 
