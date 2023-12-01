@@ -79,6 +79,7 @@ The [UFS-Weather-Model] uses a CMake build environment which parallels well with
 * GIT specific files:
     * .gitmodules -- Defines the submodules needed for proper build of [UFS-Weather-Model].
 #### UFS Submodules
+* [AQM](/NOAA-EMC/AQM)
 * [DATM](/NOAA-EMC/NEMSdatm)
 * [fv3atm](/NOAA-EMC/fv3atm)
   * [GFDL_atmos_cubed_sphere](/NOAA-EMC/GFDL_atmos_cubed_sphere)
