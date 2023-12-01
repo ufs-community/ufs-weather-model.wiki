@@ -80,15 +80,22 @@ The [UFS-Weather-Model] uses a CMake build environment which parallels well with
     * .gitmodules -- Defines the submodules needed for proper build of [UFS-Weather-Model].
 #### UFS Submodules
 * [AQM](/NOAA-EMC/AQM)
-* [DATM](/NOAA-EMC/NEMSdatm)
+* **CDEPS-interface**
+  * [CDEPS](/NOAA-EMC/CDEPS)
 * [fv3atm](/NOAA-EMC/fv3atm)
   * [GFDL_atmos_cubed_sphere](/NOAA-EMC/GFDL_atmos_cubed_sphere)
   * [ccpp-framework](/NCAR/ccpp-framework)
   * [ccpp-physics](/NCAR/ccpp-physics)
+  * [upp](/NOAA-EMC/UPP)
+* [GOCART](/GEOS-ESM/GOCART)
+* **HYCOM-interface**
+  * [HYCOM](/NOAA-EMC/HYCOM-src)
 * [stochastic_physics](/noaa-psd/stochastic_physics)
 * [WW3](/NOAA-EMC/WW3)
 * **MOM6-interface**
   * [MOM6](/NOAA-EMC/MOM6)
+* **NOAHMP-interface**
+  * [NOAHMP](/NOAA-EMC/noahmp)
 * **CICE-interface**
   * [CICE6](/NOAA-EMC/CICE6)
 * **CMEPS-interface**
