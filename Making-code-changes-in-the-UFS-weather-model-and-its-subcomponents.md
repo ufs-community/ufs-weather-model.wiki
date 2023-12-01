@@ -175,8 +175,10 @@ All development on the [UFS-Weather-Model] repository **MUST** have a correspond
 ### Building UFS with CMake
 * Model Prerequisites:
     ```shell
-    module use modulefiles/<machine>.<compiler> (i.e. orion.intel, hera.intel, hera.gnu)
-    module load fv3 (or fv3_debug)
+    MACHINE_ID=<machine>
+    source ./module-setup.sh
+    module use $PWD/modulefiles
+    module load ufs_<machine>.<compiler> (i.e. ufs_orion.intel, ufs_hera.intel, ufs_hera.gnu)
     ```
 * Setting flags:
     * Export before the call to build.sh,
