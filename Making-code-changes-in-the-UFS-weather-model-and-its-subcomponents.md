@@ -183,13 +183,13 @@ All development on the [UFS-Weather-Model] repository **MUST** have a correspond
 * Setting flags:
     * Export before the call to build.sh,
     ```shell
-    export CMAKE_FLAGS="-DS2S=ON -DDATM=ON"
-    export CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v15p2_coupled"
+    export CMAKE_FLAGS="-DAPP=S2SW"
+    export CCPP_SUITES="FV3_GFS_v17_coupled_p8"
     ./build.sh
     ```
     * on the same line as build.sh w/o export call
     ```shell
-    CMAKE_FLAGS="-DS2S=ON" CCPP_SUITES="FV3_GFS_2017_coupled,FV3_GFS_v15p2_coupled" ./build.sh
+    CMAKE_FLAGS="-DAPP=S2SW=" CCPP_SUITES="FV3_GFS_v17_coupled_p8" ./build.sh
     ```
 *If you edit source code files, just run the same command again. CMake does not need to be cleaned (as much).
 ### Adding a New Subcomponent
