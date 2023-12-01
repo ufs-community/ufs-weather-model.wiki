@@ -368,6 +368,7 @@ Labeling helps the code managers manage the commit queue.
 * EMC staff can also refer to Kate Friedman’s document: [EMC GitHub Transition](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.pm01yasqs65f)
     * EMC Staff can use their personal GitHub account
     * Suggested 
+* EPIC staff can contact jong.kim@noaa.gov
 * [Get added to the NOAA-EMC org people list](https://docs.google.com/document/d/1FpoMOPZnVSzGq3E5yr1oYufbw9eCnhbJEaN6lPcnk2I/edit#heading=h.8w6uqmrbvpyg)
 * [GitHub at EMC](https://docs.google.com/presentation/d/16XIq0mniV1JjhrxGQ2E00mFpnzd_w9CUnpaY4_Ogi2E/edit#slide=id.p)
 
