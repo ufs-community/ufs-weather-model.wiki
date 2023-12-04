@@ -18,3 +18,5 @@
 | [#1836](https://github.com/ufs-community/ufs-weather-model/pull/1836) |            | Mark/Ratko |  | open | No | No | Derecho  |  |
 | [#2013](https://github.com/ufs-community/ufs-weather-model/pull/2013) |            | Fernando/Ratko |  | open | No | No | Spack stack 1.5.1  |  |
 | [#2002](https://github.com/ufs-community/ufs-weather-model/pull/2002) |            | Grant   |     | draft | No | Yes |       |  |
+| [#2024](https://github.com/ufs-community/ufs-weather-model/pull/2024) |            | Haiqinli   |     | open | No | Yes |       |  |
+
