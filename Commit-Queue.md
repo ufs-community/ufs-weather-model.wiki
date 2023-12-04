@@ -6,16 +6,15 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
-| [#2001](https://github.com/ufs-community/ufs-weather-model/pull/2001) |    Zach        | Denise | 11/17 | merged | No | Yes | | Bug fix  |
-| [#1967](https://github.com/ufs-community/ufs-weather-model/pull/1967) |    Fernando        | Jessica | 11/20 | Merged | No | No | | Add pdlib BLs for some RDHPCS  |
-| [#1979](https://github.com/ufs-community/ufs-weather-model/pull/1979) |    Jong        | Jessica | 12/04 | open | No | Yes |   |  |
-| [#1990](https://github.com/ufs-community/ufs-weather-model/pull/1990) |    Zach        | Dusan | 11/24 | Merged | No | Yes |   |  |
-| [#1993](https://github.com/ufs-community/ufs-weather-model/pull/1993) |    Fernando        | Denise | 11/27 | Merged | No | No |   |  |
-| [#1996](https://github.com/ufs-community/ufs-weather-model/pull/1996) |    Zach        | Eric | 11/29 | open | No | Yes | Need pre-test log and review  |  |
-| [#1997](https://github.com/ufs-community/ufs-weather-model/pull/1997) |    Jong        | Jili | 12/01 | open | No | No | Need pre-test log and review  |  |
+|[#1784](https://github.com/ufs-community/ufs-weather-model/pull/1784) + [#1997](https://github.com/ufs-community/ufs-weather-model/pull/1997) |    Jong        | Cameron/Jili | 12/01 | open | No | No |   |  |
+| [#1979](https://github.com/ufs-community/ufs-weather-model/pull/1979) |    Zach        | Jessica | 12/04 | open | No | Yes |      |  |
+| [#2021](https://github.com/ufs-community/ufs-weather-model/pull/2021) |    Fernando    | Dusan   | 12/05 | open | No | No  |      |  |
+| [#2010](https://github.com/ufs-community/ufs-weather-model/pull/2010) |    Jong        | Denise  | 12/07 | open | No | Yes |      |  |
+| [#2009](https://github.com/ufs-community/ufs-weather-model/pull/2009) |    Zach        | Nick    | 12/08 | open | No | Yes |      |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#1784](https://github.com/ufs-community/ufs-weather-model/pull/1784) |            | Cameron |  | open | No | No | Gaea C5  |  |
 | [#1836](https://github.com/ufs-community/ufs-weather-model/pull/1836) |            | Mark/Ratko |  | open | No | No | Derecho  |  |
+| [#2013](https://github.com/ufs-community/ufs-weather-model/pull/2013) |            | Fernando/Ratko |  | open | No | No | Spack stack 1.5.1  |  |
+| [#2002](https://github.com/ufs-community/ufs-weather-model/pull/2002) |            | Grant   |     | draft | No | Yes |       |  |
