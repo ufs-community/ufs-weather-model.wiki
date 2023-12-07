@@ -8,7 +8,7 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 |[#1784](https://github.com/ufs-community/ufs-weather-model/pull/1784) + [#1997](https://github.com/ufs-community/ufs-weather-model/pull/1997) |    Jong        | Cameron/Jili | 12/01 | merged | No | No |   |  |
 | [#1979](https://github.com/ufs-community/ufs-weather-model/pull/1979) |    Zach        | Jessica | 12/05 | open | No | Yes |      |  |
-| [#2021](https://github.com/ufs-community/ufs-weather-model/pull/2021) |    Fernando    | Dusan   | 12/04 | open | No | No  |      |  |
+| [#2021](https://github.com/ufs-community/ufs-weather-model/pull/2021) |    Fernando    | Dusan   | 12/04 | merged | No | No  |      |  |
 | [#2010](https://github.com/ufs-community/ufs-weather-model/pull/2010) |    Jong        | Denise  | 12/06 | open | No | Yes |      |  |
 | [#2009](https://github.com/ufs-community/ufs-weather-model/pull/2009) |    Zach        | Nick    | 12/07 | open | No | Yes |      |  |
 
