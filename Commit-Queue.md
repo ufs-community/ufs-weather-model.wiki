@@ -7,7 +7,6 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2022](https://github.com/ufs-community/ufs-weather-model/pull/2022) |    Zach        | Grant   | 12/15 | Open | No | Yes |      | issue with regional_atmaq |
-| [#2024](https://github.com/ufs-community/ufs-weather-model/pull/2024) |    Fernando        | Haiqin  |      | Open | No | Yes | need ccpp reviews and pre-test     | rrfs code freeze  |
 | [#2035](https://github.com/ufs-community/ufs-weather-model/pull/2035) + [#2041](https://github.com/ufs-community/ufs-weather-model/pull/2041) |    Zach        |  Dustin/Sam   | 12/19 | Open | No | No |      |  |
 | [#2027](https://github.com/ufs-community/ufs-weather-model/pull/2027)  |    Zach        |  Denise   | 12/21 | Open | No | Yes |      |  |
 | [#2040](https://github.com/ufs-community/ufs-weather-model/pull/2040) + [#2043](https://github.com/ufs-community/ufs-weather-model/pull/2043) |    Jong        |  Dusan/Yuan   | 12/22 | Open | No | No |      | Need prep-test for #2043 | 
