@@ -7,10 +7,12 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2022](https://github.com/ufs-community/ufs-weather-model/pull/2022) |    Zach        | Grant   | 12/15 | Open | No | Yes |      | issue with regional_atmaq |
-| [#2035](https://github.com/ufs-community/ufs-weather-model/pull/2035) + [#2041](https://github.com/ufs-community/ufs-weather-model/pull/2041) |    Jong        |  Dustin/Sam   | 12/18-12/19 | Open | No | No |      |  |
-| [#2027](https://github.com/ufs-community/ufs-weather-model/pull/2027)  |    Fernando        |  Denise   | 12/20-12/21 | Open | No | Yes |      |  |
-| [#2040](https://github.com/ufs-community/ufs-weather-model/pull/2040) + [#2043](https://github.com/ufs-community/ufs-weather-model/pull/2043) |    Zach        |  Dusan/Yuan   | 12/22 | Open | No | No |      | Need prep-test for #2043 | 
+| [#2040](https://github.com/ufs-community/ufs-weather-model/pull/2040) + [#2041](https://github.com/ufs-community/ufs-weather-model/pull/2041) + [#2043](https://github.com/ufs-community/ufs-weather-model/pull/2043) |    Jong        |  Dustin/Sam/Yuan   | 12/18-12/19 | Open | No | No |      |   Sam will combine and pre-test |
 | [#2044](https://github.com/ufs-community/ufs-weather-model/pull/2044)  |    Jong        |  Sam   | 12/26 | Open | No | Yes |      |  |
+| [#2027](https://github.com/ufs-community/ufs-weather-model/pull/2027)  |    Fernando        |  Denise   | 12/20-12/21 | Open | No | Yes |      |  |
+| [#2044](https://github.com/ufs-community/ufs-weather-model/pull/2044)  |    Jong        |  Sam   | 12/26 | Open | No | Yes |      |  |
+| [#2035](https://github.com/ufs-community/ufs-weather-model/pull/2035)  |    Zach        |  Dustin   | 12/22 | Open | No | No |      | | 
+
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
