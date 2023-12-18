@@ -10,13 +10,14 @@
 | [#2013](https://github.com/ufs-community/ufs-weather-model/pull/2013) |    Jong        | Fernando| 12/18 | Open | No | Yes  |      | Issue on Hercules/Gnu |
 | [#2024](https://github.com/ufs-community/ufs-weather-model/pull/2024) |    Fernando        | Haiqin  | 12/19 | Open | No | Yes |      |  |
 | [#2035](https://github.com/ufs-community/ufs-weather-model/pull/2035) + [#2041](https://github.com/ufs-community/ufs-weather-model/pull/2041) |    Zach        |  Dustin/Sam   | 12/20 | Open | No | No |      |  |
-| [#2027](https://github.com/ufs-community/ufs-weather-model/pull/2027)  |    Zach        |  Denise   | 12/20 | Open | No | Yes |      |  |
-| [#2040](https://github.com/ufs-community/ufs-weather-model/pull/2040)  |    Jong        |  Dusan   | 12/21 | Open | No | No |      |  |\
-| [#2044](https://github.com/ufs-community/ufs-weather-model/pull/2044)  |    Fernando        |  Sam   | 12/22 | Open | No | Yes |      |  |
-
+| [#2027](https://github.com/ufs-community/ufs-weather-model/pull/2027)  |    Zach        |  Denise   | 12/21 | Open | No | Yes |      |  |
+| [#2040](https://github.com/ufs-community/ufs-weather-model/pull/2040)  |    Jong        |  Dusan   | 12/22 | Open | No | No |      |  | |
+| [#2044](https://github.com/ufs-community/ufs-weather-model/pull/2044)  |    Fernando        |  Sam   | 12/26 | Open | No | Yes |      |  |
+| [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845)  |    Fernando        |  Ufuk   | 12/27 | Open | No | Yes |      |  |
+| [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845)  |    Fernando        |  Ufuk   | 12/27 | Open | No | Yes |      |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2024](https://github.com/ufs-community/ufs-weather-model/pull/2024) |            | Haiqinli   |     | open | No | Yes |       |  |
+| [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |            | George   |     | open | No | Yes |       |  |
 
