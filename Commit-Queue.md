@@ -16,7 +16,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2013](https://github.com/ufs-community/ufs-weather-model/pull/2013) |    Jong        | Fernando| 12/18 | Open | No | Yes  |      | Priority but issue on Hercules/Gnu |
-| [#2024](https://github.com/ufs-community/ufs-weather-model/pull/2024) |    Fernando        | Haiqin  |      | Open | No | Yes | need ccpp reviews and pre-test     | Priority for rrfs code freeze  |
+| [#2024](https://github.com/ufs-community/ufs-weather-model/pull/2024) |    Fernando        | Haiqin  |  12/20    | Open | No | Yes | need ccpp reviews and pre-test     | Priority for rrfs code freeze  |
 | [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845)  |    Jong        |  Ufuk   |  | Open | No | Yes |      | Blocked by #2013 |
 | [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |            | George   |     | open | No | Yes |       |  |
 | [#2030](https://github.com/ufs-community/ufs-weather-model/pull/2030)  |            |  Gillian   |  | Open | No | No |      |  |
