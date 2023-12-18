@@ -14,10 +14,10 @@
 | [#2040](https://github.com/ufs-community/ufs-weather-model/pull/2040)  |    Jong        |  Dusan   | 12/22 | Open | No | No |      |  | |
 | [#2044](https://github.com/ufs-community/ufs-weather-model/pull/2044)  |    Fernando        |  Sam   | 12/26 | Open | No | Yes |      |  |
 | [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845)  |    Fernando        |  Ufuk   | 12/27 | Open | No | Yes |      |  |
-| [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845)  |    Fernando        |  Ufuk   | 12/27 | Open | No | Yes |      |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |            | George   |     | open | No | Yes |       |  |
+| [#2030](https://github.com/ufs-community/ufs-weather-model/pull/2030)  |            |  Gillian   |  | Open | No | No |      |  |
 
