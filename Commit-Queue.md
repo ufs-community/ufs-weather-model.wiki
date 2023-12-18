@@ -6,11 +6,13 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
-|[#1784](https://github.com/ufs-community/ufs-weather-model/pull/1784) + [#1997](https://github.com/ufs-community/ufs-weather-model/pull/1997) |    Jong        | Cameron/Jili | 12/01 | merged | No | No |   |  |
-| [#1979](https://github.com/ufs-community/ufs-weather-model/pull/1979) |    Zach        | Jessica | 12/05 | merged | No | Yes |      |  |
-| [#2021](https://github.com/ufs-community/ufs-weather-model/pull/2021) |    Fernando    | Dusan   | 12/04 | merged | No | No  |      |  |
-| [#2010](https://github.com/ufs-community/ufs-weather-model/pull/2010) |    Jong        | Denise  | 12/06 | merged | No | Yes |      |  |
-| [#2009](https://github.com/ufs-community/ufs-weather-model/pull/2009) |    Zach        | Nick    | 12/07 | merged | No | Yes |      |  |
+| [#2022](https://github.com/ufs-community/ufs-weather-model/pull/2022) |    Zach        | Grant   | 12/15 | Open | No | Yes |      | issue with regional_atmaq |
+| [#2013](https://github.com/ufs-community/ufs-weather-model/pull/2013) |    Jong        | Fernando| 12/18 | Open | No | Yes  |      | Issue on Hercules/Gnu |
+| [#2024](https://github.com/ufs-community/ufs-weather-model/pull/2024) |    Fernando        | Haiqin  | 12/19 | Open | No | Yes |      |  |
+| [#2035](https://github.com/ufs-community/ufs-weather-model/pull/2035) + [#2041](https://github.com/ufs-community/ufs-weather-model/pull/2041) |    Zach        |  Dustin/Sam   | 12/20 | Open | No | No |      |  |
+| [#2027](https://github.com/ufs-community/ufs-weather-model/pull/2027)  |    Jong        |  Denise   | 12/20 | Open | No | Yes |      |  |
+| [#2040](https://github.com/ufs-community/ufs-weather-model/pull/2040)  |    Jong        |  Dusan   | 12/21 | Open | No | No |      |  |
+
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
