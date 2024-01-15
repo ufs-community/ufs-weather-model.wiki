@@ -11,13 +11,13 @@
 | [#2022](https://github.com/ufs-community/ufs-weather-model/pull/2022) |    Jong        |  Grant   | 01/17 | Open | No | Yes |      |    |
 | [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845) |    Zach        |  Ufuk   | 01/18 | Open | Yes | Yes |      |    |
 | [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |    Fernando        |  George  | 01/19 | Open | Yes | Yes |      |    |
-| [#2059](https://github.com/ufs-community/ufs-weather-model/pull/2059)  |    Jong        |  Dan   | 01/22 | Open | No | No |      |  |
-| [#2062](https://github.com/ufs-community/ufs-weather-model/pull/2062)  |    Zach        |  Dusan   | 01/23 | Open | No | Yes |      | | 
+| [#2059](https://github.com/ufs-community/ufs-weather-model/pull/2059) + [#2066](https://github.com/ufs-community/ufs-weather-model/pull/2066) |    Jong        |  Dan/Dom   | 01/22 | Open | No | No |      |  |
+| [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2085) + [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2086)  |    Zach        |  Denise   | 01/23 | Open | No | YNo |      | | 
 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2013](https://github.com/ufs-community/ufs-weather-model/pull/2013) |            | Fernando| 12/18 | Open | No | Yes  |      Priority but issue on Hercules/Gnu |
+
 
 
