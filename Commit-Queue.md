@@ -12,7 +12,7 @@
 | [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845) |    Zach        |  Ufuk   | 01/18 | Open | Yes | Yes |      |    |
 | [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |    Fernando        |  George  | 01/19 | Open | Yes | Yes |      |    |
 | [#2059](https://github.com/ufs-community/ufs-weather-model/pull/2059) + [#2066](https://github.com/ufs-community/ufs-weather-model/pull/2066) |    Jong        |  Dan/Dom   | 01/22 | Open | No | No |      |  |
-| [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2085) + [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2086)  |    Zach        |  Denise   | 01/23 | Open | No | YNo |      | | 
+| [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2085) + [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2086)  |    Zach        |  Denise   | 01/23 | Open | No | No |      | | 
 
 
 ## Planned
