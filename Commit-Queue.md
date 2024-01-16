@@ -7,13 +7,14 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2082](https://github.com/ufs-community/ufs-weather-model/pull/2082) |    Zach        | Anning   | 01/12 | Open | No | Yes |      |   |
-| [#2064](https://github.com/ufs-community/ufs-weather-model/pull/2064) + [#2090](https://github.com/ufs-community/ufs-weather-model/pull/2090)  |  Fernando          |  Sam/Jun   | 01/16 | Open | No | Yes |      | Priority |
-| [#2022](https://github.com/ufs-community/ufs-weather-model/pull/2022) |    Jong        |  Grant   | 01/17 | Open | No | Yes |      |    |
-| [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845) |    Zach        |  Ufuk   | 01/18 | Open | Yes | Yes |      |    |
-| [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |    Fernando        |  George  | 01/19 | Open | Yes | Yes |      |    |
-| [#2059](https://github.com/ufs-community/ufs-weather-model/pull/2059) + [#2066](https://github.com/ufs-community/ufs-weather-model/pull/2066) |    Jong        |  Dan/Dom   | 01/22 | Open | No | No |      |  |
+| [#2064](https://github.com/ufs-community/ufs-weather-model/pull/2064) |  Fernando          |  Sam   | 01/16 | Open | No | No |      | Priority |
+| [#2090](https://github.com/ufs-community/ufs-weather-model/pull/2090) |    Jong        |  Jun   | 01/19-01/22 | Open | No | Yes |      |    |
+| [#2022](https://github.com/ufs-community/ufs-weather-model/pull/2022) |    Jong        |  Grant   | 01/23 | Open | No | Yes |      |    |
+| [#1845](https://github.com/ufs-community/ufs-weather-model/pull/1845) |    Zach        |  Ufuk   | 01/24 | Open | Yes | Yes |      |    |
+| [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |    Fernando        |  George  | 01/25 | Open | Yes | Yes |      |    |
+| [#2059](https://github.com/ufs-community/ufs-weather-model/pull/2059) + [#2066](https://github.com/ufs-community/ufs-weather-model/pull/2066) |    Jong        |  Dan/Dom   | 01/17 | Open | No | No |      |  |
 | [#2062](https://github.com/ufs-community/ufs-weather-model/pull/2062) |    Zach        |  Dusan  | 01/23 | Open | No | Yes |      |    |
-| [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2085) + [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2086)  |    Fernando        |  Denise   | 01/24 | Open | No | No |      | | 
+| [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2085) + [#2086](https://github.com/ufs-community/ufs-weather-model/pull/2086)  |    Fernando        |  Denise   | 01/18 | Open | No | No |      | | 
 
 
 ## Planned
