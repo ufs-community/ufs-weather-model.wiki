@@ -2,6 +2,7 @@
 * The issue numbers and pull request number below refer to the issues/PRs in the github repository.
 * We will go in order of top to bottom.
 * Older PR's get priority. Special priority will be discussed bi-weekly.
+* WCOSS2 file system maintenance during the 01/16/2024 week.
 
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
