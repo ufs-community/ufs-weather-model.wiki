@@ -22,5 +22,5 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2059](https://github.com/ufs-community/ufs-weather-model/pull/2059) |            |  Dan  | 01/18-01/19 | Open | No | No |      |    |
-| [#2066](https://github.com/ufs-community/ufs-weather-model/pull/2066) |    Jong        |  Dom   | 01/17 | Open | No | No |      |  |
+| [#2066](https://github.com/ufs-community/ufs-weather-model/pull/2066) |            |  Dom   |  | Open | No | No |      |  |
 
