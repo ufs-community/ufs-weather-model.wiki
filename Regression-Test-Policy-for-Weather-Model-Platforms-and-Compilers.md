@@ -6,13 +6,14 @@ The regression test policy for the UFS weather model follows the general princip
 | ----------| ------------------------ | ------------- | ------ |
 | NOAA WCOSS2 with default Intel 19 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hera** with default Intel 2022 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Hera** with GNU 9.1.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt_gnu.conf) | Implemented |
-| NOAA RDHPC **Gaea** with default Intel 2021 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Hera** with GNU 9.1.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Hercules** with default Intel 2021.9.0 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Hercules** with GNU 12.2.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Gaea** with default Intel 2023.1.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Jet** with default Intel 2022 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | MSU **Orion** with default Intel 2022 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
-| NCAR CISL **Cheyenne** with Intel2022/SGI MPI software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NCAR CISL **Cheyenne** with GNU 10.1.0/SGI MPI software stack  | EPIC/EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
-| AWS with docker container using GNU 9.3.0 software stack | EPIC/EMC | EMC-PROD tests (rt_gnu.conf) | Implemented |
+| NCAR CISL **Derecho** with default Intel 2021.10.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| AWS with docker container using GNU 9.3.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 
 # Status of supported software library stack 
 | Platforms   | WCOSS2          | Hera           | Hera         | Gaea             | Jet           | Orion      | Cheyenne   | Cheyenne   | AWS       |
