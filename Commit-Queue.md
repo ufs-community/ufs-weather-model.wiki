@@ -10,15 +10,15 @@
 | [#2022](https://github.com/ufs-community/ufs-weather-model/pull/2022) |    Fernando        |  Grant   | 01/26 | Open | No | Yes |      |    |
 | [#2098](https://github.com/ufs-community/ufs-weather-model/pull/2098) + [#2107](https://github.com/ufs-community/ufs-weather-model/pull/2107) |    Zach        |  Jili/Bin   | 01/29 | Open | No | No |      |    |
 | [#2108](https://github.com/ufs-community/ufs-weather-model/pull/2108) |    Fernando        |  Will  | 01/30 | Open | No | Yes |      |    |
-| [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |    Zach        |  George  | 01/31 | Open | Yes | Yes |      |    |
-| [#2062](https://github.com/ufs-community/ufs-weather-model/pull/2062) |    Fernando        |  Dusan  | 02/01 | Open | No | Yes |      |    |
-| [#2102](https://github.com/ufs-community/ufs-weather-model/pull/2102) |    Zach        |  Grant  | 02/02 | Open | No | No |      |    |
-| [#2118](https://github.com/ufs-community/ufs-weather-model/pull/2118) |    Fernando        |  Jessica  | 02/02 | Open | No | Yes |      |    |
+| [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |    Zach        |  George  | 02/01 | Open | Yes | Yes |      |    |
+| [#2062](https://github.com/ufs-community/ufs-weather-model/pull/2062) |    Fernando        |  Dusan  | 02/02 | Open | No | Yes |      |    |
+| [#2102](https://github.com/ufs-community/ufs-weather-model/pull/2102) |    Zach        |  Grant  | 02/05 | Open | No | No |      |    |
+| [#2118](https://github.com/ufs-community/ufs-weather-model/pull/2118) |    Fernando        |  Jessica  | 02/06 | Open | No | Yes |      |    |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2028](https://github.com/ufs-community/ufs-weather-model/pull/2028) |            |  Ufuk  |  | Draft | Yes | Yes |      |    |
+| [#2028](https://github.com/ufs-community/ufs-weather-model/pull/2028) |            |  Ufuk  | 01/31 | Open | Yes | Yes |      |    |
 | [#2111](https://github.com/ufs-community/ufs-weather-model/pull/2111) |            |  Brian  |  | Open | No | No |      |    |
 | [#2115](https://github.com/ufs-community/ufs-weather-model/pull/2115) |            |  Cameron  |  | Open | No | No |      |    |
 
