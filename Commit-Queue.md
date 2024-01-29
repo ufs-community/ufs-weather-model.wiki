@@ -19,5 +19,6 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2028](https://github.com/ufs-community/ufs-weather-model/pull/2028) |            |  Ufuk  |  | Draft | Yes | Yes |      |    |
-
+| [#2111](https://github.com/ufs-community/ufs-weather-model/pull/2111) |            |  Brian  |  | Open | No | No |      |    |
+| [#2115](https://github.com/ufs-community/ufs-weather-model/pull/2115) |            |  Cameron  |  | Open | No | No |      |    |
 
