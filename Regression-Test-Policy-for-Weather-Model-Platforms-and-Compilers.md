@@ -16,11 +16,14 @@ The regression test policy for the UFS weather model follows the general princip
 | AWS with docker container using GNU 9.3.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 
 # Status of supported software library stack 
-| Platforms   | WCOSS2          | Hera           | Hera         | Gaea             | Jet           | Orion      | Cheyenne   | Cheyenne   | AWS       |
-| :---        | :---            | :---           | :---         | :---             | :---          | :---       | :---       | :---       | :---      |
-| Compiler    |Intel 19         | Intel 2021.5.1 | GNU 9.2.0    | Intel 2022.0.2   |Intel 2021.5.0|intel 2022.0.2|intel 2022.1| GNU 10.1.0 | GNU 9.3.0 |
-| MPI         |cray mpich 8.1.12| impi 2021.5.1  | openmpi 4.1.5| Cray MPICH 7.7.20|impi 2021.5.1 |impi 2021.5.1 | MPT 2.25   | MPT 2.25   |           |
-| Python      |                   | 3.9.12         | 3.9.12       | 3.9.12         |3.9.12        |3.9.7         | 3.7.9      | 3.7.9      |           |
+| Platforms   | WCOSS2          | Hera           | Hercules     | Gaea             | Jet           | Orion      | Derecho            | AWS   |
+| :---        | :---            | :---           | :---         | :---             | :---          | :---       | :---               | :---  |
+| Compiler    |Intel 19         | Intel 2021.5.1 | Intel 2021.9.0 | Intel 2022.0.2 |Intel 2021.5.0|intel 2022.0.2|intel 2021.10.0    | GNU 9.3.0 |
+| MPI         |cray mpich 8.1.12| impi 2021.5.1  | impi 2021.9.0| Cray MPICH 7.7.20|impi 2021.5.1 |impi 2021.5.1 | cray-mpich 8.1.25 |      |
+| Python      |                 | 3.9.12         | 3.9.12       | 3.9.12           |3.9.12        |3.9.7         |  3.10.8    |             |      
+| Compiler    |                 |  GNU 9.2.0     | GNU 12.2.0   |                  |              |              |            |             |  
+| MPI         |                |  openmpi 4.1.5 | mvapich2 2.3.7 |                 |              |              |            |             |      
+| Python       |                |  3.9.12        |              |                  |              |              |            |             |  
 
 
 | Platforms   | WCOSS2   | ufs_common: Hera/Gaea/Jet/Orion/Cheyenne/AWS       |
