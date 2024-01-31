@@ -15,7 +15,8 @@
 | [#2062](https://github.com/ufs-community/ufs-weather-model/pull/2062) |    Fernando        |  Dusan  | 02/02 | Open | No | Yes |      |    |
 | [#2102](https://github.com/ufs-community/ufs-weather-model/pull/2102) |    Zach        |  Grant  | 02/05 | Open | No | No |      |    |
 | [#2118](https://github.com/ufs-community/ufs-weather-model/pull/2118) |    Fernando        |  Jessica  | 02/06 | Open | No | Yes |      |    |
-| [#2061](https://github.com/ufs-community/ufs-weather-model/pull/2061) |    Fernando        |  Brian  | 02/06 | Open | No | Yes |      |    |
+| [#2061](https://github.com/ufs-community/ufs-weather-model/pull/2061) |    Fernando        |  Brian  | 02/07 | Open | No | Yes |      |    |
+| [#2017](https://github.com/ufs-community/ufs-weather-model/pull/2017) |    Zach        |  Kris  | 02/07 | Open | No | Yes |      |    |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
