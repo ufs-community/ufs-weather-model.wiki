@@ -9,8 +9,8 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2022](https://github.com/ufs-community/ufs-weather-model/pull/2022) |    Fernando        |  Grant   | 01/26 | Merged | No | Yes |      |    |
 | [#2098](https://github.com/ufs-community/ufs-weather-model/pull/2098) |    Fernando        |  Jili   | 01/29 | Merged | No | No |      |    |
-| [#2104](https://github.com/ufs-community/ufs-weather-model/pull/2104) |    Zach        |  Bin   | 01/30 | Open | No | No |      |    |
-| [#2108](https://github.com/ufs-community/ufs-weather-model/pull/2108) |    Fernando        |  Will  | 01/30 | Open | No | Yes |      |  on hold  |
+| [#2104](https://github.com/ufs-community/ufs-weather-model/pull/2104) |    Zach        |  Bin   | 01/30 | Merged | No | No |      |    |
+| [#2108](https://github.com/ufs-community/ufs-weather-model/pull/2108) |    Fernando        |  Will  | 01/30 | Draft | No | Yes |      |  on hold  |
 | [#2005](https://github.com/ufs-community/ufs-weather-model/pull/2005) |    Zach        |  George  | 02/01 | Open | Yes | Yes |      |    |
 | [#2062](https://github.com/ufs-community/ufs-weather-model/pull/2062) |    Fernando        |  Dusan  | 02/02 | Open | No | Yes |      |    |
 | [#2102](https://github.com/ufs-community/ufs-weather-model/pull/2102) |    Zach        |  Grant  | 02/05 | Open | No | No |      |    |
