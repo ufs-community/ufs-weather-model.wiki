@@ -8,7 +8,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2062](https://github.com/ufs-community/ufs-weather-model/pull/2062) |    Fernando        |  Dusan  | 02/12 | Open | No | Yes |      |    |
-| [#2118](https://github.com/ufs-community/ufs-weather-model/pull/2118) |    Zach        |  Jessica  | 02/13 | Open | No | Yes |      |    |
+| [#2118](https://github.com/ufs-community/ufs-weather-model/pull/2118) |    Zach        |  Jessica  | 02/13 | Merged | No | Yes |      |    |
 | [#2102](https://github.com/ufs-community/ufs-weather-model/pull/2102) |    Fernando        |  Grant  | 02/14 | Open | No | No |      |    |
 
 
