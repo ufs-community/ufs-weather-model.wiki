@@ -15,5 +15,5 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2061](https://github.com/ufs-community/ufs-weather-model/pull/2061) |           |  Brian  |  | Open | No | No |      |    |
+| [#2061](https://github.com/ufs-community/ufs-weather-model/pull/2061) |           |  Brian  |  | Merged | No | No |      |    |
 | [#2017](https://github.com/ufs-community/ufs-weather-model/pull/2017) |           |  Kris  |  | Open | No | No |      |    |
