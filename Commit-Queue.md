@@ -13,6 +13,6 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2017](https://github.com/ufs-community/ufs-weather-model/pull/2017) |           |  Kris  |  | Open | No | No |      |    |
-| [#2102](https://github.com/ufs-community/ufs-weather-model/pull/2102) |           |  Grant |  | Open | No | No |      |  production/RRFS.v1   |
+| [#2017](https://github.com/ufs-community/ufs-weather-model/pull/2017) |           |  Kris  |  | Open | No | No |      | 
+| [#2102](https://github.com/ufs-community/ufs-weather-model/pull/2102) |           |  Grant |  | Open | No | No |  production/RRFS.v1   |
 
