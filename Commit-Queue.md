@@ -8,7 +8,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2137](https://github.com/ufs-community/ufs-weather-model/pull/2137) |    Fernando        |  Grant  | 02/27-02/28 | Open | No | Yes |     |    |
-| [#2147](https://github.com/ufs-community/ufs-weather-model/pull/2147) |    Jong    |  Haiqin | 02/26-02/27 | Open | No | Yes |  | production/RRFS.v1 |
+
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
