@@ -1,7 +1,5 @@
 ### [Home](Home)
 
-### [Creating a GitHub Account for Development Work](/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work)
-
 ### [Getting Started](Getting-Started)
   1. [Download the Code](Getting-Started#1-download-the-model-source-code)
   1. [Compile the Model](Getting-Started#2-compile-the-model)
@@ -9,9 +7,7 @@
   1. [Run the Test Case](Getting-Started#4-run-the-test-case)
   1. [Check Your Results](Getting-Started#5-check-your-results)
 
-### [[UFS WM v1.1 User's Guide|https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0]]
-
-### [[UFS WM v2.0 User's Guide|https://ufs-weather-model.readthedocs.io/en/ufs-v2.0.0]]
+### [[UFS WM User's Guide|https://ufs-weather-model.readthedocs.io/en/develop]]
 
 ### Developer Information
   * [Commit Queue](Commit-Queue)
