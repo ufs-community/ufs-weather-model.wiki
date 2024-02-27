@@ -1,7 +1,5 @@
 ### [Home](Home)
 
-### [Creating a GitHub Account for Development Work](/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work)
-
 ### [Getting Started](Getting-Started)
   1. [Download the Code](Getting-Started#1-download-the-model-source-code)
   1. [Compile the Model](Getting-Started#2-compile-the-model)
