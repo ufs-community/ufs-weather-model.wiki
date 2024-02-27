@@ -28,25 +28,7 @@ The `ufs-weather-model` repository supports several UFS applications. It contain
 
 <img src='images/WMHierarchicalRepositoryStructureDiagram.png' width='75%'>
 
-| Hierarchy of repositories        |      Authoritative repo URL      |
-| :--- | :--- |
-|ufs-weather-model        |              [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)|
-|\|── CMEPS-interface | [https://github.com/NOAA-EMC/CMEPS](https://github.com/NOAA-EMC/CMEPS) |
-|\|── fv3atm                    |        [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm)|
-|      └── atmos_cubed_sphere|           [https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere](https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere)|
-|      └──  ccpp/ccpp-framework         |      [https://github.com/NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework)|
-|      └── ccpp/ccpp-physics            |        [https://github.com/ufs-community/ccpp-physics](https://github.com/ufs-community/ccpp-physics)|
-|\|── CDEPS-interface/CDEPS       |      [https://github.com/NOAA-EMC/CDEPS](https://github.com/NOAA-EMC/CDEPS)|
-|\|── MOM6-interface/MOM6         |      [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
-|\|── CICE-interface/CICE         |      [https://github.com/NOAA-EMC/CICE](https://github.com/NOAA-EMC/CICE)|
-|\|── WW3                         |      [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
-|\|── GOCART                      |      [https://github.com/GEOS-ESM/GOCART](https://github.com/GEOS-ESM/GOCART)|
-|\|── HYCOM-interface/HYCOM       |      [https://github.com/NOAA-EMC/HYCOM-src](https://github.com/NOAA-EMC/HYCOM-src)|
-|\|── NOAHMP-interface/NOAHMP     |      [https://github.com/NOAA-EMC/noahmp](https://github.com/NOAA-EMC/noahmp)|
-|\|── stochastic_physics          |      [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
-|\|── CMakeModules                |      [https://github.com/NOAA-EMC/CMakeModules](https://github.com/NOAA-EMC/CMakeModules)|
-
-In the table, the left column shows the component names and the right column shows links to the components' authoritative repositories. The `ufs-weather-model` currently uses git submodules to manage the subcomponents. Developers may need to work with several components at the same time and need to get their changes committed to the components' authoritative repositories. To do that, developers need to follow the code management practices of the authoritative repositories. Once the components' authoritative repositories have been updated, the changes will be brought into the `ufs-weather-model` repository by its code managers.
+The name of each component appears in bold, and the text below indicates the organization and repository on GitHub where the source code resides. The `ufs-weather-model` currently uses Git submodules to manage the subcomponents. Developers may need to work with several components at the same time and need to commit their changes to the components' authoritative repositories. To do that, developers need to follow the code management practices of the authoritative repositories. Once the components' authoritative repositories have been updated, the changes will be brought into the `ufs-weather-model` repository by its code managers.
 
 ### Users who only need to check out the latest code or certain tags can clone the repository without having a GitHub account:
 ```
