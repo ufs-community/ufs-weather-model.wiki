@@ -11,6 +11,7 @@
 
 ### Developer Information
   * [Commit Queue](Commit-Queue)
+  * [WCOSS2/Acorn Library Install Status](WCOSS2-Acorn-Library-Install-Status)
   * [News](News)
   * [Making code changes in the UFS weather model using the GitHub repository](Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
   * [UFS weather model code commit tutorial recordings](UFS-weather-model-code-commit-tutorial-recordings)
