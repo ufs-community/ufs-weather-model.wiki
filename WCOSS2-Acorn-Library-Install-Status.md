@@ -31,8 +31,11 @@
 ## Library Testing
 | Issue # | PR # | Library | Version | Stage | Notes |
 | ------- | ---- | ------- | ------- | ----- | ----- |
-| [2036](https://github.com/ufs-community/ufs-weather-model/issues/2036) |      | ESMF/MAPL | 8.6.0/2.40.3   | 4 | |
-| [2037](https://github.com/ufs-community/ufs-weather-model/issues/2037) |      | FMS     | 2023.04 | 4 | |
+| [2036](https://github.com/ufs-community/ufs-weather-model/issues/2036) |      | ESMF/MAPL | 8.6.0/2.40.3   | 4 | Stalled - Spack issues on Acorn |
+| [2037](https://github.com/ufs-community/ufs-weather-model/issues/2037) |      | FMS     | 2023.04 | 4 | Stalled - Spack issues on Acorn |
+
+### Notes
+* Coming back from the latest outage on Acorn there were issues with regression testing the current develop branch and the last hash where Acorn was tested. We are looking into the issue. 
 
 ## Process For Libraries on WCOSS2 
 1. Library request issue created in UFSWM Git
