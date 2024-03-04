@@ -31,7 +31,7 @@
 ## Library Testing
 | Issue # | PR # | Library | Version | Stage | Notes |
 | ------- | ---- | ------- | ------- | ----- | ----- |
-| [2036](https://github.com/ufs-community/ufs-weather-model/issues/2036) |      | ESMF    | 8.6.0   | 4 | |
+| [2036](https://github.com/ufs-community/ufs-weather-model/issues/2036) |      | ESMF/MAPL | 8.6.0/2.40.3   | 4 | |
 | [2037](https://github.com/ufs-community/ufs-weather-model/issues/2037) |      | FMS     | 2023.04 | 4 | |
 
 ## Process For Libraries on WCOSS2 
