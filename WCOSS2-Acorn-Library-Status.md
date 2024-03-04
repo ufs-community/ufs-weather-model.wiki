@@ -27,3 +27,19 @@
 | mapl           | 2.40.3-esmf-8.5.0 | 2.40.3 (mapl-B)  |               | 2.40.3-esmf-8.6.0 |
 | scotch         | 7.0.4             | 7.0.4            |               |                   |
 | ifi | 20230118-intel-19.1.3.304 | N/A |               |               |
+
+## Acorn Testing
+| Issue # | PR # | Library | Version | Notes   |
+| ------- | ---- | ------- | ------- | ------- |
+| 2036    |      | ESMF    | 8.6.0   |         |
+| 2037    |      | FMS     | 2023.04 |         |
+
+## Process For Libraries on WCOSS2
+* Library request issue created in UFSWM Git
+* Request library install on Acorn through (method here)
+* Library installed on HPC-Stack on Acorn
+* Library testing with full RT suite on Acorn using HPC-Stack
+* Library install request on WCOSS2
+* New library install request package request sent to NCO/GDIT
+* New library installed on WCOSS2
+* New library tested with full RT suite on WCOSS2
