@@ -1,4 +1,4 @@
-# WCOSS2 (Dogwood/Cactus) and Acorn (spackstack) Library Status
+# WCOSS2 (Dogwood/Cactus) and Acorn (spack-stack) Library Status
 
 | Library        | Acorn             | WCOSS2           | Acorn_TESTING | WCOSS2_TESTING    |
 | -------------  | ----------------- | ---------------- | ------------- | ----------------- |
