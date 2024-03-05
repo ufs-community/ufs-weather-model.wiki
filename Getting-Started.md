@@ -1,18 +1,18 @@
 This page will help you to setup and run a basic test case using the ufs-weather-model, which is used in multiple UFS applications.
 
-If you would like to engage in development or run a full set of regression tests, you will need to refer to the [UFS Weather Model User's Guide](https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0/).
+If you would like to engage in development or run a full set of regression tests, you will need to refer to the [UFS Weather Model User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/).
 
-This weather model repository does not include a workflow, pre-processing (preparation of inputs), or post-processing. Such workflows are available through the application-level repositories in this ufs-community organization, such as the [UFS Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki). Inclusion of workflows makes the model configuration much easier to modify. If you would like to change the resolution, physics package, initial conditions, output frequency, or other aspects of the model, it is recommended that you use an application. The UFS Medium-Range Weather Application 1.1 was released in September 2020.
+This weather model repository does not include a workflow, pre-processing (preparation of inputs), or post-processing. Such workflows are available through the application-level repositories in this ufs-community organization, such as the [UFS Short-Range Weather Application](https://github.com/ufs-community/ufs-srweather-app/wiki). Inclusion of workflows makes the model configuration much easier to modify. If you would like to change the resolution, physics package, initial conditions, output frequency, or other aspects of the model, it is recommended that you use an application. The UFS Short-Range Weather Application v2.2 was released in October 2023.
 
-If you encounter problems, please check the [ufs-weather-model issues](https://github.com/ufs-community/ufs-weather-model/issues) page. You can also submit a question to the UFS Weather Model Support Forum.
+If you encounter problems, please check the [ufs-weather-model issues](https://github.com/ufs-community/ufs-weather-model/issues) page. You can also submit a question to the UFS Weather Model Discussions Q&A.
 
-<a href="https://forums.ufscommunity.org/forum/ufs-weather-model"><img width="700" alt="image_2002_wm_support_forum" src="https://user-images.githubusercontent.com/3519281/74348202-8ec1de00-4d6f-11ea-8fda-6ae11c0f080b.png"></a>
+<a href="https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a"><img width="700" alt="image_2002_wm_support_forum" src="https://user-images.githubusercontent.com/3519281/74348202-8ec1de00-4d6f-11ea-8fda-6ae11c0f080b.png"></a>
 
-## 1 Download the Model Source Code
+## 1. Download the Model Source Code
 
 ### Check git configuration
 
-The model source code is hosted [here](https://github.com/ufs-community/ufs-weather-model) on GitHub. Check that `git` is installed on your machine and that you can reach GitHub. See [Set Up Git](https://help.github.com/articles/set-up-git/) and [Creating a GitHub Account for Development Work](https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work) for more details.
+The model source code is hosted on the [ufs-weather-model repository](https://github.com/ufs-community/ufs-weather-model) on GitHub. Check that `git` is installed on your machine and that you can reach GitHub. See [Set Up Git](https://help.github.com/articles/set-up-git/) and [Getting Started with GitHub](https://github.com/ufs-community/ufs/wiki/Getting-Started-with-GitHub) for more details.
 
 ### Where to download/install
 
@@ -22,11 +22,11 @@ All files need to be visible to the compute nodes on your machine. Please go to 
 % cd <working_directory>
 ```
 
-Note that working directories are often non-backed up file systems. If you are making changes to the source code it's important to **push to GitHub regularly**.
+Note that working directories are often non-backed up file systems. If you are making changes to the source code it's important to **push changes to GitHub regularly**.
 
 ### Clone the ufs-weather-model repositories
 
-You can now clone the ufs-weather-model repository. 
+You can now clone the `ufs-weather-model` repository. 
 You will be using a tag called `ufs-v1.1.0` on a branch called `release/public-v1`:
 
 ```
@@ -37,11 +37,11 @@ You will be using a tag called `ufs-v1.1.0` on a branch called `release/public-v
 ```
 This tag has been tested with the example used in this section. If you would like to work with the head of the development branch, which has the very latest code changes, you can replace the tag in the checkout command with `develop`. This code may not be fully tested or work with this example. To get the latest changes on the `release/public-v1` branch, replace the tag with this branch name. 
 
-The above commands do not require a GitHub account, but it is strongly recommended that you have one so you can version control your own modifications. A GitHub account is required if you wish to contribute code back to the ufs-weather-model repository.
+The above commands do not require a GitHub account, but it is strongly recommended that you have one so you can version control your own modifications. A GitHub account is required if you wish to contribute code back to the `ufs-weather-model` repository.
 
-Compiling the model will take place within the ```ufs-weather-model``` directory you just created.
+Compiling the model will take place within the `ufs-weather-model` directory you just created.
 
-## 2 Compile the Model
+## 2. Compile the Model
 
 ### Prerequisite libraries 
 
@@ -55,7 +55,7 @@ For some platforms, the instructions on the NCEPLIBS-external wiki page and READ
 
 If that's not the case for your platform, see the [UFS Weather Model User's Guide section called "Building and Running the UFS Weather Model"](https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0/BuildingAndRunning.html) for instructions on how to compile the model. You will need to first set paths to the prerequisite libraries so that the compiler can find them. Note that if you are on a pre-configured platform, you can use modulefiles to do this, but if you are not, you will need to set the paths manually. The User's Guide section has instructions for both.
 
-## 3 Download a Test Case
+## 3. Download a Test Case
 
 A prepared case can be downloaded from the NOAA Environmental Modeling Center ftp server. Download and untar the prepared case in your working directory. 
 
@@ -73,7 +73,7 @@ This test case will run a global C96 grid configuration for a 24 hour forecast p
 
 Note that downloading this test case is not necessary when running an application that includes the Common Infrastructure for Modeling Earth (CIME) workflow. For example, the [Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki), which uses CIME, can download input files for you.
 
-## 4 Run the Test Case
+## 4. Run the Test Case
 
 First, copy the ufs_weather_model into your run directory. If you followed the instructions in the Download a Test Case section, then your run directory is ```<working_directory>/simple-test-case```.
 
@@ -128,7 +128,7 @@ If your system does not include a job scheduler then run the global C96 test con
 
 If the run is successful you'll find output files named dynf\*\*\*.nc (dynamics variables) and phyf\*\*\*.nc (physics variables) through 024h in the run directory.
 
-## 5 Check Your Results
+## 5. Check Your Results
 
 There are several NetCDF visualization tools, such as [Ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html), [NCL](https://www.ncl.ucar.edu/), [Ferret](https://ferret.pmel.noaa.gov/Ferret/), and [Panoply](https://www.giss.nasa.gov/tools/panoply/). 
 
@@ -139,7 +139,6 @@ To use NCL, load the following modulefiles:
 
 | System    | Modules                                                      |
 | --------- | ------------------------------------------------------------ |
-| Cheyenne  | ```module load intel/18.0.5 ncl/6.6.2```                     |
 | Stampede2 | ```module load ncl_ncarg/6.3.0```                            |
 | Hera      | ```module load ncl/6.5.0```                                  |
 
