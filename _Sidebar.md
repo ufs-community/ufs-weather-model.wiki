@@ -9,7 +9,7 @@
 
 ### [[UFS WM User's Guide|https://ufs-weather-model.readthedocs.io/en/develop]]
 
-### Developer Information
+### [[Developer Information|https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information]]
   * [Commit Queue](Commit-Queue)
   * [WCOSS2/Acorn Library Install Status](WCOSS2-Acorn-Library-Install-Status)
   * [News](News)
