@@ -2,7 +2,7 @@
 
 The `ufs-weather-model` repository contains the model code and external links needed to build the Unified Forecast System (UFS) atmospheric model and associated components, including the WaveWatch III model. This weather model is used in several of the UFS applications, including the Medium-Range Weather Application and the Short-Range Weather Application.
 
-This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section that leads you through a quick example. It also includes a [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment) based on that example. The Graduate Student Test is a way for students, postdocs and others to provide feedback on the usability of the code by running through a series of experiments and then filling out a questionnaire about the experience.
+This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section that leads you through a quick example. It also includes a [Developer Information](https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information) page with information on the the Commit Queue, testing, and recent updates.
 
 ## Documentation and User Support
 The UFS Weather Model (WM) User's Guide has more comprehensive information than this wiki, including links to scientific descriptions of the code and more thorough technical instructions.
@@ -22,7 +22,11 @@ You can also get expert help through a user support forum set up specifically fo
 
 <a href="https://github.com/ufs-community/ufs-weather-model/discussions"><img width="700" alt="image_2002_wm_support_forum" src="https://user-images.githubusercontent.com/3519281/74348202-8ec1de00-4d6f-11ea-8fda-6ae11c0f080b.png"></a>
 
-## The ufs-weather-model Hierarchical Repository Structure
+## Developer Information
+
+The [Developer Information](https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information) page includes information on the hierarchical repository structure, developer support, and testing.
+
+## The `ufs-weather-model` Hierarchical Repository Structure
 
 The `ufs-weather-model` repository supports several UFS applications. It contains atmosphere, ocean, sea ice, NEMS data atmosphere, CDEPS, stochastic physics, CMEPS mediator and wave components along with some infrastructure components. Each of these components has its own repository. All the repositories are currently located in GitHub with public access to the broad community. Below is the `ufs-weather-model` hierarchical repository structure:
 
