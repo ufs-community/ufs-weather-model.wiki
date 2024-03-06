@@ -1,16 +1,20 @@
-This page will help you to setup and run a basic test case using the ufs-weather-model, which is used in multiple UFS applications.
+This page will help you to setup and run a basic test case using the `ufs-weather-model`, which is used in multiple UFS applications.
 
-If you would like to engage in development or run a full set of regression tests, you will need to refer to the [UFS Weather Model User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/).
+If you would like to engage in development or run a full set of regression tests, you will need to refer to the [UFS Weather Model (WM) User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/).
 
-This weather model repository does not include a workflow, pre-processing (preparation of inputs), or post-processing. Such workflows are available through the application-level repositories in this ufs-community organization, such as the [UFS Short-Range Weather Application](https://github.com/ufs-community/ufs-srweather-app/wiki). Inclusion of workflows makes the model configuration much easier to modify. If you would like to change the resolution, physics package, initial conditions, output frequency, or other aspects of the model, it is recommended that you use an application. The UFS Short-Range Weather Application v2.2 was released in October 2023.
+The UFS WM repository does not include a workflow, pre-processing (preparation of inputs), or post-processing. Such workflows are available through the application-level repositories in this ufs-community organization, such as the [UFS Short-Range Weather Application](https://github.com/ufs-community/ufs-srweather-app/wiki). Inclusion of workflows makes the model configuration much easier to modify. If you would like to change the resolution, physics package, initial conditions, output frequency, or other aspects of the model, it is recommended that you use an application. The UFS Short-Range Weather Application v2.2.0 was released in October 2023.
 
-If you encounter problems, please check the [ufs-weather-model issues](https://github.com/ufs-community/ufs-weather-model/issues) page. You can also submit a question to the UFS Weather Model Discussions Q&A.
+If you encounter problems, please check the [ufs-weather-model issues](https://github.com/ufs-community/ufs-weather-model/issues) page. You can also submit a question to the [UFS WM Discussions Q&A](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a).
 
-<a href="https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a"><img width="700" alt="image_2002_wm_support_forum" src="https://user-images.githubusercontent.com/3519281/74348202-8ec1de00-4d6f-11ea-8fda-6ae11c0f080b.png"></a>
+## 1. Download Prerequisite Libraries 
 
-## 1. Download the Model Source Code
+The UFS Weather Model requires a number of other libraries for it to compile. If you are [working on a pre-configured/Tier-1 platform](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers), the prerequisite libraries have been built and are available there (see [list of WM Tier-1 platforms](https://github.com/ufs-community/ufs-weather-model/wiki/Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)). If you are NOT working on a pre-configured platform, then you will need to build the necessary libraries.  
 
-### Check git configuration
+The starting point for downloading and building prerequisite libraries is the [spack-stack documentation](https://spack-stack.readthedocs.io/en/latest/). Users can build all prerequisite libraries from NCEPLIBS and NCEPLIBS-external as a bundle using [spack-stack](https://github.com/JCSDA/spack-stack).
+
+## 2. Download the Model Source Code
+
+### Check Git Configuration
 
 The model source code is hosted on the [ufs-weather-model repository](https://github.com/ufs-community/ufs-weather-model) on GitHub. Check that `git` is installed on your machine and that you can reach GitHub. See [Set Up Git](https://help.github.com/articles/set-up-git/) and [Getting Started with GitHub](https://github.com/ufs-community/ufs/wiki/Getting-Started-with-GitHub) for more details.
 
@@ -22,66 +26,79 @@ All files need to be visible to the compute nodes on your machine. Please go to 
 % cd <working_directory>
 ```
 
-Note that working directories are often non-backed up file systems. If you are making changes to the source code it's important to **push changes to GitHub regularly**.
+### Clone the `ufs-weather-model` Repository
 
-### Clone the ufs-weather-model repositories
-
-You can now clone the `ufs-weather-model` repository. 
-You will be using a tag called `ufs-v1.1.0` on a branch called `release/public-v1`:
+You can now clone the `ufs-weather-model` repository:
 
 ```
-% git clone https://github.com/ufs-community/ufs-weather-model.git ufs-weather-model
-% cd ufs-weather-model
-% git checkout ufs-v1.1.0
-% git submodule update --init --recursive
-```
-This tag has been tested with the example used in this section. If you would like to work with the head of the development branch, which has the very latest code changes, you can replace the tag in the checkout command with `develop`. This code may not be fully tested or work with this example. To get the latest changes on the `release/public-v1` branch, replace the tag with this branch name. 
-
-The above commands do not require a GitHub account, but it is strongly recommended that you have one so you can version control your own modifications. A GitHub account is required if you wish to contribute code back to the `ufs-weather-model` repository.
-
-Compiling the model will take place within the `ufs-weather-model` directory you just created.
-
-## 2. Compile the Model
-
-### Prerequisite libraries 
-
-The UFS Weather Model requires a number of other libraries for it to compile. If you are [working on a pre-configured platform](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers), the prerequisite libraries have been built and are available. If you are NOT working on a pre-configured platform, then you will need to build the necessary libraries.
-
-The starting point for downloading and building prerequisite libraries is the [NCEPLIBS-external wiki page](https://github.com/NOAA-EMC/NCEPLIBS-external/wiki). The tag for NCEPLIBS and NCEPLIBS-external should match the tag of the weather model.
-
-### Compiling 
-
-For some platforms, the instructions on the NCEPLIBS-external wiki page and README files extend through compilation of the Weather Model.
-
-If that's not the case for your platform, see the [UFS Weather Model User's Guide section called "Building and Running the UFS Weather Model"](https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0/BuildingAndRunning.html) for instructions on how to compile the model. You will need to first set paths to the prerequisite libraries so that the compiler can find them. Note that if you are on a pre-configured platform, you can use modulefiles to do this, but if you are not, you will need to set the paths manually. The User's Guide section has instructions for both.
-
-## 3. Download a Test Case
-
-A prepared case can be downloaded from the NOAA Environmental Modeling Center ftp server. Download and untar the prepared case in your working directory. 
-
-​	[https://ftp.emc.ncep.noaa.gov/EIB/UFS/simple-test-case.tar.gz](https://ftp.emc.ncep.noaa.gov/EIB/UFS/simple-test-case.tar.gz)
-
-Executing the following commands will untar the test case into a directory named 'simple-test-case'.
-
-```
-% cd <working_directory>
-% wget https://ftp.emc.ncep.noaa.gov/EIB/UFS/simple-test-case.tar.gz
-% tar -zxf simple-test-case.tar.gz
+git clone --recursive https://github.com/ufs-community/ufs-weather-model.git
+cd ufs-weather-model
 ```
 
-This test case will run a global C96 grid configuration for a 24 hour forecast period.
+The above commands do not require a GitHub account, but it is strongly recommended that you have one so you can save your own modifications. A GitHub account is required if you wish to contribute code back to the `ufs-weather-model` repository.
 
-Note that downloading this test case is not necessary when running an application that includes the Common Infrastructure for Modeling Earth (CIME) workflow. For example, the [Medium-Range Weather Application](https://github.com/ufs-community/ufs-mrweather-app/wiki), which uses CIME, can download input files for you.
+## 3. Download Data
+
+The UFS Weather Model maintains regression test (RT) data on all Tier-1 systems and in a publicly available [data bucket](https://registry.opendata.aws/noaa-ufs-regtests/). Users on Tier-1 systems do not need to download data for existing RTs. Users on non-Tier-1 systems can find and download data for the most recent version of the RTs in the data bucket. For example, to run the `control_c48` test on a system with Intel compilers, users could run: 
+
+```
+mkdir data
+cd data
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/atmf000.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/atmf024.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/sfcf000.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/sfcf024.nc
+
+mkdir RESTART
+cd RESTART
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.coupler.res
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.fv_core.res.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.fv_core.res.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.fv_srf_wnd.res.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.fv_tracer.res.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.phy_data.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.sfc_data.tile#.nc
+```
+Note that users will need to replace `develop-20240301` in the path with the date for the data they wish to download, and the `wget` commands ending in `tile#.nc` will each need to be run 6 times, replacing `tile#.nc` with `tile1.nc`, `tile2.nc`, etc.
+
+This test case will run a global C48 grid configuration for a 24 hour forecast period.
 
 ## 4. Run the Test Case
 
-First, copy the ufs_weather_model into your run directory. If you followed the instructions in the Download a Test Case section, then your run directory is ```<working_directory>/simple-test-case```.
+### Configure the Test(s)
+
+First, navigate to the `tests` directory and create a file to add the test(s) you want to run:
 
 ```
-% cd <run_directory>
-% cp <working_directory>/ufs-weather-model/ufs_weather_model .
+cd tests/
+touch my_rt.conf
 ```
+Then, edit that file by adding information on the test(s) you want to run. For example:
 
+```
+vim my_rt.conf
+```
+Then press the `i` key (for insert) and paste compile and run information into the file. This example uses the `control_c48` test:
+```
+### ATM tests ###
+COMPILE | atm_dyn32 | intel | -DAPP=ATM -DCCPP_SUITES=FV3_GFS_v16 -D32BIT=ON | | fv3 |
+RUN | control_c48  | + <machine>   | baseline |
+```
+where `<machine>` refers to your machine name. Valid machine names are: Acorn, WCOSS2, Gaea, Hera, Jet, S4, Orion, Hercules, Derecho, Stampede, Expanse, Discover, NOAA Cloud. Press the `esc` key, and then type `:wq` to save and quit the file editor.
+
+In `rt.sh`, users may also need to modify `dprefix` so that the script creates experiment directories in the correct location. 
+
+Users on other systems will need to make additional adjustments to several files in the `tests` directory before running rt.sh, including: `rt.sh`, `run_test.sh`, `detect_machine.sh`, `default_vars.sh`, `fv3_conf/fv3_slurm.IN_*`, `fv3_conf/compile_slurm.IN_*`, `compile.sh`, and `module-setup.sh`. In any file that has machine-specific logic, the user will need to add an `if` block with logic for what to do on their system. Additionally, users will need to adjust `DISKNM` in `rt.sh` to set the path to the RT data on their system.
+
+### Run the Test Case
+
+Simply run:
+```
+./rt.sh -a <account> -l my_rt.conf
+```
+where `<account>` is the account name you use to run jobs on your system. 
+
+### Resources
 If your computing system includes a [job scheduler](#Systems-with-Job-Schedulers), such as Portable Batch System (PBS), Slurm Workload Manager (Slurm), or Platform Load Sharing Facility (LSF) then follow instructions for [Systems with Job Schedulers](#Systems-with-Job-Schedulers). If your system does not include a job scheduler then follow instructions for [Systems without Job Schedulers](#Systems-without-Job-Schedulers).
 
 #### Systems with Job Schedulers
@@ -127,40 +144,3 @@ If your system does not include a job scheduler then run the global C96 test con
 #### Where to Find Outputs
 
 If the run is successful you'll find output files named dynf\*\*\*.nc (dynamics variables) and phyf\*\*\*.nc (physics variables) through 024h in the run directory.
-
-## 5. Check Your Results
-
-There are several NetCDF visualization tools, such as [Ncview](http://meteora.ucsd.edu/~pierce/ncview_home_page.html), [NCL](https://www.ncl.ucar.edu/), [Ferret](https://ferret.pmel.noaa.gov/Ferret/), and [Panoply](https://www.giss.nasa.gov/tools/panoply/). 
-
-We have provided a NCL script that plots 2m Temperature (tmp2m) and Total Precipitation (tprcp) at 24h. You can download it locally at:
-[https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl](https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl)
-
-To use NCL, load the following modulefiles:
-
-| System    | Modules                                                      |
-| --------- | ------------------------------------------------------------ |
-| Stampede2 | ```module load ncl_ncarg/6.3.0```                            |
-| Hera      | ```module load ncl/6.5.0```                                  |
-
-Execute the following commands to get and run the script.
-
-```
-% cd <run_directory>
-% wget https://raw.githubusercontent.com/wiki/ufs-community/ufs-weather-model/tools/plot_ufs_phyf.ncl
-% ncl plot_ufs_phyf.ncl
-```
-
-For reference and comparison, two example plots are below. They are consistent with the tag `ufs-v1.1.0`. Your results may look different if you are using a different branch or tag. 
-
-<table>
-  <td><a href="images/ufs-weather-model_tmp2m_24h.png"><img src="images/ufs-weather-model_tmp2m_24h.png" alt="2M Air Temperature"></a></td>
-  <td><a href="images/ufs-weather-model_tprcp_24h.png"><img src="images/ufs-weather-model_tprcp_24h.png" alt="Total Precipitation"></a></td>
-</table>
-
-
-
-
-
-
-
-
