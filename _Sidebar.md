@@ -1,7 +1,7 @@
 ### [Home](Home)
 
 ### [Getting Started](Getting-Started)
-  1. [Download Prerequisite Libraries](Getting-Started##1-download-prerequisite-libraries)
+  1. [Download Prerequisite Libraries](Getting-Started#1-download-prerequisite-libraries)
   1. [Download the Code](Getting-Started#2-download-the-model-source-code)
   1. [Download Data](Getting-Started#3-download-data)
   1. [Run the Test Case](Getting-Started#4-run-the-test-case)
