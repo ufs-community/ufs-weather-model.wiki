@@ -1,11 +1,10 @@
 ### [Home](Home)
 
 ### [Getting Started](Getting-Started)
-  1. [Download the Code](Getting-Started#1-download-the-model-source-code)
-  1. [Compile the Model](Getting-Started#2-compile-the-model)
-  1. [Download a Test Case](Getting-Started#3-download-a-test-case)
+  1. [Download Prerequisite Libraries](Getting-Started##1-download-prerequisite-libraries)
+  1. [Download the Code](Getting-Started#2-download-the-model-source-code)
+  1. [Download Data](Getting-Started#3-download-data)
   1. [Run the Test Case](Getting-Started#4-run-the-test-case)
-  1. [Check Your Results](Getting-Started#5-check-your-results)
 
 ### [[UFS WM User's Guide|https://ufs-weather-model.readthedocs.io/en/develop]]
 
