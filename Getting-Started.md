@@ -90,13 +90,16 @@ In `rt.sh`, users may also need to modify `dprefix` so that the script creates e
 
 Users on other systems will need to make additional adjustments to several files in the `tests` directory before running rt.sh, including: `rt.sh`, `run_test.sh`, `detect_machine.sh`, `default_vars.sh`, `fv3_conf/fv3_slurm.IN_*`, `fv3_conf/compile_slurm.IN_*`, `compile.sh`, and `module-setup.sh`. In any file that has machine-specific logic, the user will need to add an `if` block with logic for what to do on their system. Additionally, users will need to adjust `DISKNM` in `rt.sh` to set the path to the RT data on their system.
 
-### Run the Test Case
+### Run the Test(s)
 
 Simply run:
 ```
 ./rt.sh -a <account> -l my_rt.conf
 ```
 where `<account>` is the account name you use to run jobs on your system. 
+
+### Check the Output
+Coming Soon!
 
 ### Resources
 If your computing system includes a [job scheduler](#Systems-with-Job-Schedulers), such as Portable Batch System (PBS), Slurm Workload Manager (Slurm), or Platform Load Sharing Facility (LSF) then follow instructions for [Systems with Job Schedulers](#Systems-with-Job-Schedulers). If your system does not include a job scheduler then follow instructions for [Systems without Job Schedulers](#Systems-without-Job-Schedulers).
