@@ -7,14 +7,13 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
-| [#2137](https://github.com/ufs-community/ufs-weather-model/pull/2137) |    Fernando        |  Grant  | 02/27-02/28 | Merged | No | Yes |     |    |
-| [#2166](https://github.com/ufs-community/ufs-weather-model/pull/2166) |    Zach        |  Jiande  | 03/01 | Merged | No | Yes |     |    |
-| [#2128](https://github.com/ufs-community/ufs-weather-model/pull/2128) |    Fernando        |  Jun  | 03/04 | Open | No | Yes |     |    |
-| [#2017](https://github.com/ufs-community/ufs-weather-model/pull/2017) + [#2164](https://github.com/ufs-community/ufs-weather-model/pull/2164)|    Zac       |  Kris/Dom  | 03/05 | Open | No | No |     |    |
+| [#2017](https://github.com/ufs-community/ufs-weather-model/pull/2017) + [#2164](https://github.com/ufs-community/ufs-weather-model/pull/2164)  + [#2168](https://github.com/ufs-community/ufs-weather-model/pull/2168)|    Zac       |  Kris/Dom/Ratko  | 03/05 | Open | No | No |     |    |
+| [#2172](https://github.com/ufs-community/ufs-weather-model/pull/2172) + [#2179](https://github.com/ufs-community/ufs-weather-model/pull/2179)|            |  Denise/Rahul  | 03/12-03/13 | Open | No | No |     |    |
+| [#2180](https://github.com/ufs-community/ufs-weather-model/pull/2180) |            |  Grant  | 03/14 | Open | No | Yes |     |    |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2157](https://github.com/ufs-community/ufs-weather-model/pull/2157) |   Jong        |  Grant  |  | Open | No | No |  production/rrfs.v1    | 
-
+| [#2170](https://github.com/ufs-community/ufs-weather-model/pull/2170) |               |  Haiqin  |  | Open | No | Yes |  production/rrfs.v1    | 
+| [#2128](https://github.com/ufs-community/ufs-weather-model/pull/2128) |               |  Jun     |  | Open | No | Yes |     |    |
 
