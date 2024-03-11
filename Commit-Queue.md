@@ -8,7 +8,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2017](https://github.com/ufs-community/ufs-weather-model/pull/2017) + [#2164](https://github.com/ufs-community/ufs-weather-model/pull/2164)  + [#2168](https://github.com/ufs-community/ufs-weather-model/pull/2168)|    Zac       |  Kris/Dom/Ratko  | 03/05 | Open | No | No |     |    |
-| [#2172](https://github.com/ufs-community/ufs-weather-model/pull/2172) + [#2179](https://github.com/ufs-community/ufs-weather-model/pull/2179)|            |  Denise/Rahul  | 03/12-03/13 | Open | No | No |     |    |
+| [#2172](https://github.com/ufs-community/ufs-weather-model/pull/2172) |            |  Denise  | 03/12 | Open | No | No |     |    |
 | [#2180](https://github.com/ufs-community/ufs-weather-model/pull/2180) |            |  Grant  | 03/14 | Open | No | Yes |     |    |
 
 ## Planned
