@@ -15,5 +15,6 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2170](https://github.com/ufs-community/ufs-weather-model/pull/2170) |               |  Haiqin  |  | Open | No | Yes |  production/rrfs.v1    | 
+| [#2179](https://github.com/ufs-community/ufs-weather-model/pull/2179) |               |  Rahul     |  | Open | No | No |     |    |
 | [#2128](https://github.com/ufs-community/ufs-weather-model/pull/2128) |               |  Jun     |  | Open | No | Yes |     |    |
 
