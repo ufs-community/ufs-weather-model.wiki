@@ -1,6 +1,6 @@
 # WCOSS2 (Dogwood/Cactus) and Spack-Stack Library Status
 
-| Library        | Spack-Stac(SS)    | WCOSS2           | SS_TESTING        | WCOSS2_TESTING    | SS_version available on WCOSS2? |
+| Library        | Spack-Stack (SS)    | WCOSS2           | SS_TESTING        | WCOSS2_TESTING    | SS_version available on WCOSS2? |
 | -------------  | ----------------- | ---------------- | ----------------- | ----------------- | ------------------------------- |
 | Spack-Stack    | 1.5.1             | N/A              | 1.6.0             | N/A               | N/A              |
 | Intel          | 2022.2.0.262      | 19.1.3.304       |                   |                   | YES              |
