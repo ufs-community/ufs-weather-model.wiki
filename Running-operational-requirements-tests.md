@@ -7,40 +7,48 @@
   - Restart (RST) reproducibility: restarting produces the same results
   - 64/32 (BIT): changing to double/single precision can be compiled and simulation can be run to completion
   - Debug (DBG): can be compiled and simulation can be run to completion in debug mode
+  - (FHZ): 
 
-## Why Operational Requirements Tests?
-- The purpose of running operational requirements tests is to satisfy the operational implementation requirement.
+## Why ORTs?
+- The purpose of running ORTs is to satisfy the operational implementation requirement.
 - Currently, [regression tests](https://github.com/ufs-community/ufs-weather-model/wiki/Running-regression-test-using-rt.sh) conduct unit tests only for 'control' test
 - Bugs that break the unit tests and are found later during the model implementation stage could be very difficult to debug
-- Identify problems earlier in the development process
+  - Identify problems earlier in the development process
 - Developers ensure their implementations pass unit tests before requesting a Pull Reqeust
 
-## Procedure to Run Unit Test
+## Procedure to Run ORTs
+
+#### For the most up-to-date information on running ORTs, see the [WM User's Guide ORT documentation](https://ufs-weather-model.readthedocs.io/en/latest/BuildingAndRunning.html#using-the-operational-requirement-test-script).
+
 - Developers finish code changes and do their own tests
-- Pick a test case under `ufs-weather-model/tests/tests` that is relevant to his/her code changes
-- Modify or add a test case if no test exists that can test the developer's code changes
+- Pick a test case under `ufs-weather-model/tests/tests` that is relevant to their code changes
+- Modify or add a test case if no test exists that can test their code changes
 - `$ cd ufs-weather-model/tests`
-- `$ ./utest -n <test-name>`
+- `$ ./opnReqTest -n <test-name>`
 - Check and commit the unit test report/logfile to the developer's branch
 - Make a pull request
 
-## Examples (using fv3_ccpp_control as \<test-name\>)
-- To run all tests: `$ ./utest -n fv3_ccpp_control`
-- To run THR test only: `$ ./utest -n fv3_ccpp_control -c thr`
-- To run MPI and DCP tests only: `$ ./utest -n fv3_ccpp_control -c mpi,dcp`
-- To run DBG and RST tests only: `$ ./utest -n fv3_ccpp_control -c dbg,rst`
+## Examples (using `fv3_ccpp_control` as \<test-name\>)
+- To run all tests: `$ ./opnReqTest -n fv3_ccpp_control`
+- To run THR test only: `$ ./opnReqTest -n fv3_ccpp_control -c thr`
+- To run MPI and DCP tests only: `$ ./opnReqTest -n fv3_ccpp_control -c mpi,dcp`
+- To run DBG and RST tests only: `$ ./opnReqTest -n fv3_ccpp_control -c dbg,rst`
 
 ## Command Line Interface
-- `$ ./utest -h`: displays usage of shell script
-- `$ ./utest -n <test-name>`: runs all unit tests for test-name
-- `$ ./utest -n <test-name> -c <test-case>`: runs a specific unit test case (`thr`, `mpi`, `dcp`, `rst`, `bit`, `dbg`)
-- Other option flags are:
-  - `-k`: keep run directory
-  - `-e`: use ecFlow
-  - `-b`: test bit reproducibility
-  - `-d`: test debug reproducibility
+- `$ ./opnReqTest -h`: displays usage of shell script
+- `$ ./opnReqTest -n <test-name>`: runs all unit tests for test-name
+- `$ ./opnReqTest -n <test-name> -c <test-case>`: runs a specific unit test case (`thr`, `mpi`, `dcp`, `rst`, `bit`, `dbg`, `fhz`)
+- The full set of option flags is:
+  - `-a`: specify HPC <account> to use for batch job
+  - `-n`: specify <test-name>
+  - `-c`: specify <test-case>; defaults to all test-cases: thr,mpi,dcp,rst,bit,dbg,fhz; comma-separated list of any combination of std,thr,mpi,dcp,rst,bit,dbg,fhz
+  - `-b`: test bit reproducibility; compare against baseline
+  - `-d`: test debug reproducibility; compare against baseline
+  - `-s`: test reproducibility for std; compare against baseline
   - `-x`: skip compilation
   - `-z`: skip running (i.e., only compiles)
+  - `-k`: keep run directory
+  - `-e`: use ecFlow workflow manager
 
 ## Input Files
 - `utest.bld`
