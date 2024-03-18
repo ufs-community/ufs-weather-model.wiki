@@ -20,13 +20,5 @@ Users who want to request a feature enhancement or the addition of a new feature
 * [UFS weather model code commit tutorial recordings](https://github.com/ufs-community/ufs-weather-model/wiki/UFS-weather-model-code-commit-tutorial-recordings)
 * [Building model](https://github.com/ufs-community/ufs-weather-model/wiki/Building-model)
 * [Running regression tests](https://github.com/ufs-community/ufs-weather-model/wiki/Running-regression-test-using-rt.sh)
-* [Running unit tests](https://github.com/ufs-community/ufs-weather-model/wiki/Running-unit-tests-using-utest)
+* [Running operational requirements tests](https://github.com/ufs-community/ufs-weather-model/wiki/Running-operational-requirements-tests)
 * [Regression Test Policy for Weather Model Platforms and Compilers](https://github.com/ufs-community/ufs-weather-model/wiki/Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
-* [Porting to a new machine](https://github.com/ufs-community/ufs-weather-model/wiki/Porting-to-a-new-machine)
-
-
-
-
-
-
-
