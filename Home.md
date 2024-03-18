@@ -14,8 +14,6 @@ Depending on what you are doing, you may need different versions of the User's G
 | [Latest]( https://ufs-weather-model.readthedocs.io/en/latest/ ) | Documentation for the head of the development. This may have gaps and errors. | 
 | [Tag ufs-srw-v2.2.0-doc]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.2.0-doc/) | Documentation for the version of the UFS WM used in the most recent [UFS Short-Range Weather App release (v2.2.0)](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) |
 | [Tag ufs-srw-v2.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.1.0/) | Documentation for the version of the UFS WM used in the [UFS Short-Range Weather App v2.1.0 release](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.1.0) |
-| [Tag ufs-srw-v2.0.0]( https://ufs-weather-model.readthedocs.io/en/release-public-v3/) | Documentation for the version of the UFS WM used in the [UFS Short-Range Weather App v2.0.0 release](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.0.0) |
-| [Tag ufs-v2.0.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v2.0.0) | Documentation for the version of the UFS WM used in the [UFS Short-Range Weather App v1.0.0 release](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-v1.0.0) |
 | [Tag ufs-v1.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0) | Documentation for the version of the UFS WM used in the [Medium-Range Weather App v1.1.0](https://github.com/ufs-community/ufs-mrweather-app/releases/tag/ufs-v1.1.0), the [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section, and the [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment). |
 
 You can also get expert help through a user support forum set up specifically for the UFS Weather Model.
@@ -24,11 +22,11 @@ You can also get expert help through a user support forum set up specifically fo
 
 ## Developer Information
 
-The [Developer Information](https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information) page includes information on the hierarchical repository structure, developer support, and testing.
+The [Developer Information](https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information) page includes information on developer support, testing, and other useful links.
 
 ## The `ufs-weather-model` Hierarchical Repository Structure
 
-The `ufs-weather-model` repository supports several UFS applications. It contains atmosphere, ocean, sea ice, NEMS data atmosphere, CDEPS, stochastic physics, CMEPS mediator and wave components along with some infrastructure components. Each of these components has its own repository. All the repositories are currently located in GitHub with public access to the broad community. Below is the `ufs-weather-model` hierarchical repository structure:
+The `ufs-weather-model` repository supports several UFS applications. It contains atmosphere, ocean, sea ice, CDEPS data atmosphere, stochastic physics, CMEPS mediator and wave components along with some infrastructure components. Each of these components has its own repository. All the repositories are currently located in GitHub with public access to the broad community. Below is the `ufs-weather-model` hierarchical repository structure:
 
 <img src='images/WMHierarchicalRepositoryStructureDiagram.png' width='75%'>
 
@@ -41,5 +39,5 @@ The name of each component appears in bold, and the text below indicates the org
 % git checkout develop (or tags)
 % git submodule update --init --recursive
 ```
-Developers who are making code changes will need to refer to the [Weather Model User's Guide](https://ufs-weather-model.readthedocs.io/en/latest/). They will need to [create a GitHub account](https://github.com/ufs-community/ufs/wiki/Creating-a-GitHub-Account-for-Development-Work) if they do not already have one.
+Developers who are making code changes will need to refer to the [Weather Model User's Guide](https://ufs-weather-model.readthedocs.io/en/latest/). They will need to [create a GitHub account](https://epic.noaa.gov/wp-content/uploads/2023/11/Registration-and-Posting-on-the-UFS-Community-GitHub-Repository.pdf) if they do not already have one.
 
