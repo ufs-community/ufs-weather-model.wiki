@@ -18,6 +18,6 @@
 | [#2170](https://github.com/ufs-community/ufs-weather-model/pull/2170) |               |  Haiqin  |  | Open | No | Yes |  production/rrfs.v1    | 
 | [#2179](https://github.com/ufs-community/ufs-weather-model/pull/2179) |               |  Rahul     |  | Open | No | No |     |    |
 | [#2128](https://github.com/ufs-community/ufs-weather-model/pull/2128) |               |  Jun     |  | Open | No | Yes |     |    |
-| [#2185](https://github.com/ufs-community/ufs-weather-model/pull/2185) |            |  Lisa  | 03/19 | open | No | No |     |    |
-| [#1147](https://github.com/ufs-community/ufs-weather-model/pull/1147) |            |  Dusan  | 03/19 | open | No | No |     |    |
+| [#2185](https://github.com/ufs-community/ufs-weather-model/pull/2185) |            |  Lisa  | | open | No | No |     |    |
+| [#1147](https://github.com/ufs-community/ufs-weather-model/pull/1147) |            |  Dusan  | | open | No | No |     |    |
 
