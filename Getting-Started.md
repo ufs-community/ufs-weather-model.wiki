@@ -59,7 +59,7 @@ wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48
 wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.phy_data.tile#.nc
 wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.sfc_data.tile#.nc
 ```
-Note that users will need to replace `develop-20240301` in the path with the date for the data they wish to download, and the `wget` commands ending in `tile#.nc` will each need to be run 6 times, replacing `tile#.nc` with `tile1.nc`, `tile2.nc`, etc.
+Note that users will need to replace `develop-20240301` in the path with the date for the data they wish to download, and the `wget` commands ending in `tile#.nc` will each need to be run 6 times, replacing `tile#.nc` with `tile1.nc`, `tile2.nc`, etc., through `tile6.nc`.
 
 This test case will run a global C48 grid configuration for a 24 hour forecast period.
 
@@ -67,7 +67,7 @@ This test case will run a global C48 grid configuration for a 24 hour forecast p
 
 ### Configure the Test(s)
 
-First, navigate to the `tests` directory and create a file to add the test(s) you want to run:
+First, navigate to the `tests` directory and create a file (e.g., `my_rt.conf`) to add the test(s) you want to run:
 
 ```
 cd tests/
@@ -88,7 +88,7 @@ where `<machine>` refers to your machine name. Valid machine names are: Acorn, W
 
 In `rt.sh`, users may also need to modify `dprefix` so that the script creates experiment directories in the correct location. 
 
-Users on other systems will need to make additional adjustments to several files in the `tests` directory before running rt.sh, including: `rt.sh`, `run_test.sh`, `detect_machine.sh`, `default_vars.sh`, `fv3_conf/fv3_slurm.IN_*`, `fv3_conf/compile_slurm.IN_*`, `compile.sh`, and `module-setup.sh`. In any file that has machine-specific logic, the user will need to add an `if` block with logic for what to do on their system. Additionally, users will need to adjust `DISKNM` in `rt.sh` to set the path to the RT data on their system.
+Users on other systems will need to make additional adjustments to several files in the `tests` directory before running `rt.sh`, including: `rt.sh`, `run_test.sh`, `detect_machine.sh`, `default_vars.sh`, `fv3_conf/fv3_slurm.IN_*`, `fv3_conf/compile_slurm.IN_*`, `compile.sh`, and `module-setup.sh`. In any file that has machine-specific logic, the user will need to add an `if` block to `rt.sh` with logic for what to do on their system. Additionally, users will need to adjust `DISKNM` in `rt.sh` to set the path to the RT data on their system.
 
 ### Run the Test(s)
 
@@ -96,7 +96,7 @@ Simply run:
 ```
 ./rt.sh -a <account> -l my_rt.conf
 ```
-where `<account>` is the account name you use to run jobs on your system. 
+where `<account>` is the account name you use to submit jobs on your system. 
 
 ### Check the Output
 Coming Soon!
@@ -106,7 +106,7 @@ If your computing system includes a [job scheduler](#Systems-with-Job-Schedulers
 
 #### Systems with Job Schedulers
 
-If your system includes a job scheduler then run the prepared global C96 test on 8 mpi tasks via submission to the job scheduler.
+If your system includes a job scheduler, run the global C48 test on 8 mpi tasks via submission to the job scheduler.
 
 If you are not already set up for this, you can download an appropriate template file based on your job scheduler.
 
@@ -138,7 +138,7 @@ Standard output and standard error will be directed to a file name 'out'.
 
 #### Systems without Job Schedulers
 
-If your system does not include a job scheduler then run the global C96 test configuration on 8 processors using the appropriate MPI program (e.g. mpiexec, mpiexec_mpt, mpirun, aprun).
+If your system does not include a job scheduler, run the C48 test configuration on 8 processors using the appropriate MPI program (e.g., mpiexec, mpiexec_mpt, mpirun, aprun).
 
 ```
 % mpiexec -np 8 ./ufs_weather_model
