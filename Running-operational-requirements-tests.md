@@ -7,7 +7,7 @@
   - Restart (RST) reproducibility: restarting produces the same results
   - 64/32 (BIT): changing to double/single precision can be compiled and simulation can be run to completion
   - Debug (DBG): can be compiled and simulation can be run to completion in debug mode
-  - (FHZ): 
+  - Diagnostic reproducibility test (FHZ)
 
 ## Why ORTs?
 - The purpose of running ORTs is to satisfy the operational implementation requirement.
