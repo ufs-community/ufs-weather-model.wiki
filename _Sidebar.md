@@ -16,8 +16,8 @@
   * [UFS weather model code commit tutorial recordings](UFS-weather-model-code-commit-tutorial-recordings)
   * [Building model](Building-model)
   * [Running regression tests](Running-regression-test-using-rt.sh)
-  * [Running unit tests](Running-unit-tests-using-utest)
   * [Regression Test Policy for Weather Model Platforms and Compilers](Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
+  * [Running operational requirements tests](https://github.com/ufs-community/ufs-weather-model/wiki/Running-operational-requirements-tests)
   * [Porting to a new machine](Porting-to-a-new-machine)
 ---
 ### [UFS](/ufs-community/ufs/wiki)
@@ -28,5 +28,6 @@
   * [UFS Weather Model](/ufs-community/ufs-weather-model/wiki)
   * [UFS Hurricane Analysis and Forecast System Model](/ufs-community/ufs-hafs-model/wiki)
 #### Utilities
-  * [NCEPLIBS](/NOAA-EMC/NCEPLIBS/wiki) - builds bundled library dependencies
-  * [NCEPLIBS-external](/NOAA-EMC/NCEPLIBS-external/wiki) - builds external library dependencies
+  * [spack-stack](https://github.com/JCSDA/spack-stack) - builds prerequisite software stack for the UFS WM, including NCEPLIBS and NCEPLIBS-external
+    * [NCEPLIBS](/NOAA-EMC/NCEPLIBS/wiki) - builds bundled library dependencies
+    * [NCEPLIBS-external](/NOAA-EMC/NCEPLIBS-external/wiki) - builds external library dependencies
