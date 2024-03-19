@@ -11,7 +11,7 @@ Depending on what you are doing, you may need different versions of the User's G
 
 | Version | Description |
 | :---    | :--- |
-| [Latest]( https://ufs-weather-model.readthedocs.io/en/latest/ ) | Documentation for the head of the development. This may have gaps and errors. | 
+| [Develop](https://ufs-weather-model.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. | 
 | [Tag ufs-srw-v2.2.0-doc]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.2.0-doc/) | Documentation for the version of the UFS WM used in the most recent [UFS Short-Range Weather App release (v2.2.0)](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) |
 | [Tag ufs-srw-v2.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.1.0/) | Documentation for the version of the UFS WM used in the [UFS Short-Range Weather App v2.1.0 release](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.1.0) |
 | [Tag ufs-v1.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0) | Documentation for the version of the UFS WM used in the [Medium-Range Weather App v1.1.0](https://github.com/ufs-community/ufs-mrweather-app/releases/tag/ufs-v1.1.0), the [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section, and the [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment). |
