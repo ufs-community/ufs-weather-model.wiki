@@ -11,6 +11,7 @@
 | [#2172](https://github.com/ufs-community/ufs-weather-model/pull/2172) |            |  Denise  | 03/12 | Merged | No | No |     |    |
 | [#2180](https://github.com/ufs-community/ufs-weather-model/pull/2180) |            |  Grant  | 03/14 | Merged | No | Yes |     |    |
 | [#2181](https://github.com/ufs-community/ufs-weather-model/pull/2181) |            |  Dom  | 03/14 | Merged | No | Yes |     |    |
+| [#1147](https://github.com/ufs-community/ufs-weather-model/pull/1147) |            |  Dusan  | 03/19 | Merged | No | No |     |    |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
@@ -19,5 +20,4 @@
 | [#2179](https://github.com/ufs-community/ufs-weather-model/pull/2179) |               |  Rahul     |  | Open | No | No |     |    |
 | [#2128](https://github.com/ufs-community/ufs-weather-model/pull/2128) |               |  Jun     |  | Open | No | Yes |     |    |
 | [#2185](https://github.com/ufs-community/ufs-weather-model/pull/2185) |            |  Lisa  | | open | No | No |     |    |
-| [#1147](https://github.com/ufs-community/ufs-weather-model/pull/1147) |            |  Dusan  | | open | No | No |     |    |
 
