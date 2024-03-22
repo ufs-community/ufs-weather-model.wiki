@@ -6,8 +6,25 @@ The UFS WM repository does not include a workflow, pre-processing (preparation o
 
 If you encounter problems, please check the [ufs-weather-model issues](https://github.com/ufs-community/ufs-weather-model/issues) page. You can also submit a question to the [UFS WM Discussions Q&A](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a).
 
-## 1. Download Prerequisite Libraries 
+## 1. Download Prerequisites 
 
+Note that [preconfigured/Tier-1 platforms](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers) already include these prerequisites.
+
+### Basic System Prerequisites
+- POSIX-compliant UNIX-style operating system
+- ~27 GB disk space
+  - ~23 GB for full [spack-stack](https://ufs-srweather-app.readthedocs.io/en/latest/Reference/Glossary.html#term-spack-stack) installation
+  - ~1.5 GB for WM clone and build
+  - ~0.5 GB input data for a short 24-hour test forecast using the C48 (~200 km) resolution
+  - ~2 GB to run the experiment
+- Fortran compiler released since 2018
+- C and C++ compilers compatible with the Fortran compiler
+- Git
+- Lmod
+- CMake v3.20+ and MPI (e.g., MPICH, OpenMPI)
+  - Note that spack-stack can be configured to build these if they are not already on the system
+
+### Prerequisite Software Stack
 The UFS Weather Model requires a number of other libraries for it to compile. If you are [working on a preconfigured/Tier-1 platform](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers), the prerequisite libraries have been built and are available there (see [list of WM Tier-1 platforms](https://github.com/ufs-community/ufs-weather-model/wiki/Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)). If you are NOT working on a pre-configured platform, then you will need to build the necessary libraries.  
 
 The starting point for downloading and building prerequisite libraries is the [spack-stack documentation](https://spack-stack.readthedocs.io/en/latest/). Users can build all prerequisite libraries from NCEPLIBS and NCEPLIBS-external as a bundle using [spack-stack](https://github.com/JCSDA/spack-stack).
