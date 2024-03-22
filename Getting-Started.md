@@ -59,7 +59,7 @@ wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48
 wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.phy_data.tile#.nc
 wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.sfc_data.tile#.nc
 ```
-Note that users will need to replace `develop-20240301` in the path with the date for the data they wish to download, and the `wget` commands ending in `tile#.nc` will each need to be run 6 times, replacing `tile#.nc` with `tile1.nc`, `tile2.nc`, etc., through `tile6.nc`.
+Note that users will need to replace `develop-20240301` in the path with the date for the data they wish to download, and the `wget` commands ending in `tile#.nc` will each need to be run 6 times, replacing `tile#.nc` with `tile1.nc`, `tile2.nc`, etc., through `tile6.nc`. Users can check the RT script they want to run for the list of data files they will need (see, e.g., list of files in the [control_c48 LIST_FILES](https://github.com/ufs-community/ufs-weather-model/blob/develop/tests/tests/control_c48) variable). 
 
 This test case will run a global C48 grid configuration for a 24 hour forecast period.
 
@@ -88,7 +88,7 @@ where `<machine>` refers to your machine name. Valid machine names are: Acorn, W
 
 In `rt.sh`, users may also need to modify `dprefix` so that the script creates experiment directories in the correct location. 
 
-Users on other systems will need to make additional adjustments to several files in the `tests` directory before running `rt.sh`, including: `rt.sh`, `run_test.sh`, `detect_machine.sh`, `default_vars.sh`, `fv3_conf/fv3_slurm.IN_*`, `fv3_conf/compile_slurm.IN_*`, `compile.sh`, and `module-setup.sh`. In any file that has machine-specific logic, the user will need to add an `if` block to `rt.sh` with logic for what to do on their system. Additionally, users will need to adjust `DISKNM` in `rt.sh` to set the path to the RT data on their system.
+Users on other systems will need to make additional adjustments to several files in the `tests` directory before running `rt.sh`, including: `rt.sh`, `run_test.sh`, `detect_machine.sh`, `default_vars.sh`, `fv3_conf/fv3_slurm.IN_*`, `fv3_conf/compile_slurm.IN_*`, `compile.sh`, and `module-setup.sh`. In any file that has machine-specific logic, the user will need to add an `if` block to `rt.sh` with logic for what to do on their system (the [UFS WM User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/BuildingAndRunning.html#running-the-model) provides some additional guidance). Additionally, users will need to adjust `DISKNM` in `rt.sh` to set the path to the RT data on their system.
 
 ### Run the Test(s)
 
