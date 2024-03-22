@@ -111,13 +111,30 @@ Users on other systems will need to make additional adjustments to several files
 
 Simply run:
 ```
-./rt.sh -a <account> -l my_rt.conf
+./rt.sh -a <account> -k -l my_rt.conf
 ```
 where `<account>` is the account name you use to submit jobs on your system. 
 
 ### Check the Output
-Coming Soon!
+
+The `rt.sh` script will produce output indicating success if the test case ran successfully. For example the end of the output should look similar to this: 
+
+```
++ echo 'REGRESSION TEST RESULT: SUCCESS'
+REGRESSION TEST RESULT: SUCCESS
++ echo 'rt.sh finished'
+rt.sh finished
++ cleanup
+++ awk '{print $2}'
++ [[ 2447959 == 2447959 ]]
++ rm -rf /Users/username/ufs-weather-model/tests/lock
++ [[ false == true ]]
++ trap 0
++ exit
+```
+
+If there is no success message, the output should instead indicate what the problem was. Users can use this information to troubleshoot and adjust values in `rt.sh` (or other scripts) that may be causing problems. 
 
 #### Where to Find Outputs
 
-If the run is successful you'll find output files named dynf\*\*\*.nc (dynamics variables) and phyf\*\*\*.nc (physics variables) through 024h in the run directory.
+If the run is successful you'll find output files named `dynf***.nc` (dynamics variables) and `phyf***.nc` (physics variables) through 024h in the run directory.
