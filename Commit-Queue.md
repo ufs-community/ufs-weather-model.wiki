@@ -7,11 +7,7 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
-| [#2017](https://github.com/ufs-community/ufs-weather-model/pull/2017) + [#2164](https://github.com/ufs-community/ufs-weather-model/pull/2164)  + [#2168](https://github.com/ufs-community/ufs-weather-model/pull/2168)|    Zac       |  Kris/Dom/Ratko  | 03/05 | Merged | No | No |     |    |
-| [#2172](https://github.com/ufs-community/ufs-weather-model/pull/2172) |            |  Denise  | 03/12 | Merged | No | No |     |    |
-| [#2180](https://github.com/ufs-community/ufs-weather-model/pull/2180) |            |  Grant  | 03/14 | Merged | No | Yes |     |    |
-| [#2181](https://github.com/ufs-community/ufs-weather-model/pull/2181) |            |  Dom  | 03/14 | Merged | No | Yes |     |    |
-| [#1147](https://github.com/ufs-community/ufs-weather-model/pull/1147) |            |  Dusan  | 03/19 | Merged | No | No |     |    |
+| [#2202](https://github.com/ufs-community/ufs-weather-model/pull/2202) + [#2197](https://github.com/ufs-community/ufs-weather-model/pull/2197)  + [#2185](https://github.com/ufs-community/ufs-weather-model/pull/2185)|    Zac       |  Sam/Jiande/Lisa  | 03/22 | Open | No | No |     |    |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
