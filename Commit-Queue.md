@@ -8,7 +8,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2202](https://github.com/ufs-community/ufs-weather-model/pull/2202) + [#2197](https://github.com/ufs-community/ufs-weather-model/pull/2197)  + [#2185](https://github.com/ufs-community/ufs-weather-model/pull/2185)|    Zac       |  Sam/Jiande/Lisa  | 03/22 | Open | No | No |     |    |
-| [#2195](https://github.com/ufs-community/ufs-weather-model/pull/2195) | Fernando  |  Mathew           | 03/25 | Open | No | No |     |    | 
+| [#2195](https://github.com/ufs-community/ufs-weather-model/pull/2195) | Fernando  |  Mathew           | 03/25-03/26 | Open | No | No |     |    | 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
