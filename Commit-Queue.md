@@ -15,5 +15,5 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-
+| [#2223](https://github.com/ufs-community/ufs-weather-model/pull/2223) |   |  Jong           | 04/03 | Open | No | No |  Hotfix     | 
 
