@@ -11,9 +11,11 @@
 | [#2195](https://github.com/ufs-community/ufs-weather-model/pull/2195) | Fernando  |  Mathew           | 03/25-03/26 | Merged | No | No |     |    | 
 | [#2193](https://github.com/ufs-community/ufs-weather-model/pull/2193) | Zach  |  Dusan           | 03/29 | Merged | No | No |     |    | 
 | [#2212](https://github.com/ufs-community/ufs-weather-model/pull/2212) | Jong  |  Dusan           | 04/01 | Merged | No | No |     | production/rrfs.v1   |
-| [#2175](https://github.com/ufs-community/ufs-weather-model/pull/2175) | Fernando  |  Denise           | 04/02 | Open | No | Yes |     |    | 
+| [#2175](https://github.com/ufs-community/ufs-weather-model/pull/2175) | Fernando  |  Denise           | 04/02 | Merged | No | Yes |     |    | 
+| [#2213](https://github.com/ufs-community/ufs-weather-model/pull/2213) | Jong  |  Wen           | 04/05 | Open | No | Yes |     |    | 
+
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2223](https://github.com/ufs-community/ufs-weather-model/pull/2223) |   |  Jong           | 04/03 | Open | No | No |  Hotfix     | 
+| [#2223](https://github.com/ufs-community/ufs-weather-model/pull/2223) |   |  Jong           | 04/03 | Merged | No | No |  Hotfix     | 
 
