@@ -7,15 +7,14 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
-| [#2202](https://github.com/ufs-community/ufs-weather-model/pull/2202) + [#2197](https://github.com/ufs-community/ufs-weather-model/pull/2197)  + [#2185](https://github.com/ufs-community/ufs-weather-model/pull/2185)|    Zac       |  Sam/Jiande/Lisa  | 03/22 | Merged | No | No |     |    |
-| [#2195](https://github.com/ufs-community/ufs-weather-model/pull/2195) | Fernando  |  Mathew           | 03/25-03/26 | Merged | No | No |     |    | 
-| [#2193](https://github.com/ufs-community/ufs-weather-model/pull/2193) | Zach  |  Dusan           | 03/29 | Merged | No | No |     |    | 
-| [#2212](https://github.com/ufs-community/ufs-weather-model/pull/2212) | Jong  |  Dusan           | 04/01 | Merged | No | No |     | production/rrfs.v1   |
-| [#2175](https://github.com/ufs-community/ufs-weather-model/pull/2175) | Fernando  |  Denise           | 04/02 | Merged | No | Yes |     |    | 
 | [#2213](https://github.com/ufs-community/ufs-weather-model/pull/2213) | Jong  |  Wen           | 04/05 | Open | No | Yes |     |    | 
+| [#2145](https://github.com/ufs-community/ufs-weather-model/pull/2145) | Fernando  |  Denise           | 04/08 | Open | No | Yes |     |    | 
+| [#2225](https://github.com/ufs-community/ufs-weather-model/pull/2225) + [#2218](https://github.com/ufs-community/ufs-weather-model/pull/2218)| Zach  |  Brian/Dusan           | 04/09 | Open | No | No |     |    |
+| [#2201](https://github.com/ufs-community/ufs-weather-model/pull/2201) | Jong  |  Sam           | 04/10 | Open | No | No |     |    | 
+| [#2221](https://github.com/ufs-community/ufs-weather-model/pull/2221) | Fernando  |  Anning           | 04/11 | Open | No | Yes |     |    | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2223](https://github.com/ufs-community/ufs-weather-model/pull/2223) |   |  Jong           | 04/03 | Merged | No | No |  Hotfix     | 
+| [#2173](https://github.com/ufs-community/ufs-weather-model/pull/2173) |   |             | 04/15 | open | No | No |   Need review    | 
 
