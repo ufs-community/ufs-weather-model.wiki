@@ -16,5 +16,5 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2173](https://github.com/ufs-community/ufs-weather-model/pull/2173) |   |             | 04/15 | open | No | No |   Need review    | 
+| [#2173](https://github.com/ufs-community/ufs-weather-model/pull/2173) |   |      Daniel       | 04/15 | open | No | No |   Need review    | 
 
