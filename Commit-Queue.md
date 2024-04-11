@@ -8,7 +8,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2213](https://github.com/ufs-community/ufs-weather-model/pull/2213) | Jong  |  Wen           | 04/05-04/08 | Open | No | Yes |     |    | 
-| [#2145](https://github.com/ufs-community/ufs-weather-model/pull/2145) | Fernando  |  Denise           | 04/08-04/09 | Open | No | Yes |     |    | 
+| [#2145](https://github.com/ufs-community/ufs-weather-model/pull/2145) | Fernando  |  Denise           | 04/08-04/09 | Merged | No | Yes |     |    | 
 | [#2225](https://github.com/ufs-community/ufs-weather-model/pull/2225) + [#2218](https://github.com/ufs-community/ufs-weather-model/pull/2218)| Jong  |  Brian/Dusan           | 04/10 | Open | No | No |     |    |
 | [#2201](https://github.com/ufs-community/ufs-weather-model/pull/2201) | Fernando  |  Sam           | 04/11 | Open | No | No |     |    | 
 | [#2221](https://github.com/ufs-community/ufs-weather-model/pull/2221) | Jong  |  Anning           | 04/12 | Open | No | Yes |     |    | 
