@@ -9,10 +9,10 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2173](https://github.com/ufs-community/ufs-weather-model/pull/2173) | Zach      |      Daniel    |  04/18      | Merged | No | Yes |   |    |
 | [#2191](https://github.com/ufs-community/ufs-weather-model/pull/2191) | Fernando      |      Ufuk    |  04/24      | Merged | No | Yes |   |    | 
-| [#2221](https://github.com/ufs-community/ufs-weather-model/pull/2221) | Jong  |  Anning           | 04/25 | Open | No | Yes |     |    | 
+| [#2221](https://github.com/ufs-community/ufs-weather-model/pull/2221) | Jong  |  Anning           | 04/25 | Merged | No | Yes |     |    | 
 | [#2128](https://github.com/ufs-community/ufs-weather-model/pull/2128) | Zach  |  Jun           | 04/26 | Open | No | Yes |     |    | 
 | [#2235](https://github.com/ufs-community/ufs-weather-model/pull/2235) | Fernando  |  Denise           | 04/29 | Open | Yes | Yes |     |    | 
-| [#2241](https://github.com/ufs-community/ufs-weather-model/pull/2241) | Zach  |  Jiande           | 04/23 | Open | No | No |     |    | 
+| [#2241](https://github.com/ufs-community/ufs-weather-model/pull/2241) | Zach  |  Jiande           | 04/23 | Merged | No | No |     |    | 
 
 
 ## Planned
