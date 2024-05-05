@@ -15,5 +15,5 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2249](https://github.com/ufs-community/ufs-weather-model/pull/2249) |    |  Dustine           |  | Open | |     |    | 
+| [#2249](https://github.com/ufs-community/ufs-weather-model/pull/2249) |    |  Dustin           |  | Open | |     |    | 
 
