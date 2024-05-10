@@ -8,9 +8,9 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2235](https://github.com/ufs-community/ufs-weather-model/pull/2235) | Fernando  |  Denise           | 04/29 | Merged | Yes | Yes |     |    | 
-| [#2215](https://github.com/ufs-community/ufs-weather-model/pull/2215) + [#2253](https://github.com/ufs-community/ufs-weather-model/pull/2253) + [#2254](https://github.com/ufs-community/ufs-weather-model/pull/2254)| Zach  |  Fabio/George/Dusan           | 05/06-05/07 | open | No | No |     |    | 
-| [#2255](https://github.com/ufs-community/ufs-weather-model/pull/2255) | Fernando  |  Xiaqiong           | 05/08 | Open | Yes | Yes |     | New baseline   | 
-| [#2259](https://github.com/ufs-community/ufs-weather-model/pull/2259) | Zach  |  Denise           | 05/09 | Open | No | No |     |    | 
+| [#2215](https://github.com/ufs-community/ufs-weather-model/pull/2215) + [#2253](https://github.com/ufs-community/ufs-weather-model/pull/2253) + [#2254](https://github.com/ufs-community/ufs-weather-model/pull/2254)| Zach  |  Fabio/George/Dusan           | 05/06-05/07 | Merged | No | No |     |    | 
+| [#2255](https://github.com/ufs-community/ufs-weather-model/pull/2255) | Fernando  |  Xiaqiong           | 05/13 | Open | Yes | Yes |     | New baseline   | 
+| [#2259](https://github.com/ufs-community/ufs-weather-model/pull/2259) + [#2275](https://github.com/ufs-community/ufs-weather-model/pull/2275) | Zach  |  Nick/Jiande           | 05/10 | Open | No | No |     |    | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
