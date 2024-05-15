@@ -12,9 +12,12 @@
 | [#2255](https://github.com/ufs-community/ufs-weather-model/pull/2255) | Fernando  |  Xiaqiong           | 05/13 | Open | Yes | Yes |     | New baseline   | 
 | [#2259](https://github.com/ufs-community/ufs-weather-model/pull/2259) + [#2275](https://github.com/ufs-community/ufs-weather-model/pull/2275) | Zach  |  Nick/Jiande           | 05/10 | Merged | No | No |     |    | 
 | [#2264](https://github.com/ufs-community/ufs-weather-model/pull/2264) | Zach  |  Grant           | 05/15 | Open | No | Yes |     |    | 
+| [#2205](https://github.com/ufs-community/ufs-weather-model/pull/2205) | Fernando  |  Dom         | 05/16 | Open | No | No |     |    | 
+| [#2273](https://github.com/ufs-community/ufs-weather-model/pull/2205) | Zach  |  Anning         | 05/17 | Open | No | Yes |     |    | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2249](https://github.com/ufs-community/ufs-weather-model/pull/2249) |    |  Dustin           |  |Merged | |     |    | 
+| [#2093](https://github.com/ufs-community/ufs-weather-model/pull/2093) |    |  Ratko           |  |Open | |     |    | 
+| [#2258](https://github.com/ufs-community/ufs-weather-model/pull/2258) + [#2269](https://github.com/ufs-community/ufs-weather-model/pull/2269)|    |  David/Wei           |  |Open | |     |    | 
 
