@@ -9,7 +9,7 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
 | [#2235](https://github.com/ufs-community/ufs-weather-model/pull/2235) | Fernando  |  Denise           | 04/29 | Merged | Yes | Yes |     |    | 
 | [#2215](https://github.com/ufs-community/ufs-weather-model/pull/2215) + [#2253](https://github.com/ufs-community/ufs-weather-model/pull/2253) + [#2254](https://github.com/ufs-community/ufs-weather-model/pull/2254)| Zach  |  Fabio/George/Dusan           | 05/06-05/07 | Merged | No | No |     |    | 
-| [#2255](https://github.com/ufs-community/ufs-weather-model/pull/2255) | Fernando  |  Xiaqiong           | 05/13 | Open | Yes | Yes |     | New baseline   | 
+| [#2255](https://github.com/ufs-community/ufs-weather-model/pull/2255) | Fernando  |  Xiaqiong           | 05/13 | Merged | Yes | Yes |     | New baseline   | 
 | [#2259](https://github.com/ufs-community/ufs-weather-model/pull/2259) + [#2275](https://github.com/ufs-community/ufs-weather-model/pull/2275) | Zach  |  Nick/Jiande           | 05/10 | Merged | No | No |     |    | 
 | [#2264](https://github.com/ufs-community/ufs-weather-model/pull/2264) | Zach  |  Grant           | 05/15 | Open | No | Yes |     |    | 
 | [#2205](https://github.com/ufs-community/ufs-weather-model/pull/2205) | Fernando  |  Dom         | 05/16 | Open | No | No |     |    | 
