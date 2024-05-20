@@ -12,7 +12,7 @@
 | [#2273](https://github.com/ufs-community/ufs-weather-model/pull/2273) | Zach  |  Anning         | 05/21 | Open | No | Yes |     |    | 
 | [#2281](https://github.com/ufs-community/ufs-weather-model/pull/2281) | Fernando  |  Dusan         | 05/22 | Open | No | Yes |     |    | 
 | [#2283](https://github.com/ufs-community/ufs-weather-model/pull/2283) | Zach  |  WChen         | 05/23 | Open | No | Yes |     |    | 
-| [#2286](https://github.com/ufs-community/ufs-weather-model/pull/2286) | Fernando  |  Nick         | 05/27 | Open | No | Yes |     |    | 
+| [#2186](https://github.com/ufs-community/ufs-weather-model/pull/2186) | Fernando  |  Nick         | 05/27 | Open | No | Yes |     |    | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
