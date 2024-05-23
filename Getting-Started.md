@@ -4,7 +4,7 @@ Users who would like to engage in development or run a full set of regression te
 
 The UFS WM repository does not include a workflow, pre-processing (preparation of inputs), or post-processing. Such workflows are available through the application-level repositories in the [ufs-community organization](https://github.com/ufs-community), such as the [UFS Short-Range Weather (SRW) Application](https://github.com/ufs-community/ufs-srweather-app/wiki). Inclusion of workflows makes the model configuration much easier to modify. It is recommended that users who wish to change the resolution, physics package, initial conditions, output frequency, or other aspects of the model use an application rather than the standalone UFS WM. The UFS SRW Application v2.2.0, which was released in October 2023, is a good starting place.
 
-Users can submit questions to the [UFS WM Discussions Q&A](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). Problems (bugs) requiring a code change can be viewed/reported on the [ufs-weather-model issues](https://github.com/ufs-community/ufs-weather-model/issues) page. 
+Users can submit questions to the [UFS WM Discussions Q&A](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). Problems (bugs) requiring a code change can be viewed/reported on the [ufs-weather-model Issues](https://github.com/ufs-community/ufs-weather-model/issues) page. 
 
 ## 1. Download Prerequisites 
 
@@ -22,10 +22,10 @@ Note that [preconfigured/Tier-1 platforms](https://github.com/ufs-community/ufs/
 - Git
 - Lmod
 - CMake v3.20+ and MPI (e.g., MPICH, OpenMPI)
-  - Note that spack-stack can be configured to build these if they are not already on the system
+  - Note that spack-stack can be configured to build these if they are not already on the system.
 
 ### Prerequisite Software Stack
-The UFS Weather Model requires a number of other libraries for it to compile. If you are [working on a preconfigured/Tier-1 platform](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers), the prerequisite libraries have been built and are available there (see [list of WM Tier-1 platforms](https://github.com/ufs-community/ufs-weather-model/wiki/Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)). If you are NOT working on a pre-configured platform, then you will need to build the necessary libraries.  
+The UFS Weather Model requires a number of other libraries for it to compile. The prerequisite libraries have been built and are available on [preconfigured/Tier-1 platforms](https://github.com/ufs-community/ufs/wiki/Supported-Platforms-and-Compilers) (see the [list of WM Tier-1 platforms](https://github.com/ufs-community/ufs-weather-model/wiki/Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)). Users who are NOT working on a pre-configured platform will need to build the necessary libraries.  
 
 The starting point for downloading and building prerequisite libraries is the [spack-stack documentation](https://spack-stack.readthedocs.io/en/latest/). Users can build all prerequisite libraries from NCEPLIBS and NCEPLIBS-external as a bundle using [spack-stack](https://github.com/JCSDA/spack-stack).
 
@@ -40,7 +40,7 @@ The model source code is hosted on the [ufs-weather-model repository](https://gi
 All files need to be visible to the compute nodes on your machine. Please go to the appropriate working directory for your system and project.
 
 ```
-% cd <working_directory>
+cd <working_directory>
 ```
 
 ### Clone the `ufs-weather-model` Repository
@@ -52,7 +52,7 @@ git clone --recursive https://github.com/ufs-community/ufs-weather-model.git
 cd ufs-weather-model
 ```
 
-The above commands do not require a GitHub account, but it is strongly recommended that you have one so you can save your own modifications. A GitHub account is required if you wish to contribute code back to the `ufs-weather-model` repository.
+The above commands do not require a GitHub account, but it is strongly recommended that users and developers create one so that they can save any modifications. A GitHub account is required if you wish to contribute code back to the `ufs-weather-model` repository.
 
 ## 3. Download Data
 
@@ -78,7 +78,7 @@ wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48
 ```
 Note that users will need to replace `develop-20240301` in the path with the date for the data they wish to download, and the `wget` commands ending in `tile#.nc` will each need to be run 6 times, replacing `tile#.nc` with `tile1.nc`, `tile2.nc`, etc., through `tile6.nc`. Users can check the RT script they want to run for the list of data files they will need (see, e.g., list of files in the [control_c48 LIST_FILES](https://github.com/ufs-community/ufs-weather-model/blob/develop/tests/tests/control_c48) variable). 
 
-This test case will run a global C48 grid configuration for a 24 hour forecast period.
+This test case will run a global C48 grid configuration for a 24-hour forecast period.
 
 ## 4. Run the Test Case
 
@@ -90,7 +90,7 @@ First, navigate to the `tests` directory and create a file (e.g., `my_rt.conf`) 
 cd tests/
 touch my_rt.conf
 ```
-Then, edit that file by adding information on the test(s) you want to run. For example:
+Then, edit that file by adding information on the test(s) you want to run. For example, run:
 
 ```
 vim my_rt.conf
@@ -105,7 +105,7 @@ where `<machine>` refers to your machine name. Valid machine names are: Acorn, W
 
 In `rt.sh`, users may also need to modify `dprefix` so that the script creates experiment directories in the correct location. 
 
-Users on other systems will need to make additional adjustments to several files in the `tests` directory before running `rt.sh`, including: `rt.sh`, `run_test.sh`, `detect_machine.sh`, `default_vars.sh`, `fv3_conf/fv3_slurm.IN_*`, `fv3_conf/compile_slurm.IN_*`, `compile.sh`, and `module-setup.sh`. In any file that has machine-specific logic, the user will need to add an `if` block to `rt.sh` with logic for what to do on their system (the [UFS WM User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/BuildingAndRunning.html#running-the-model) provides some additional guidance). Additionally, users will need to adjust `DISKNM` in `rt.sh` to set the path to the RT data on their system.
+Users on other systems will need to make additional adjustments to several files in the `tests` directory before running `rt.sh`, including: `rt.sh`, `run_test.sh`, `detect_machine.sh`, `default_vars.sh`, `fv3_conf/fv3_slurm.IN_*`, `fv3_conf/compile_slurm.IN_*`, `compile.sh`, and `module-setup.sh`. In any file that has machine-specific logic, users will need to add an `if` block to `rt.sh` with logic for what to do on their system (the [UFS WM User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/BuildingAndRunning.html#running-the-model) provides some additional guidance). Additionally, users will need to adjust `DISKNM` in `rt.sh` to set the path to the RT data on their system.
 
 ### Run the Test(s)
 
@@ -117,7 +117,7 @@ where `<account>` is the account name you use to submit jobs on your system.
 
 ### Check the Output
 
-The `rt.sh` script will produce output indicating success if the test case ran successfully. For example the end of the output should look similar to this: 
+The `rt.sh` script will produce output indicating success if the test case ran successfully. For example, the end of the output should look similar to this: 
 
 ```
 + echo 'REGRESSION TEST RESULT: SUCCESS'
@@ -137,4 +137,4 @@ If there is no success message, the output should instead indicate what the prob
 
 #### Where to Find Outputs
 
-If the run is successful you'll find output files named `dynf***.nc` (dynamics variables) and `phyf***.nc` (physics variables) through 024h in the run directory.
+If the run is successful, you'll find output files named `dynf***.nc` (dynamics variables) and `phyf***.nc` (physics variables) through 024h in the run directory.
