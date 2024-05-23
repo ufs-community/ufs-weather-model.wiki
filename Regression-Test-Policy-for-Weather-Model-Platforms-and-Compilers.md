@@ -18,12 +18,12 @@ The regression test policy for the UFS weather model follows the general princip
 # Status of supported software library stack 
 | Platforms   | WCOSS2          | Hera           | Hercules     | Gaea             | Jet           | Orion      | Derecho            | AWS   |
 | :---        | :---            | :---           | :---         | :---             | :---          | :---       | :---               | :---  |
-| Compiler    |Intel 19         | Intel 2021.5.1 | Intel 2021.9.0 | Intel 2022.0.2 |Intel 2021.5.0|intel 2022.0.2|intel 2021.10.0    | GNU 9.3.0 |
-| MPI         |cray mpich 8.1.12| impi 2021.5.1  | impi 2021.9.0| Cray MPICH 7.7.20|impi 2021.5.1 |impi 2021.5.1 | cray-mpich 8.1.25 |      |
-| Python      |                 | 3.9.12         | 3.9.12       | 3.9.12           |3.9.12        |3.9.7         |  3.10.8    |             |      
+| Compiler    |Intel 19.1.3.304 | Intel 2021.5.0 | Intel 2021.9.0 | Intel 2023.1.0 |Intel 2021.5.0|intel 2022.0.2|intel 2021.10.0    | GNU 9.3.0 |
+| MPI         |cray mpich 8.1.12| impi 2021.5.1  | impi 2021.9.0| Cray MPICH 8.1.25|impi 2021.5.1 |impi 2021.5.1 | cray-mpich 8.1.25 |      |
+| Python      |                 | 3.9.2          | 3.9.12       | 3.9.12           |3.10.8        |3.9.7         |  3.10.8    |             |      
 | Compiler    |                 |  GNU 9.2.0     | GNU 12.2.0   |                  |              |              |            |             |  
-| MPI         |                |  openmpi 4.1.5 | mvapich2 2.3.7 |                 |              |              |            |             |      
-| Python       |                |  3.9.12        |              |                  |              |              |            |             |  
+| MPI         |                 |  openmpi 4.1.5 | mvapich2 2.3.7|                 |              |              |            |             |      
+| Python       |                |  3.9.2         |              |                  |              |              |            |             |  
 
 
 | Platforms   | WCOSS2   | ufs_common: Hera/Gaea/Jet/Orion/Cheyenne/AWS       |
@@ -37,8 +37,8 @@ The regression test policy for the UFS weather model follows the general princip
 | netcdf-fortran ||4.6.0|
 | pio |2.5.10||
 | parallelio ||2.5.10|
-| esmf |8.4.2|8.5.0|
-| fms |2023.01|2023.02.01|
+| esmf |8.5.0|8.5.0|
+| fms |2023.02.01|2023.02.01|
 | bacio |2.4.1|2.4.1|
 | crtm |2.4.0|2.4.0|
 | g2 |3.4.5|3.4.5|
@@ -46,8 +46,8 @@ The regression test policy for the UFS weather model follows the general princip
 | ip |3.3.3|4.3.0|
 | sp |2.3.3|2.3.3|
 | w3emc |2.9.2|2.10.0|
-| gftl-shared |1.5.0|1.6.1|
-| mapl |2.35.2-esmf-8.4.2|2.40.3-esmf-8.5.0|
+| gftl-shared |1.6.1|1.6.1|
+| mapl |2.40.3-esmf-8.5.0|2.40.3-esmf-8.5.0|
 | scotch |7.0.3|7.0.4|
 
 
