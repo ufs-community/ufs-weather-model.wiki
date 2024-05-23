@@ -1,10 +1,10 @@
-This page will help you to set up and run a basic test case using the `ufs-weather-model`, which is used in multiple UFS applications.
+This page will help users set up and run a basic test case using the `ufs-weather-model`, which is used in multiple UFS applications.
 
-If you would like to engage in development or run a full set of regression tests, you will need to refer to the [UFS Weather Model (WM) User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/).
+Users who would like to engage in development or run a full set of regression tests will need to refer to the [UFS Weather Model (WM) User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/).
 
-The UFS WM repository does not include a workflow, pre-processing (preparation of inputs), or post-processing. Such workflows are available through the application-level repositories in the [ufs-community organization](https://github.com/ufs-community), such as the [UFS Short-Range Weather Application](https://github.com/ufs-community/ufs-srweather-app/wiki). Inclusion of workflows makes the model configuration much easier to modify. If you would like to change the resolution, physics package, initial conditions, output frequency, or other aspects of the model, it is recommended that you use an application. The UFS Short-Range Weather Application v2.2.0, which was released in October 2023, is a good starting place.
+The UFS WM repository does not include a workflow, pre-processing (preparation of inputs), or post-processing. Such workflows are available through the application-level repositories in the [ufs-community organization](https://github.com/ufs-community), such as the [UFS Short-Range Weather (SRW) Application](https://github.com/ufs-community/ufs-srweather-app/wiki). Inclusion of workflows makes the model configuration much easier to modify. It is recommended that users who wish to change the resolution, physics package, initial conditions, output frequency, or other aspects of the model use an application rather than the standalone UFS WM. The UFS SRW Application v2.2.0, which was released in October 2023, is a good starting place.
 
-If you encounter problems, please check the [ufs-weather-model issues](https://github.com/ufs-community/ufs-weather-model/issues) page. You can also submit a question to the [UFS WM Discussions Q&A](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a).
+Users can submit questions to the [UFS WM Discussions Q&A](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). Problems (bugs) requiring a code change can be viewed/reported on the [ufs-weather-model issues](https://github.com/ufs-community/ufs-weather-model/issues) page. 
 
 ## 1. Download Prerequisites 
 
