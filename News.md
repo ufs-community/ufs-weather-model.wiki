@@ -1,6 +1,6 @@
 ### 20231030
 
-Spack Stack version is updated on UFS tie-1 platforms from spack-stack-1.4.1 to spack-stack-1.5.0.  Update GOCART submodule pointer points to hash f7b34e. 
+Spack Stack version is updated on UFS Tier-1 platforms from spack-stack-1.4.1 to spack-stack-1.5.0. Update GOCART submodule pointer points to hash f7b34e. 
 
 ### 20211110
 
