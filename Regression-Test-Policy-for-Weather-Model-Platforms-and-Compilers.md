@@ -37,18 +37,18 @@ The regression test policy for the UFS weather model follows the general princip
 | netcdf-fortran ||4.6.0|
 | pio |2.5.10||
 | parallelio ||2.5.10|
-| esmf |8.4.2|8.4.2|
-| fms |2023.01|2023.01|
+| esmf |8.4.2|8.5.0|
+| fms |2023.01|2023.02.01|
 | bacio |2.4.1|2.4.1|
 | crtm |2.4.0|2.4.0|
 | g2 |3.4.5|3.4.5|
 | g2tmpl |1.10.2|1.10.2|
-| ip |3.3.3|3.3.3|
+| ip |3.3.3|4.3.0|
 | sp |2.3.3|2.3.3|
-| w3emc |2.9.2|2.9.2|
-| gftl-shared |1.5.0|1.5.0|
-| mapl |2.35.2-esmf-8.4.2|2.35.2-esmf-8.4.2|
-| scotch |7.0.3|7.0.3|
+| w3emc |2.9.2|2.10.0|
+| gftl-shared |1.5.0|1.6.1|
+| mapl |2.35.2-esmf-8.4.2|2.40.3-esmf-8.5.0|
+| scotch |7.0.3|7.0.4|
 
 
 # Tier-2 platforms
