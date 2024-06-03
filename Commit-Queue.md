@@ -17,4 +17,4 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) |    |  Jong         |  | Draft | No | No |        |
-| [#2298](https://github.com/ufs-community/ufs-weather-model/pull/2298) |    |  Anning         |  | open | No | Yes |         |
+| [#2298](https://github.com/ufs-community/ufs-weather-model/pull/2298) |    |  Haiqin         |  | open | No | Yes |         |
