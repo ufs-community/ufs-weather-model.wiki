@@ -7,16 +7,13 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
-| [#2264](https://github.com/ufs-community/ufs-weather-model/pull/2264) | Zach  |  Grant           | 05/15 | Merged | No | Yes |     |    | 
-| [#2205](https://github.com/ufs-community/ufs-weather-model/pull/2205) + [#2286](https://github.com/ufs-community/ufs-weather-model/pull/2286) | Fernando  |  Dom/Jiande         | 05/20 | Merged | No | No |     |    | 
-| [#2273](https://github.com/ufs-community/ufs-weather-model/pull/2273) | Zach  |  Anning         | 05/21 | Merged | No | Yes |     |    | 
-| [#2281](https://github.com/ufs-community/ufs-weather-model/pull/2281) | Fernando  |  Dusan         | 05/22 | Open | No | Yes |     |    | 
-| [#2283](https://github.com/ufs-community/ufs-weather-model/pull/2283) | Zach  |  WChen         | 05/23 | Open | No | Yes |     |    | 
-| [#2186](https://github.com/ufs-community/ufs-weather-model/pull/2186) | Fernando  |  Nick         | 05/27 | Open | No | Yes |     |    | 
+| [#2093](https://github.com/ufs-community/ufs-weather-model/pull/2093) | Zach  |  Ratko           | 06/03 | Open | No | No |     |    | 
+| [#2258](https://github.com/ufs-community/ufs-weather-model/pull/2258) + [#2269](https://github.com/ufs-community/ufs-weather-model/pull/2269) | Fernando  |  David/Wei         | 06/04 | Merged | No | No |     |    |  
+| [#2186](https://github.com/ufs-community/ufs-weather-model/pull/2186) | Fernando  |  Nick         | 06/05 | Open | No | Yes |     |    | 
+| [#2283](https://github.com/ufs-community/ufs-weather-model/pull/2283) | Zach  |  WChen         | 06/06 | Open | No | Yes |     |    | 
+| [#2287](https://github.com/ufs-community/ufs-weather-model/pull/2287) | Zach  |  Brian         | 06/07 | Open | No | Yes |     |    |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2093](https://github.com/ufs-community/ufs-weather-model/pull/2093) |    |  Ratko           |  |Open | |     |    | 
-| [#2258](https://github.com/ufs-community/ufs-weather-model/pull/2258) + [#2269](https://github.com/ufs-community/ufs-weather-model/pull/2269)|    |  David/Wei           |  |Open | |     |    | 
 
