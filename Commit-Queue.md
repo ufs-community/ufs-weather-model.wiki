@@ -7,7 +7,7 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
-| [#2093](https://github.com/ufs-community/ufs-weather-model/pull/2093) | Zach  |  Ratko           | 06/03 | Open | No | No |     |    | 
+| [#2093](https://github.com/ufs-community/ufs-weather-model/pull/2093) | Zach  |  Ratko           | 06/03 | Merged | No | No |     |    | 
 | [#2269](https://github.com/ufs-community/ufs-weather-model/pull/2269) + [#2271](https://github.com/ufs-community/ufs-weather-model/pull/2271) | Fernando  |  David/Phil         | 06/04 | Open | No | No |     |    |  
 | [#2186](https://github.com/ufs-community/ufs-weather-model/pull/2186) | Zach  |  Nick         | 06/05 | Open | No | Yes |     |    | 
 | [#2283](https://github.com/ufs-community/ufs-weather-model/pull/2283) | Fernando  |  WChen         | 06/06 | Open | No | Yes |     |    | 
