@@ -7,14 +7,14 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    |
-| [#2093](https://github.com/ufs-community/ufs-weather-model/pull/2093) | Zach  |  Ratko           | 06/03 | Merged | No | No |     |    | 
-| [#2269](https://github.com/ufs-community/ufs-weather-model/pull/2269) + [#2271](https://github.com/ufs-community/ufs-weather-model/pull/2271) | Fernando  |  David/Phil         | 06/04 | Merged | No | No |     |    |  
-| [#2186](https://github.com/ufs-community/ufs-weather-model/pull/2186) | Zach  |  Nick         | 06/05 | Merged | No | Yes |     |    | 
 | [#2283](https://github.com/ufs-community/ufs-weather-model/pull/2283) | Fernando  |  WChen         | 06/06 | Open | No | Yes |     |    | 
-| [#2287](https://github.com/ufs-community/ufs-weather-model/pull/2287) | Zach  |  Brian         | 06/07 | Open | No | Yes |     | on hold   |
+| [#2290](https://github.com/ufs-community/ufs-weather-model/pull/2290) | Zach  |  Qingfu         | 06/17 | Open | No | Yes |     | priority    | 
+| [#2323](https://github.com/ufs-community/ufs-weather-model/pull/2323) + [#2324](https://github.com/ufs-community/ufs-weather-model/pull/2324)| Fernando  |  Daniel/Bin         | 06/18 | Open | No | No |     |    | 
+| [#2327](https://github.com/ufs-community/ufs-weather-model/pull/2327) | Zach  |  Xiagiong         | 06/19 | Open | No | No |     |     | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) |    |  Jong         |  | Draft | No | No |        |
 | [#2298](https://github.com/ufs-community/ufs-weather-model/pull/2298) |    |  Haiqin         |  | open | No | Yes |         |
+| [#2287](https://github.com/ufs-community/ufs-weather-model/pull/2287) |    |  Brian         |  | Open | No | Yes |     |
