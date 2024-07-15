@@ -7,14 +7,14 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2327](https://github.com/ufs-community/ufs-weather-model/pull/2327) | Fernando  |  Xiagiong         | 06/27-6/28 | Merged | No | No |     |     | 
-| [#2290](https://github.com/ufs-community/ufs-weather-model/pull/2290) | Zach  |  Qingfu         | 7/1-7/2 | Merged | No | Yes |     | priority, on hold    | 
-| [#2183](https://github.com/ufs-community/ufs-weather-model/pull/2183) | Fernando  |  Dom         | 7/3 | Open | No | No |     |  on hold   | 
-| [#2335](https://github.com/ufs-community/ufs-weather-model/pull/2335) | Zach  |  Sam         | 7/11 | Open | No | No |     |     | 
-| [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) | Fernando  |  Jong         | 7/12 | Open | No | No |     |     | 
+| [#2362](https://github.com/ufs-community/ufs-weather-model/pull/2362) | Zach  |  Jong         | 07/12 | Open | No | No |     | Priority    |
+| [#2335](https://github.com/ufs-community/ufs-weather-model/pull/2335) + [#2357](https://github.com/ufs-community/ufs-weather-model/pull/2357) + [#2265](https://github.com/ufs-community/ufs-weather-model/pull/2265) | Fernando  |  Sam/Ben         | 7/15 | Open | No | No |     |     | 
+| [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) | Zach  |  Jong         | 7/16 | Open | No | No |     |     | 
+| [#2340](https://github.com/ufs-community/ufs-weather-model/pull/2340) | Fernando  |  Lisa         | 7/17 | Open | No | Yes |     |     | 
+| [#2352](https://github.com/ufs-community/ufs-weather-model/pull/2352) | Zach  |  Denise         | 7/18 | Open | No | No |     |     | 
+
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2343](https://github.com/ufs-community/ufs-weather-model/pull/2343) |    |  Haiqin         |  | Merged | No | Yes |         |
 | [#2287](https://github.com/ufs-community/ufs-weather-model/pull/2287) |    |  Brian         |  | Open | No | Yes |     |
