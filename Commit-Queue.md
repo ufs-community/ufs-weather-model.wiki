@@ -7,7 +7,7 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2354](https://github.com/ufs-community/ufs-weather-model/pull/2354) | Fernando  |  Helin         | 7/22 | Open | Yes | No |     | Priority    |
+| [#2354](https://github.com/ufs-community/ufs-weather-model/pull/2354) | Fernando  |  Helin         | 7/22 | Open | No | Yes |     | Priority    |
 | [#2352](https://github.com/ufs-community/ufs-weather-model/pull/2352) | Fernando  |  Denise        | 7/23 | Open | No  | Yes |     |     | 
 | [#2355](https://github.com/ufs-community/ufs-weather-model/pull/2355) | Fernando  |  Dusan         | 7/24 | Open | No  | No |     |     | 
 | [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) + [#2277](https://github.com/ufs-community/ufs-weather-model/pull/2277)| Fernando  |  Jong/Brandon  | 7/25 | Open | No | No |     |     | 
