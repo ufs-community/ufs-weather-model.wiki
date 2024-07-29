@@ -11,7 +11,7 @@
 | [#2352](https://github.com/ufs-community/ufs-weather-model/pull/2352) | Fernando  |  Denise        | 7/23 | Merged | No  | Yes |     |     | 
 | [#2355](https://github.com/ufs-community/ufs-weather-model/pull/2355) | Fernando  |  Dusan         | 7/24 | Open | No  | No |     |     | 
 | [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) + [#2277](https://github.com/ufs-community/ufs-weather-model/pull/2277)| Fernando  |  Jong/Brandon  | 7/30 | Open | No | No |     |     | 
-| [#2373](https://github.com/ufs-community/ufs-weather-model/pull/2373) | Zach  |  Dan         | 7/30 | Open | No  | No |     |     | 
+| [#2373](https://github.com/ufs-community/ufs-weather-model/pull/2373) | Zach  |  Dan         | 7/30 | Open | No  | Yes |     |     | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
