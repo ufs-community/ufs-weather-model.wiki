@@ -12,7 +12,8 @@
 | [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) + [#2277](https://github.com/ufs-community/ufs-weather-model/pull/2277)| Fernando  |  Jong/Brandon  | 08/05 | Open | No | No |     |       | 
 | [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Zach  |  Denise         | 08/06 | Open | No  | Yes |     |     | 
 | [#2381](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Fernando  |  Jiande         | 08/07 | Open | No  | Yes |     |     | 
-| [#2374](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Zach  |  Neil         | 08/08 | Open | No  | No |     |     |
+| [#2374](https://github.com/ufs-community/ufs-weather-model/pull/2374) | Zach  |  Neil         | 08/08 | Open | No  | Yes |     |  New baseline   |
+| [#2367](https://github.com/ufs-community/ufs-weather-model/pull/2367) | Fernando  |  Ufuk         | 08/09 | Open | No  | Yes |     |     |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
