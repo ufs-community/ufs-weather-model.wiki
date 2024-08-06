@@ -11,9 +11,8 @@
 | [#2183](https://github.com/ufs-community/ufs-weather-model/pull/2183) | Zach  |  Dom        | 08/06 | Open | No  | No |     |     | 
 | [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) + [#2277](https://github.com/ufs-community/ufs-weather-model/pull/2277) + [#2374](https://github.com/ufs-community/ufs-weather-model/pull/2374)| Fernando  |  Jong/Brandon/Neil  | 08/08 | Open | No | No |     |       | 
 | [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Zach  |  Denise         | 08/09 | Open | No  | Yes |     |     | 
-| [#2381](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Fernando  |  Jiande         | 08/12 | Open | No  | Yes |     |     | 
-
-| [#2367](https://github.com/ufs-community/ufs-weather-model/pull/2367) | Fernando  |  Ufuk         | 08/13 | Open | No  | Yes |   need pre-test  |     |
+| [#2381](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Fernando  |  Jiande     | 08/12 | Open | No  | Yes |     |     | 
+| [#2367](https://github.com/ufs-community/ufs-weather-model/pull/2367) | Fernando  |  Ufuk       | 08/13 | Open | No  | Yes |   need pre-test  |     |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
