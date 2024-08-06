@@ -8,16 +8,16 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2370](https://github.com/ufs-community/ufs-weather-model/pull/2370) | Fernando  |  Denise         | 08/02 | Open | No | Yes |     |  new baseline   |
-| [#2183](https://github.com/ufs-community/ufs-weather-model/pull/2183) | Zach  |  Dom        | 08/05 | Open | No  | No |     |     | 
-| [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) + [#2277](https://github.com/ufs-community/ufs-weather-model/pull/2277)| Fernando  |  Jong/Brandon  | 08/05 | Open | No | No |     |       | 
+| [#2183](https://github.com/ufs-community/ufs-weather-model/pull/2183) | Zach  |  Dom        | 08/06 | Open | No  | No |     |     | 
+| [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) + [#2277](https://github.com/ufs-community/ufs-weather-model/pull/2277) + [#2374](https://github.com/ufs-community/ufs-weather-model/pull/2374)| Fernando  |  Jong/Brandon/Neil  | 08/08 | Open | No | No |     |       | 
 | [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Zach  |  Denise         | 08/06 | Open | No  | Yes |     |     | 
 | [#2381](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Fernando  |  Jiande         | 08/07 | Open | No  | Yes |     |     | 
-| [#2374](https://github.com/ufs-community/ufs-weather-model/pull/2374) | Zach  |  Neil         | 08/08 | Open | No  | Yes |  need pre-test   |  New baseline   |
+
 | [#2367](https://github.com/ufs-community/ufs-weather-model/pull/2367) | Fernando  |  Ufuk         | 08/09 | Open | No  | Yes |   need pre-test  |     |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) |    |  Sam         |  | Open | Yes | No |  Priority, need to check g2tmpl lib on RDHPCS   |
+| [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) |    |  Sam         | 08/07 | Open | Yes | No |  Priority, need to check g2tmpl lib on RDHPCS   |
 
 
