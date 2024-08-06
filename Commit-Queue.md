@@ -18,6 +18,6 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) |    |  Sam         | 08/07 | Open | Yes | No |  Priority, need to check g2tmpl lib on RDHPCS   |
+| [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) |    |  Sam         | 08/07 | Open | No | Yes |  Priority, need to check g2tmpl lib on RDHPCS   |
 
 
