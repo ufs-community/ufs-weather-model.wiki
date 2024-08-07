@@ -1,6 +1,6 @@
 # Welcome to the UFS Weather Model wiki!
 
-The `ufs-weather-model` repository contains the model code and external links needed to build the Unified Forecast System (UFS) atmospheric model and associated components, including the WaveWatch III model. This weather model is used in several of the UFS applications, including the the Short-Range Weather Application and the Medium-Range Weather Application.
+The `ufs-weather-model` repository contains the model code and external links needed to build the Unified Forecast System (UFS) atmospheric model ([fv3atm](https://github.com/NOAA-EMC/fv3atm)) and associated components, including ocean, wave, land, and aerosol models. This weather model is used in several of the UFS applications, including the the Short-Range Weather (SRW) Application and the Medium-Range Weather (MRW) Application.
 
 This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section that leads users through a quick example. It also includes a [Developer Information](https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information) page with information on the Commit Queue, testing, and recent updates.
 
@@ -12,9 +12,9 @@ Depending on what you are doing, you may need different versions of the User's G
 | Version | Description |
 | :---    | :--- |
 | [Develop](https://ufs-weather-model.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. | 
-| [Tag ufs-srw-v2.2.0-doc]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.2.0-doc/) | Documentation for the version of the UFS WM used in the most recent [UFS Short-Range Weather (SRW) App release (v2.2.0)](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) |
+| [Tag ufs-srw-v2.2.0-doc]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.2.0-doc/) | Documentation for the version of the UFS WM used in the most recent [SRW App release (v2.2.0)](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) |
 | [Tag ufs-srw-v2.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.1.0/) | Documentation for the version of the UFS WM used in the [SRW App v2.1.0 release](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.1.0) |
-| [Tag ufs-v1.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0) | Documentation for the version of the UFS WM used in the [Medium-Range Weather App v1.1.0](https://github.com/ufs-community/ufs-mrweather-app/releases/tag/ufs-v1.1.0) and the [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment). |
+| [Tag ufs-v1.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0) | Documentation for the version of the UFS WM used in the [MRW App v1.1.0](https://github.com/ufs-community/ufs-mrweather-app/releases/tag/ufs-v1.1.0) and the [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment). |
 
 You can also get expert help through a user support forum set up specifically for the UFS Weather Model.
 
@@ -39,5 +39,5 @@ The name of each component appears in bold, and the text below indicates the org
 % git checkout develop (or tags)
 % git submodule update --init --recursive
 ```
-Developers who are making code changes will need to refer to the [Weather Model User's Guide](https://ufs-weather-model.readthedocs.io/en/latest/). They will need to [create a GitHub account](https://epic.noaa.gov/wp-content/uploads/2023/11/Registration-and-Posting-on-the-UFS-Community-GitHub-Repository.pdf) if they do not already have one.
+Developers who are making code changes will need to refer to the [Weather Model User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/). They will need to [create a GitHub account](https://epic.noaa.gov/wp-content/uploads/2023/11/Registration-and-Posting-on-the-UFS-Community-GitHub-Repository.pdf) if they do not already have one.
 
