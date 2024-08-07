@@ -4,7 +4,7 @@ Users who would like to engage in development or run a full set of regression te
 
 The UFS WM repository does not include a workflow, pre-processing (preparation of inputs), or post-processing. Such workflows are available through the application-level repositories in the [ufs-community organization](https://github.com/ufs-community), such as the [UFS Short-Range Weather (SRW) Application](https://github.com/ufs-community/ufs-srweather-app/wiki). Inclusion of workflows makes the model configuration much easier to modify. It is recommended that users who wish to change the resolution, physics package, initial conditions, output frequency, or other aspects of the model use an application rather than the standalone UFS WM. The UFS SRW Application v2.2.0, which was released in October 2023, is a good starting place.
 
-Users can submit questions to the [UFS WM Discussions Q&A](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). Problems (bugs) requiring a code change can be viewed/reported on the [ufs-weather-model Issues](https://github.com/ufs-community/ufs-weather-model/issues) page. 
+Users can submit questions to the [UFS WM Discussion Forums Q&A](https://github.com/ufs-community/ufs-weather-model/discussions/categories/q-a). Problems (bugs) requiring a code change can be viewed/reported on the [ufs-weather-model Issues](https://github.com/ufs-community/ufs-weather-model/issues) page. 
 
 ## 1. Download Prerequisites 
 
@@ -13,7 +13,7 @@ Note that [preconfigured/Tier-1 platforms](https://github.com/ufs-community/ufs/
 ### Basic System Prerequisites
 - POSIX-compliant UNIX-style operating system
 - ~27 GB disk space
-  - ~23 GB for full [spack-stack](https://ufs-srweather-app.readthedocs.io/en/latest/Reference/Glossary.html#term-spack-stack) installation
+  - ~23 GB for full [spack-stack](https://github.com/JCSDA/spack-stack) installation
   - ~1.5 GB for WM clone and build
   - ~0.5 GB input data for a short 24-hour test forecast using the C48 (~200 km) resolution
   - ~2 GB to run the experiment
@@ -33,15 +33,16 @@ The starting point for downloading and building prerequisite libraries is the [s
 
 ### Check Git Configuration
 
-The model source code is hosted on the [ufs-weather-model repository](https://github.com/ufs-community/ufs-weather-model) on GitHub. Check that `git` is installed on your machine and that you can reach GitHub. See [Set Up Git](https://help.github.com/articles/set-up-git/) and [Getting Started with GitHub](https://github.com/ufs-community/ufs/wiki/Getting-Started-with-GitHub) for more details.
+The model source code is hosted on the [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) repository on GitHub. Check that `git` is installed on your machine and that you can reach GitHub. See [Set Up Git](https://help.github.com/articles/set-up-git/) and [Getting Started with GitHub](https://github.com/ufs-community/ufs/wiki/Getting-Started-with-GitHub) for more details.
 
 ### Where to download/install
 
 All files need to be visible to the compute nodes on your machine. Please go to the appropriate working directory for your system and project.
 
 ```
-cd <working_directory>
+cd </path/to/working_directory>
 ```
+where `</path/to/working_directory>` is the path to the directory where you want to place your WM code.
 
 ### Clone the `ufs-weather-model` Repository
 
