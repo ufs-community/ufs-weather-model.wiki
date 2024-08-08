@@ -2,12 +2,12 @@
 
 
 ## TABLE OF CONTENTS
-* [Intro](#intro)
+* [Intro](#introduction)
     * [Build Scructure and Submodules](#build-structure-and-submodules)
         * [UFS Repository Structure](#ufs-repository-structure)
         * [UFS Submodules](#ufs-submodules)
         * [Notes](#notes)
-* [First step](#first-step)
+* [First steps](#first-steps)
 * [Setting up for development](#setting-up-for-development)
     * [Before you start](#before-you-start)
     * [Why use a fork?](#why-use-a-fork?)
@@ -40,44 +40,21 @@
 * [Documentation](#documentation)
 
 ## Introduction
-The development process for the [UFS-Weather-Model] has been structured to make the best use of the tools git/github provides for code development. Here is a brief summary of what's included in this page:
+The development process for the [ufs-weather-model] has been structured to make the best use of the tools that Git/GitHub provides for code development. The [ufs-weather-model] repository maintains a main branch for development called `develop`. The HEAD of `develop` reflects the latest development changes. It points to regularly updated hashes for individual subcomponents. 
 
-* Intro
-    * Repository Structure
-    * Submodules
-* First step
-    * Creating a GitHub [Issue] for feature or bugfix
-* Obtaining code and committing changes
-    * Forking
-    * Cloning and setup
-    * Committing
-* Developing in subcomponents
-    * Bringing in your changes from subcomponents
-* Regression Testing
-    * Steps for proper regression testing
-* Pushing and [PR]'s
-    * Setting up remotes
-    * Pushing Changes
-    * Creating a [PR]
-        * Before making a [PR]
-        * Creating a [PR]
-        * Code review
-* Specifics for NOAA Staff
-
-## Intro
 ### Build structure and submodules
-The [UFS-Weather-Model] uses a CMake build environment which parallels well with the hierarchical code structure used in the repository.
+The [ufs-weather-model] uses a CMake build environment which parallels well with the hierarchical code structure used in the repository.
 #### UFS Repository Structure
-* Model build files:
-    * CMakeLists.txt -- Top level build instructions for CMake.
-    * cmake/ -- Files used by CMake in building [UFS-Weather-Model].
+* Model build files/directories:
+    * `CMakeLists.txt` -- Top level build instructions for CMake.
+    * `cmake/` -- Files used by CMake in building [ufs-weather-model].
 * System setup:
-    * conf/ -- model specific flag and variables for multiple machine types
-    * modulefiles/ -- machine specific libraries and tools required for build.
+    * `conf/` -- model specific flag and variables for multiple machine types
+    * `modulefiles/` -- machine specific libraries and tools required for build.
 * Testing:
-    * tests/* -- Regression testing files.
+    * `tests/*` -- Regression testing files.
 * GIT specific files:
-    * .gitmodules -- Defines the submodules needed for proper build of [UFS-Weather-Model].
+    * `.gitmodules` -- Defines the submodules needed for proper build of [ufs-weather-model].
 #### UFS Submodules
 * [AQM](/NOAA-EMC/AQM)
 * **CDEPS-interface**
@@ -101,22 +78,22 @@ The [UFS-Weather-Model] uses a CMake build environment which parallels well with
 * **CMEPS-interface**
   * [CMEPS](/NOAA-EMC/CMEPS)
 #### Notes
-* The model and its subcomponents are housed in authoritative (official) repositories. The [UFS-Weather-Model] uses git submodules to manage its subcomponents.
+* The model and its subcomponents are housed in authoritative (official) repositories. The [ufs-weather-model] uses Git submodules to manage its subcomponents.
 * All the authoritative repositories are read-only for users.
-* Branches under the authoritative repositories include main develop (master) branch, production branches, and public release branches.
+* Branches under the authoritative repositories include a main development branch (usually named `develop`, `master`, or `main`), production branches, and public release branches.
 * Branches under the authoritative repositories are protected.
 
-## First step
-All development on the [UFS-Weather-Model] repository **MUST** have a corresponding GitHub [Issue] created. This allows the code managers and the community to discuss the proposed development importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
+## First steps
+All development on the [ufs-weather-model] repository **MUST** have a corresponding GitHub [Issue] created. This allows the code managers and the community to discuss the proposed development's importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
 
 ## Setting up for development
 ### Before you start
-* Setup a GitHub Account. Go to https://github.com and create an account. [EMC Staff](#setting-up-a-github-account)
+* Setup a GitHub Account. Go to https://github.com and create an account or [view instructions here](https://github.com/ufs-community/ufs/wiki/Getting-Started-with-GitHub). 
 ### Why use a fork?
-* A fork is a copy of an original repository on your GitHub account. You manage your own fork.
+* A **fork** is a copy of an original repository on your GitHub account. You manage your own fork.
 * Forks let you make changes to a project without affecting the original repository.
 * You can fetch updates from the original repository.
-* You can submit changes to the original repository with [PR]'s.
+* You can submit changes to the original repository with pull requests ([PR]).
 * For more details, please see [Working with forks](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks).
 ### Fork and Clone
 * Create a fork via github:  
@@ -153,7 +130,7 @@ All development on the [UFS-Weather-Model] repository **MUST** have a correspond
     git add <filename(s)>
     git commit -m "Type an explanation of the change or edit or fix here"
     ```
-    * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your [PR]. Commits are local to your machine until pushed to a repository.
+    * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your [PR](). Commits are local to your machine until pushed to a repository.
 ## Building with CMake
 ### Why CMake?
 * Cross-platform support
@@ -206,7 +183,7 @@ While developing in subcomponents, the process of forking into your account, clo
 ### Bringing in your changes
 * If you haven't cloned your fork yet using `git clone`:
     * On your fork in GitHub edit your .gitmodules file.
-    * If you made changes in fv3atm that you want to bring in to test in [UFS-Weather-Model] you would edit:
+    * If you made changes in fv3atm that you want to bring in to test in [ufs-weather-model] you would edit:
         ```
         [submodule "FV3"]
         path = FV3
@@ -321,7 +298,7 @@ to update the upstream branches and resync.
 
 
 ### Pull Requests
-A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the develop branch in the official repository. Users need to make a [PR] for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make [PR] to each repository up to the [UFS-Weather-Model] application repository   
+A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the develop branch in the official repository. Users need to make a [PR] for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make a [PR] to each repository up to the [ufs-weather-model] application repository   
 
 #### Before making a UFS PR
 * Create an issue which will be resolved by the PR. This is mandatory.
@@ -379,6 +356,6 @@ Please create an [Issue] if you have any questions/suggestions.
 [ReadTheDocs](https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0/InputsOutputs.html#model-configuration-files)
 
 <!--- URL SHORTCUTS/LINKS HERE --->
-[UFS-Weather-Model]: https://github.com/ufs-community/ufs-weather-model
+[ufs-weather-model]: https://github.com/ufs-community/ufs-weather-model
 [PR]: ../pulls
 [Issue]: ../issues
