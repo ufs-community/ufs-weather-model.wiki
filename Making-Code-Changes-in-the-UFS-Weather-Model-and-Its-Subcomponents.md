@@ -84,7 +84,7 @@ The [ufs-weather-model] uses a CMake build environment which parallels well with
 * Branches under the authoritative repositories are protected.
 
 ## First steps
-All development on the [ufs-weather-model] repository **MUST** have a corresponding GitHub [Issue] created. This allows the code managers and the community to discuss the proposed development's importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]) which is why every [PR] must be linked with at least one issue
+All development on the [ufs-weather-model] repository **MUST** have a corresponding GitHub [Issue] created. This allows the code managers and the community to discuss the proposed development's importance and timeline as it fits best into our development cycle. It is possible to fix multiple issues with a single Pull Request ([PR]), which is why every [PR] must be linked with at least one issue
 
 ## Setting up for development
 ### Before you start
@@ -93,44 +93,46 @@ All development on the [ufs-weather-model] repository **MUST** have a correspond
 * A **fork** is a copy of an original repository on your GitHub account. You manage your own fork.
 * Forks let you make changes to a project without affecting the original repository.
 * You can fetch updates from the original repository.
-* You can submit changes to the original repository with pull requests ([PR]).
+* You can submit changes to the original repository with pull requests ([PR]s).
 * For more details, please see [Working with forks](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/working-with-forks).
+
 ### Fork and Clone
-* Create a fork via github:  
+* Create a fork via GitHub:  
     * Login to your personal GitHub account  
     * Go to the official code repository website (e.g. https://github.com/ufs-community/ufs-weather-model)
-    * Click on “fork” on the top right corner.  You will see the repository in your own GitHub account.
+    * Click on “fork” on the top right corner. You will see the repository in your own GitHub account.
 * Cloning a repository creates a copy on to your local machine. To clone your fork:
     ```shell
     git clone https://github.com/<your_github_username>/ufs-weather-model
     cd ufs-weather-model
     ```
 ### Checkout and update
-* Checking out the develop branch:
+* Check out the develop branch:
     ```shell
     git checkout develop
     ```
-    * NOTE: You can check which branch you are using at any time by typing `git branch -a` in the top level of your repository.
+    * NOTE: You can check which branch you are using at any time by typing `git branch -a` in your clone of the repository.
 * Retrieve submodule files:
     ```shell
     git submodule update --init --recursive
     ```
-    * NOTE: --init will initialize any submodule you have not already initialized.
-    * NOTE: --recursive will make sure to get submodules inside the submodules listed in your .gitmodules file.
+    * NOTE: `--init` will initialize any submodule you have not already initialized.
+    * NOTE: `--recursive` will make sure to get submodules inside the submodules listed in your .gitmodules file.
 ### Creating branch and committing
-* Creating a feature branch to make changes in:
+* Create a feature branch in which to make changes:
     ```shell
     git checkout -b feature/newfeaturename
     ```
-    * NOTE: We typically use feature and bugfix (i.e. feature/addfunction or bugfix/missingtags)
-    * You can confirm you are using the new branch name by typing `git branch` in the top level of your repository
+    * NOTE: We typically use feature and bugfix (i.e., `feature/addfunction` or `bugfix/missingtags`)
+    * You can confirm you are using the new branch name by typing `git branch` in your repository clone.
 * Make your change or edit or fix.
 * After each change or edit or fix:
     ```shell
     git add <filename(s)>
     git commit -m "Type an explanation of the change or edit or fix here"
     ```
-    * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your [PR](). Commits are local to your machine until pushed to a repository.
+    * NOTE: Committing after each change or edit or fix gives the code maintainers a very detailed understanding of what you're doing after you submit your [PR]. Commits are local to your machine until pushed to a repository.
+
 ## Building with CMake
 ### Why CMake?
 * Cross-platform support
@@ -139,16 +141,18 @@ All development on the [ufs-weather-model] repository **MUST** have a correspond
 * Integrated testing via ctest
 * Parallel builds
 * Alternative builds to GNUmake (e.g. Ninja)
-* Easy to deploy packages (and find them)
-* Provides compile time characteristics (e.g. compile definitions) transitively
+* Easy to deploy (and find) packages
+* Provides compile time characteristics (e.g., compile definitions) transitively
+
 ### UFS CMake Structure
-* CMake is a hierarchical structured build system
-* Top-level CMakeLists.txt:
+* CMake is a hierarchical, structured build system
+* Top-level `CMakeLists.txt`:
     * Contains all the instructions for the project and where to find each subcomponent
-    * Typically treated as a default setup, edit build options externally
-* cmake/ directory
-    * Contains all compiler specific flags and definitions for the project
-* Each subcomponent has their own CMakeLists.txt specific to its own build/ and cmake/ directory containing its own compiler specific flags and definitions
+    * Typically treated as a default setup; edit build options externally
+* `cmake/` directory
+    * Contains all compiler-specific flags and definitions for the project
+* Each subcomponent has its own `CMakeLists.txt` specific to its own build and a `cmake/` directory containing its own compiler-specific flags and definitions
+
 ### Building UFS with CMake
 * Model Prerequisites:
     ```shell
@@ -158,25 +162,26 @@ All development on the [ufs-weather-model] repository **MUST** have a correspond
     module load ufs_<machine>.<compiler> (i.e. ufs_orion.intel, ufs_hera.intel, ufs_hera.gnu)
     ```
 * Setting flags:
-    * Export before the call to build.sh,
+    * Export before the call to `build.sh`:
     ```shell
     export CMAKE_FLAGS="-DAPP=S2SW"
     export CCPP_SUITES="FV3_GFS_v17_coupled_p8"
     ./build.sh
     ```
-    * on the same line as build.sh w/o export call
+    * OR on the same line as `build.sh` without export call:
     ```shell
     CMAKE_FLAGS="-DAPP=S2SW=" CCPP_SUITES="FV3_GFS_v17_coupled_p8" ./build.sh
     ```
 *If you edit source code files, just run the same command again. CMake does not need to be cleaned (as much).
+
 ### Adding a New Subcomponent
 * Gather list of files (\<component\>_files.cmake)
     * Keep file chunks separated if they need different compile flags/definitions
-* Create CmakeLists.txt
-    * Add compiler specific flags (cmake/)
+* Create `CmakeLists.txt`
+    * Add compiler-specific flags (cmake/)
 * Test build
     * Refer to [Building UFS with CMake](#building-ufs-with-cmake)
-* Edit top-level CMakeLists.txt
+* Edit top-level `CMakeLists.txt`
 
 ## Developing in subcomponents
 While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented above. The steps that follow pertain to what needs to be done inside your forked [UFS-Weather-Model] repository to bring in the changes you have made to subcomponents.
