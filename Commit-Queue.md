@@ -1,8 +1,8 @@
 # UFS Weather Model Commit Queue
 * The issue numbers and pull request number below refer to the issues/PRs in the GitHub repository.
-* We will go in order of top to bottom.
-* Older PR's get priority. Special priority will be discussed bi-weekly.
-* WCOSS2 file system maintenance during the 01/16/2024 week.
+* We will go in order from top to bottom.
+* Older PRs get priority. Special priority will be discussed bi-weekly.
+* WCOSS2 file system maintenance will occur during the week of 01/16/2024.
 
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
