@@ -1,4 +1,4 @@
-The regression test policy for the UFS weather model follows the general principles outlined in the [Regression Test Policy for UFS Platforms and Compilers](https://github.com/ufs-community/ufs/wiki/Regression-Test-Policy-for-UFS-Platforms-and-Compilers) and the specific principles outlined in the [Regression Test Policy for Medium-Range Weather App Platforms and Compilers](https://github.com/ufs-community/ufs-mrweather-app/wiki/Regression-Test-Policy-for-MR-Weather-App-Platforms-and-Compilers). The details for the UFS weather model are outlined below.
+The regression test policy for the UFS Weather Model follows the general principles outlined in the [Regression Test Policy for UFS Platforms and Compilers](https://github.com/ufs-community/ufs/wiki/Regression-Test-Policy-for-UFS-Platforms-and-Compilers). The details for the UFS Weather Model are outlined below.
 
 # Tier-1 platforms
 
@@ -62,7 +62,7 @@ The regression test policy for the UFS weather model follows the general princip
 
 # Tier-3 platforms
 
-* Linux platforms with other combinations and/or other versions of the Intel or GNU compiler and MPI libraries than listed above.
+* Linux platforms with other combinations and/or other versions of the Intel or GNU compiler and MPI libraries than those listed above.
 * NAG compiler.
 * clang/flang compiler: currently an open source development, the flang compiler is designed as a Fortran front-end for the LLVM clang compiler and may provide an interesting alternative in the future if/once matured (see [this link](https://github.com/flang-compiler/flang/wiki/Roadmap) for more information)
 
