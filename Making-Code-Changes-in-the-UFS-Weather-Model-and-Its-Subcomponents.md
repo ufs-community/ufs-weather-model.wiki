@@ -1,4 +1,4 @@
-# [UFS-Weather-Model] Code Development
+# [ufs-weather-model] Code Development
 
 
 ## TABLE OF CONTENTS
@@ -23,7 +23,7 @@
     * [Bringing in your changes](#bringing-in-your-changes)
 * [Regression Testing](#regression-testing)
     * [Adding a new test in rt.conf](#Adding-a-new-test-in-rt.conf)
-* [Pushing code and PR's](#pushing-code-and-pr's)
+* [Pushing code and PRs](#pushing-code-and-prs)
     * [Setting up remotes](#setting-up-remotes)
     * [Pushing Changes](#pushing-changes)
     * [Syncing latest HEAD](#syncing-latest-head)
@@ -184,11 +184,11 @@ All development on the [ufs-weather-model] repository **MUST** have a correspond
 * Edit top-level `CMakeLists.txt`
 
 ## Developing in subcomponents
-While developing in subcomponents, the process of forking into your account, cloning it, committing and pushing is identical to what is represented above. The steps that follow pertain to what needs to be done inside your forked [UFS-Weather-Model] repository to bring in the changes you have made to subcomponents.
+When doing development work in subcomponents, you need to create a fork of the subcomponent in your account, clone it, and commit and push changes in the same way you would for the WM repo. The steps that follow pertain to what needs to be done inside your forked [ufs-weather-model] repository to bring in the changes you have made to subcomponents.
 ### Bringing in your changes
-* If you haven't cloned your fork yet using `git clone`:
-    * On your fork in GitHub edit your .gitmodules file.
-    * If you made changes in fv3atm that you want to bring in to test in [ufs-weather-model] you would edit:
+* If you have not yet cloned your fork locally using `git clone`:
+    * Go to your fork in GitHub and edit your `.gitmodules` file.
+    * If you made changes in fv3atm that you want to bring in to the [ufs-weather-model], you would edit:
         ```
         [submodule "FV3"]
         path = FV3
@@ -204,10 +204,10 @@ While developing in subcomponents, the process of forking into your account, clo
         url = https://github.com/<your_github_username>/fv3atm
         branch = <your branch name>
         ```
-    * then `clone`, `checkout` and `submodule update` as previously instructed.
+    * then `clone`, `checkout`, and `submodule update` as previously instructed.
 * If you have already used `clone` and `submodule update` locally:
-    * You should update your .gitmodules file as instructed above.
-    * cd into your FV3:
+    * You should update your `.gitmodules` file locally with the same changes indicated above:
+    * cd into your FV3 directory:
         ```cd FV3```
     * update your remotes
         ```
@@ -222,21 +222,21 @@ While developing in subcomponents, the process of forking into your account, clo
         * NOTE: You can verify your branch by typing in `git branch`.
 
 ## Regression Testing
-* Regression testing is your way to prove to us that the changes you are proposing through a [PR] do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in official repository and run the regression tests:
+* Regression testing is your way to prove to us that the changes you are proposing through a [PR] do not change the build or operation of the model in a negative way. When development work is done, users need to sync their feature branch with the latest develop/master branch in the official repository and run the regression tests:
     ```
     cd tests
     ./rt.sh -e -a <account> 
     ```
-* For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section.  
+* For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section of the wiki.  
 
 ### Adding a new test in rt.conf
-rt.conf contains test cases with operational or pre-operational model configurations. All the tests in rt.conf will be tested in every code update. Below are the requirements to add a feature test in rt.conf:  
-*  The feature is based on the latest version of operation model and is targeting for future operational model implementation.
-*  The test case has been tested successfully on the platforms developers have access to. Details on how to conduct the test and testing results should be provided in their issue or PR. 
-*  The test case has been tested successfully on at least one of operational platforms and at least one NOAA R&D machine. Developers can contact UFS code managers if they don't have access to the operational or NOAA R&D platforms.
+`rt.conf` contains test cases with operational or pre-operational model configurations. All the tests in `rt.conf` will be tested in every code update. Below are the requirements to add a feature test in `rt.conf`:  
+*  The feature is based on the latest version of the operational model and is targeting future operational model implementation.
+*  The test case has been tested successfully on the platforms developers have access to. Details on how to conduct the test and testing results should be provided in the issue or PR. 
+*  The test case has been tested successfully on at least one of the operational platforms and at least one NOAA R&D machine. Developers can contact UFS code managers if they don't have access to the operational or NOAA R&D platforms.
  
-## Pushing code and PR's 
-Once all of your commits have been completed and you've passed all the regression tests (if applicable) you will need to push those changes to your fork on GitHub inside the branch you created
+## Pushing code and PRs 
+Once all of your commits have been completed and you have passed all the regression tests (if applicable) you will need to push those changes to your fork on GitHub inside the branch you created
 
 ### Setting up remotes
 1. Check to see if you already have an origin and upstream remote location set up
@@ -254,8 +254,8 @@ Once all of your commits have been completed and you've passed all the regressio
     ```shell
     git remote add upstream https://github.com/ufs-community/ufs-weather-model
     ```
-   Upstream remote may be used to sync your feature branch with the latest develop/master branch in official repository
-1. Last you should check again to make sure your remotes look like above.
+   Upstream remote may be used to sync your feature branch with the latest develop/master branch in the official repository
+1. Lastly, you should check again to make sure your remotes look like above.
     
 ### Pushing Changes
 * Push all your commits to your fork.
@@ -290,45 +290,45 @@ to update the upstream branches and resync.
 ### Creating GitHub Issues for UFS
 * All the development work needs to have an issue associated with it.
 * Two categories:
-    * Please full up all the information in  the issue template
+    * Please fill up all the information in the issue template
     * Bug report 
-        * Please detailed description and explain why it is a bug
+        * Please include a detailed description and explain why it is a bug
         * List all the steps to reproduce the case
-        * If a solution is provided, please show some results (plots etc) and create a branch to show the code changes 
+        * If a solution is provided, please show some results (plots, etc.) and create a branch to show the code changes 
     * Feature request:
         * Please provide a clear and concise description of the feature
         * Please indicate the benefits of the new feature and make suggestions on who may work on it
 * NO emails!
-* Please provide further information if requested. Issues will be closed if no response for three months
+* Please provide further information if requested. Issues will be closed if no response is received for three months.
 
 
 ### Pull Requests
-A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the develop branch in the official repository. Users need to make a [PR] for each of the repository that you changed in the .gitmodule. You can start from the subcomponent repository, then make a [PR] to each repository up to the [ufs-weather-model] application repository   
+A [PR] tells the code managers that your code changes from your feature branch are ready to be merged into the `develop` branch in the official repository. Users need to make a [PR] for each of the repositories that you changed in `.gitmodules`. You should start from the lowest subcomponent repository and then make a [PR] to each repository up to the [ufs-weather-model] application repository.  
 
 #### Before making a UFS PR
 * Create an issue which will be resolved by the PR. This is mandatory.
-* All interactions with code managers regarding the PR must occur on Github. This is mandatory.
+* All interactions with code managers regarding the PR must occur on GitHub. This is mandatory.
 * The user's feature branch must be up-to-date with the the corresponding branch in the authoritative repository with all of the conflicts resolved. This is mandatory.
-* Regression test needs to be passed on all of the supported platforms.
-    * Code manager(s) will run the regression test on the required platforms that users don’t have access to. 
+* Regression tests need to pass on all supported platforms.
+    * Code manager(s) will run the regression tests on the required platforms that users don’t have access to. 
     * If a user needs a test run on a system they do not have access to, then please note this in the PR. 
-* It is strongly encouraged that developers create a new regression test for any feature added and test with utest for reproducibility besides running regression test 
+* It is strongly encouraged that developers create a new regression test for any feature added and test with utest for reproducibility in addition to running the regression tests. 
 
 #### Creating a PR
-* Go to the your_github_account repository, choose your branch, then click on “new pull request”.
-* In the next page, choose base repository and base branch. By default, PR's are based on the parent repository default branch, click “create pull request”.
+* Go to the your fork of the repository in GitHub, choose your branch, then click on “new pull request”.
+* On the next page, choose base repository and base branch. By default, PRs are based on the parent repository's default branch. Click “create pull request”.
 * Provide a Title. If the PR is for production or release branch, put the production or release branch at the beginning of the title. E.g. “Release/public-v2: update build script.”
 * Fill out the template
-* Click on “Create Pull Request” or “Create Draft Pull Request” button.
+* Click on the “Create Pull Request” or “Create Draft Pull Request” button.
 
 #### PR Labeling
 Labeling helps the code managers manage the commit queue. 
 * Baseline impact : Labels of "no change" or "change"
 * Category: “bug”, “feature”, “documentation”
 * Status: Label of "draft", "ready for review", "ready for commit"
-    * Draft : draft PR serves as notice that the PR will be ready within ~10 days. It allows the code managers to start planning the commit sequence for all upcoming PRs.  It is the responsibility of the PR author to continue to merge all commits made to develop while in Draft. It is suggested to add ‘skip-ci” in commit message to skip CI test for draft PR
-    * Ready for review : The PR is open and is considered complete by the author. It is current with the develop branch for all components which are not specifically relevant to the PR. Review may lead to additional changes therefore baselines tests have not yet been run.
-    * Ready for commit : The PR is has been reviewed and changes, if needed, have been made and committed. Baselines are ready to be run.
+    * Draft: draft PR serves as notice that the PR will be ready within ~10 days. It allows the code managers to start planning the commit sequence for all upcoming PRs.  It is the responsibility of the PR author to continue to merge all commits made to develop while in Draft. It is suggested to add ‘skip-ci” in commit message to skip CI test for draft PR
+    * Ready for review: The PR is open and is considered complete by the author. It is current with the develop branch for all components which are not specifically relevant to the PR. Review may lead to additional changes; therefore, baselines tests have not yet been run.
+    * Ready for commit: The PR is has been reviewed and changes, if needed, have been made and committed. Baselines are ready to be run.
 
 
 #### Code review
@@ -338,7 +338,7 @@ Labeling helps the code managers manage the commit queue.
 * Reviewers are expected to review the code promptly so that the commit will not be delayed. 
 
 #### Code Commit
-* After the code changes are reviewed and approved by at least one code reviewer, code code can be merged.
+* After the code changes are reviewed and approved by at least one code reviewer, code can be merged.
 * It is recommended that code managers also review and approve the code changes before the code is merged to the develop branch.
 * A commit queue is available at: 
     * https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue
@@ -358,7 +358,7 @@ Labeling helps the code managers manage the commit queue.
 Please create an [Issue] if you have any questions/suggestions.
 
 ## Documentation
-[ReadTheDocs](https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0/InputsOutputs.html#model-configuration-files)
+[ReadTheDocs](https://ufs-weather-model.readthedocs.io/en/develop/)
 
 <!--- URL SHORTCUTS/LINKS HERE --->
 [ufs-weather-model]: https://github.com/ufs-community/ufs-weather-model
