@@ -7,16 +7,17 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2370](https://github.com/ufs-community/ufs-weather-model/pull/2370) | Fernando  |  Denise         | 08/02 | Merged | No | Yes |     |  new baseline   |
-| [#2183](https://github.com/ufs-community/ufs-weather-model/pull/2183) | Zach  |  Dom        | 08/06 | Open | No  | No |     |     | 
 | [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) + [#2277](https://github.com/ufs-community/ufs-weather-model/pull/2277) + [#2374](https://github.com/ufs-community/ufs-weather-model/pull/2374)| Fernando  |  Jong/Brandon/Neil  | 08/08 | Open | No | No |     |       | 
-| [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Zach  |  Denise         | 08/09 | Open | No  | Yes |     |     | 
-| [#2381](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Fernando  |  Jiande     | 08/12 | Open | No  | Yes |     |     | 
-| [#2367](https://github.com/ufs-community/ufs-weather-model/pull/2367) | Fernando  |  Ufuk       | 08/13 | Open | No  | Yes |   need pre-test  |     |
+| [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) | Zach  |  Sam         | 08/12 | Open | No  | Yes |     | Priority for HR4    | 
+| [#2381](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Zach  |  Jiande     | 08/13 | Open | No  | Yes |     |  Priority   | 
+| [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Fernando  |  Denise         | 08/14 | Open | No  | Yes |     |     | 
+| [#2344](https://github.com/ufs-community/ufs-weather-model/pull/2344) | Fernando  |  Lisa     | 08/15 | Open | No  | Yes |     |  need pre-test log   | 
+| [#2389](https://github.com/ufs-community/ufs-weather-model/pull/2389) + [#2388](https://github.com/ufs-community/ufs-weather-model/pull/2388)| Zach |  Nick/Dusan     | 08/16 | Open | No  | No |     |     | 
+| [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391) | Fernando  |  Grant       | 08/19 | Open | No  | No |   need pre-test  |     |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) |    |  Sam         | 08/07 | Open | No | Yes |  Priority, need to check g2tmpl lib on RDHPCS   |
+| [#2220](https://github.com/ufs-community/ufs-weather-model/pull/2220) |    |  Dan         |  | Open | No | Yes |  new baseline case   |
 
 
