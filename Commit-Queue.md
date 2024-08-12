@@ -13,7 +13,7 @@
 | [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Fernando  |  Denise         | 08/14 | Open | Yes  | Yes |     | need pre-test    | 
 | [#2344](https://github.com/ufs-community/ufs-weather-model/pull/2344) | Fernando  |  Lisa     | 08/15 | Open | No  | Yes |     |  need pre-test log   | 
 | [#2389](https://github.com/ufs-community/ufs-weather-model/pull/2389) + [#2388](https://github.com/ufs-community/ufs-weather-model/pull/2388)| Zach |  Nick/Dusan     | 08/16 | Open | No  | No |     |  Need pre-test   | 
-| [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391) | Fernando  |  Grant       | 08/19 | Open | No  | No |   need pre-test  |     |
+| [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391) | Fernando  |  Grant       | 08/19 | Open | No  | No |   | need pre-test      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
