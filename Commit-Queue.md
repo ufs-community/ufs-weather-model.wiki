@@ -11,7 +11,7 @@
 | [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) | Zach  |  Sam         | 08/12 | Open | No  | Yes |     | Priority for HR4    | 
 | [#2381](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Zach  |  Jiande     | 08/13 | Open | No  | Yes |     |  Priority   | 
 | [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Fernando  |  Denise         | 08/14 | Open | Yes  | Yes |     | need pre-test    | 
-| [#2344](https://github.com/ufs-community/ufs-weather-model/pull/2344) | Fernando  |  Lisa     | 08/15 | Open | No  | Yes |     |  need pre-test log   | 
+| [#2344](https://github.com/ufs-community/ufs-weather-model/pull/2344) | Fernando  |  Lisa     | 08/15 | Open | No  | No |  can be combined with [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391)   |  need pre-test log   | 
 | [#2389](https://github.com/ufs-community/ufs-weather-model/pull/2389) + [#2388](https://github.com/ufs-community/ufs-weather-model/pull/2388)| Zach |  Nick/Dusan     | 08/16 | Open | No  | No |     |  Need pre-test   | 
 | [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391) | Fernando  |  Grant       | 08/19 | Open | No  | No |   | need pre-test      |
 
