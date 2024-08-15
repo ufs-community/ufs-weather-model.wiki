@@ -8,11 +8,11 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2278](https://github.com/ufs-community/ufs-weather-model/pull/2278) + [#2277](https://github.com/ufs-community/ufs-weather-model/pull/2277) + [#2374](https://github.com/ufs-community/ufs-weather-model/pull/2374)| Fernando  |  Jong/Brandon/Neil  | 08/08 | Merged | No | No |     |       | 
-| [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) | Zach  |  Sam         | 08/12 | Open | No  | Yes | hold on to check g2tmpl-1.13    | Priority for HR4    | 
+| [#2326](https://github.com/ufs-community/ufs-weather-model/pull/2326) | Zach  |  Sam         | 08/19 | Open | No  | Yes | hold on to check g2tmpl-1.13    | Priority for HR4    | 
 | [#2381](https://github.com/ufs-community/ufs-weather-model/pull/2381) | Zach  |  Jiande     | 08/13 | Open | No  | Yes |     |  Priority   | 
-| [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Fernando  |  Denise         | 08/14 | Open | Yes  | Yes |     | need pre-test    | 
-| [#2389](https://github.com/ufs-community/ufs-weather-model/pull/2389) + [#2388](https://github.com/ufs-community/ufs-weather-model/pull/2388) + + [#2304](https://github.com/ufs-community/ufs-weather-model/pull/2304)| Zach |  Nick/Dusan/David     | 08/16 | Open | No  | No |     |  Need pre-test   | 
-| [#2344](https://github.com/ufs-community/ufs-weather-model/pull/2344) + [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391) | Fernando  |  Lisa/Grant     | 08/15 | Open | No  | No |  can be combined with [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391)   |  need pre-test log   | 
+| [#2375](https://github.com/ufs-community/ufs-weather-model/pull/2375) | Fernando  |  Denise         | 08/16 | Open | Yes  | Yes |     | need pre-test    | 
+| [#2389](https://github.com/ufs-community/ufs-weather-model/pull/2389) + [#2388](https://github.com/ufs-community/ufs-weather-model/pull/2388) + + [#2304](https://github.com/ufs-community/ufs-weather-model/pull/2304)| Zach |  Nick/Dusan/David     | 08/20 | Open | No  | No |     |  Need pre-test   | 
+| [#2344](https://github.com/ufs-community/ufs-weather-model/pull/2344) + [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391) | Fernando  |  Lisa/Grant     | 08/21 | Open | No  | No |  can be combined with [#2391](https://github.com/ufs-community/ufs-weather-model/pull/2391)   |  need pre-test log   | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
