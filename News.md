@@ -17,7 +17,7 @@ Spack Stack version is updated on UFS Tier-1 platforms from spack-stack-1.4.1 to
 
 ### 2021-11-10
 
-The following intermediate ESMF libraries are planned to be removed on the UFS tie-1 platforms. 
+The following intermediate ESMF libraries are planned to be removed on the UFS Tier-1 platforms. 
 ```
 8_1_0_beta_snapshot_27        8_1_0_beta_snapshot_36        8_1_0_beta_snapshot_47        
 8_1_0_beta_snapshot_27-debug  8_1_0_beta_snapshot_36-debug  8_1_0_beta_snapshot_47-debug  
