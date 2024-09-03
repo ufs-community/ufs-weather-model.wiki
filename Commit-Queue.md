@@ -11,7 +11,7 @@
 | [#2408](https://github.com/ufs-community/ufs-weather-model/pull/2408) | Fernando  |  Grant     | 08/26 | Merged | No  | No |  | combined PR 2391 and 2344       | 
 | [#2220](https://github.com/ufs-community/ufs-weather-model/pull/2220) | Zach  |  Dan     | 08/27 | Draft | Yes  | Yes |  On hold   |  need pre-test   | 
 | [#2395](https://github.com/ufs-community/ufs-weather-model/pull/2395) | Fernando  |  Denise     | 08/28 | Merged | No  | Yes |     |     |
-| [#2396](https://github.com/ufs-community/ufs-weather-model/pull/2396) | Zach  |  Denise     | 08/29 | Open | No  | Yes |     |     |
+| [#2396](https://github.com/ufs-community/ufs-weather-model/pull/2396) | Zach  |  Denise     | 08/29 | Open | No  | Yes |  On hold   | need to coordinate with coastal team    |
 | [#2412](https://github.com/ufs-community/ufs-weather-model/pull/2412) | Fernando  |  Jiande     | 08/30 | Open | No  | Yes |     |     |
 
 ## Planned
