@@ -13,6 +13,6 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2146](https://github.com/ufs-community/ufs-weather-model/pull/2146) |   |  Justin     |  | Open | No  | No |         |
+| [#2146](https://github.com/ufs-community/ufs-weather-model/pull/2146) |   |  Justin     |  | Open | No  | Yes |         |
 
 
