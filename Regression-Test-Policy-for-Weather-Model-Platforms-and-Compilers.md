@@ -1,4 +1,6 @@
-The regression test policy for the UFS Weather Model follows the general principles outlined in the [Regression Test Policy for UFS Platforms and Compilers](https://github.com/ufs-community/ufs/wiki/Regression-Test-Policy-for-UFS-Platforms-and-Compilers). The details for the UFS Weather Model are outlined below.
+The regression test policy for the UFS Weather Model (WM) follows the general principles outlined in the [Regression Test Policy for UFS Platforms and Compilers](https://github.com/ufs-community/ufs/wiki/Regression-Test-Policy-for-UFS-Platforms-and-Compilers). The details for the UFS Weather Model are outlined below.
+
+Currently, the UFS WM supports the Tier-1 platforms listed below. Although plans are under consideration for adding Gaea C6, Ursa, and Rhea, these platforms are not yet supported for the UFS WM. 
 
 # Tier-1 platforms
 
@@ -9,7 +11,7 @@ The regression test policy for the UFS Weather Model follows the general princip
 | NOAA RDHPC **Hera** with GNU 13.3.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hercules** with default Intel 2021.9.0 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hercules** with GNU 12.2.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Gaea** with default Intel 2023.1.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Gaea (C5)** with default Intel 2023.1.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Jet** with default Intel 2022 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | MSU **Orion** with default Intel 2022 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
 | NCAR CISL **Derecho** with default Intel 2021.10.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
