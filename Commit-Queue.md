@@ -7,8 +7,6 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2431](https://github.com/ufs-community/ufs-weather-model/pull/2431) | Zach  |  Brian     | 09/20 | Open | No  | No |     |     |
-| [#2363](https://github.com/ufs-community/ufs-weather-model/pull/2224) | Jong  |  Dusan     | 09/23 | Open | No  | No |  |        | 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
