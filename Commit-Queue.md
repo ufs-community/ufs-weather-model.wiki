@@ -7,10 +7,10 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-
+| [#2146](https://github.com/ufs-community/ufs-weather-model/pull/2146) |   |  Justin     |  | Open | Yes  | Yes |         | |
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2146](https://github.com/ufs-community/ufs-weather-model/pull/2146) |   |  Justin     |  | Open | Yes  | Yes |         |
+
 
 
