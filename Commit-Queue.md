@@ -7,7 +7,9 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2146](https://github.com/ufs-community/ufs-weather-model/pull/2146) |   |  Justin     |  | Open | Yes  | Yes |         | |
+| [#2146](https://github.com/ufs-community/ufs-weather-model/pull/2146) |   |  Justin     |  | Open | Yes  | Yes  |  add lm4 test cases on hera, orion, and gaea      | |
+| [#2449](https://github.com/ufs-community/ufs-weather-model/pull/2449) |   |  Grant     |  | Open |   | Yes |         | High priority |
+
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
