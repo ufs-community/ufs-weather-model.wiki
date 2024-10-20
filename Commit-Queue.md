@@ -7,8 +7,13 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2146](https://github.com/ufs-community/ufs-weather-model/pull/2146) | Fernando  |  Justin     |  | Open | Yes  | Yes  |  add lm4 test cases on hera, orion, and gaea      | |
-| [#2449](https://github.com/ufs-community/ufs-weather-model/pull/2449) | Zach  |  Grant     |  | Open | No  | Yes |         | High priority |
+| [#2463](https://github.com/ufs-community/ufs-weather-model/pull/2463) + [#2464](https://github.com/ufs-community/ufs-weather-model/pull/2464) + [#2465](https://github.com/ufs-community/ufs-weather-model/pull/2465)| Jong  |  Gillian/Dom/Dusan     |  | Open | No  | No  |       | |
+| [#2445](https://github.com/ufs-community/ufs-weather-model/pull/2445) | Zach  |  Denise     |  | Open | No  | Yes |         | High priority |
+| [#2425](https://github.com/ufs-community/ufs-weather-model/pull/2425) | Fernando  |  Daniel     |  | Open | No  | Yes |         |  |
+| [#2467](https://github.com/ufs-community/ufs-weather-model/pull/2467) | Zach  |  DWesl     |  | Open | No  | Yes |         |  |
+| [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) | Fernando  |  Nick     |  | Open | No  | Yes |         |  |
+| [#2458](https://github.com/ufs-community/ufs-weather-model/pull/2458) | Zach  |  Dusan     |  | Open | No  | Yes | intel/llvm test cases        |  |
+| [#2415](https://github.com/ufs-community/ufs-weather-model/pull/2415) | Fernando  |  Tseganeh     |  | Open | Yes  | Yes |         |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
