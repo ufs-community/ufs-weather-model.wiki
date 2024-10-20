@@ -7,13 +7,13 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2463](https://github.com/ufs-community/ufs-weather-model/pull/2463) + [#2464](https://github.com/ufs-community/ufs-weather-model/pull/2464) + [#2465](https://github.com/ufs-community/ufs-weather-model/pull/2465)| Jong  |  Gillian/Dom/Dusan     |  | Open | No  | No  |       | |
-| [#2445](https://github.com/ufs-community/ufs-weather-model/pull/2445) | Zach  |  Denise     |  | Open | No  | Yes |         | High priority |
-| [#2425](https://github.com/ufs-community/ufs-weather-model/pull/2425) | Fernando  |  Daniel     |  | Open | No  | Yes |         |  |
-| [#2467](https://github.com/ufs-community/ufs-weather-model/pull/2467) | Zach  |  DWesl     |  | Open | No  | Yes |         |  |
-| [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) | Fernando  |  Nick     |  | Open | No  | Yes |         |  |
-| [#2458](https://github.com/ufs-community/ufs-weather-model/pull/2458) | Zach  |  Dusan     |  | Open | No  | Yes | intel/llvm test cases        |  |
-| [#2415](https://github.com/ufs-community/ufs-weather-model/pull/2415) | Fernando  |  Tseganeh     |  | Open | Yes  | Yes |         |  |
+| [#2463](https://github.com/ufs-community/ufs-weather-model/pull/2463) + [#2464](https://github.com/ufs-community/ufs-weather-model/pull/2464) + [#2465](https://github.com/ufs-community/ufs-weather-model/pull/2465)| Jong  |  Gillian/Dom/Dusan     | 10/18 | Open | No  | No  |       | |
+| [#2445](https://github.com/ufs-community/ufs-weather-model/pull/2445) | Zach  |  Denise     | 10/21 | Open | No  | Yes |         | High priority |
+| [#2425](https://github.com/ufs-community/ufs-weather-model/pull/2425) | Fernando  |  Daniel     | 10/22 | Open | No  | Yes |         |  |
+| [#2467](https://github.com/ufs-community/ufs-weather-model/pull/2467) | Zach  |  DWesl     | 10/23 | Open | No  | Yes |         |  |
+| [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) | Fernando  |  Nick     | 10/24 | Open | No  | Yes |         |  |
+| [#2458](https://github.com/ufs-community/ufs-weather-model/pull/2458) | Zach  |  Dusan     | 10/28 | Open | No  | Yes | intel/llvm test cases        |  |
+| [#2415](https://github.com/ufs-community/ufs-weather-model/pull/2415) | Fernando  |  Tseganeh     | 10/29 | Open | Yes  | Yes |         |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
