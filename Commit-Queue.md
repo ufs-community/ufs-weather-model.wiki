@@ -8,7 +8,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2475](https://github.com/ufs-community/ufs-weather-model/pull/2475) + [#2467](https://github.com/ufs-community/ufs-weather-model/pull/2467) | Fernando  |  Daniel/Dwesl     | 11/01 | Open | No  | Yes |         |  |
-| [#2445](https://github.com/ufs-community/ufs-weather-model/pull/2445) | Zach  |  Denise     | 11/04 | Open | No  | Yes |    waiting for WW3 review     | High priority |
+| [#2445](https://github.com/ufs-community/ufs-weather-model/pull/2445) | Zach  |  Denise     | 11/04 | Open | No  | Yes |       | High priority |
 | [#2481](https://github.com/ufs-community/ufs-weather-model/pull/2481) + [#2458](https://github.com/ufs-community/ufs-weather-model/pull/2458)| Fernando  |  Grant/Dusan     | 11/05 | Open | No  | Yes |    add llvm baselines     |  |
 | [#2415](https://github.com/ufs-community/ufs-weather-model/pull/2415) | Fernando  |  Tseganeh     | 11/07 | Open | Yes  | Yes |         |  |
 | [#2419](https://github.com/ufs-community/ufs-weather-model/pull/2419) | Fernando  |  Nick     | 11/11 | Open | No  | Yes |         |  |
