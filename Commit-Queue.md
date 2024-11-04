@@ -12,7 +12,7 @@
 | [#2481](https://github.com/ufs-community/ufs-weather-model/pull/2481) + [#2458](https://github.com/ufs-community/ufs-weather-model/pull/2458)| Fernando  |  Grant/Dusan     | 11/05 | Open | No  | Yes |    add llvm baselines     |  |
 | [#2415](https://github.com/ufs-community/ufs-weather-model/pull/2415) | Fernando  |  Tseganeh     | 11/07 | Open | Yes  | Yes |         |  |
 | [#2419](https://github.com/ufs-community/ufs-weather-model/pull/2419) | Fernando  |  Nick     | 11/11 | Open | No  | Yes |         |  |
-| [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) | Zach  |  Nick     | 11/12 | Open | No  | Yes |         |  |
+| [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) | Zach  |  Nick     | 11/12 | Open | No  | Yes |   Draft      |  |
 | [#2442](https://github.com/ufs-community/ufs-weather-model/pull/2442) | Fernando  |  Nick     | 11/13 | Open | No  | Yes |         |  |
 | [#2461](https://github.com/ufs-community/ufs-weather-model/pull/2461) | Zach  |  Cameron     | 11/14 | Open | No  | Yes |         |  |
 
