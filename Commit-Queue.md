@@ -20,4 +20,5 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2442](https://github.com/ufs-community/ufs-weather-model/pull/2442) |   |  Nick      |  | Open | Yes | Yes |   Draft  |
 | [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444) |   |  Brian     |  | Open | No  | Yes |          |
+| [#2498](https://github.com/ufs-community/ufs-weather-model/pull/2498) |   |  Gillian     |  | Open | No  | No |      Draft    |
 
