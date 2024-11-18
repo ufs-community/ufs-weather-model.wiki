@@ -7,17 +7,17 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2475](https://github.com/ufs-community/ufs-weather-model/pull/2475) + [#2467](https://github.com/ufs-community/ufs-weather-model/pull/2467) | Fernando  |  Daniel/Dwesl     | 11/01 | Merged | No  | Yes |         |  |
-| [#2445](https://github.com/ufs-community/ufs-weather-model/pull/2445) | Zach  |  Denise     | 11/12 | Merged | No  | Yes |       | High priority |
-| [#2481](https://github.com/ufs-community/ufs-weather-model/pull/2481) + [#2458](https://github.com/ufs-community/ufs-weather-model/pull/2458)| Fernando  |  Grant/Dusan     | 11/05 | Merged | No  | Yes |    add llvm baselines     |  |
 | [#2415](https://github.com/ufs-community/ufs-weather-model/pull/2415) | Fernando  |  Tseganeh     | 11/13 | Open | Yes  | Yes |         |  |
-| [#2419](https://github.com/ufs-community/ufs-weather-model/pull/2419) | Fernando  |  Nick     | 11/14 | Open | No  | Yes |         |  |
-| [#2461](https://github.com/ufs-community/ufs-weather-model/pull/2461) | Zach  |  Cameron     | 11/07 | Merged | No  | Yes |         |  |
+| [#2419](https://github.com/ufs-community/ufs-weather-model/pull/2419) | Fernando  |  Nick     | 11/18 | Open | No  | Yes |         |  |
+| [#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Wen     | 11/19 | Open | No  | Yes |         |  |
+| [#2483](https://github.com/ufs-community/ufs-weather-model/pull/2483) | Fernando  |  Grant     | 11/20 | open | No  | Yes |         |  |
+| [#2485](https://github.com/ufs-community/ufs-weather-model/pull/2485) | Fernando  |  Grant     | 11/21 | open | No  | Yes |         |  |
+| [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) | Zach  |  Nick     | 11/22 | open | No  | Yes |         |  |
+| [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung     | 11/25 | open | No  | Yes |         |  |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2442](https://github.com/ufs-community/ufs-weather-model/pull/2442) |   |  Nick      |  | Open | Yes | Yes |   Draft  |
 | [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444) |   |  Brian     |  | Open | No  | Yes |          |
-| [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) |   |  Nick      |  | Open | No  | Yes |   Draft  |
-| [#2486](https://github.com/ufs-community/ufs-weather-model/pull/2486) |   |  Rhae-sung |  | Open | No  | Yes |          |
+
