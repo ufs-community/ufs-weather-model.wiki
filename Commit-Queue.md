@@ -13,7 +13,7 @@
 | [#2483](https://github.com/ufs-community/ufs-weather-model/pull/2483) | Fernando  |  Grant     | 11/20 | open | No  | Yes |         |  |
 | [#2485](https://github.com/ufs-community/ufs-weather-model/pull/2485) | Fernando  |  Grant     | 11/21 | open | No  | Yes |         |  |
 | [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) | Zach  |  Nick     | 11/22 | open | No  | Yes |         |  |
-| [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung     | 11/25 | open | No  | Yes |         |  |
+| [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung     | 11/25 | open | No  | Yes |         | needs pre-test |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
