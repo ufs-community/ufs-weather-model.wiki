@@ -10,8 +10,8 @@
 | [#2415](https://github.com/ufs-community/ufs-weather-model/pull/2415) | Fernando  |  Tseganeh     | 11/13-11/18 | Merged | Yes  | Yes |         |  |
 | [#2419](https://github.com/ufs-community/ufs-weather-model/pull/2419) | Fernando  |  Nick     | 11/18 | Open | No  | Yes |         |  |
 | [#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Wen     | 11/19 | Open | No  | Yes |         |  |
-| [#2483](https://github.com/ufs-community/ufs-weather-model/pull/2483) | Fernando  |  Grant     | 11/20 | open | No  | Yes |         |  |
-| [#2485](https://github.com/ufs-community/ufs-weather-model/pull/2485) | Fernando  |  Grant     | 11/21 | open | No  | Yes |         |  |
+| [#2482](https://github.com/ufs-community/ufs-weather-model/pull/2482) | Fernando  |  Grant     | 11/20 | open | No  | Yes |         |  |
+| [#2483](https://github.com/ufs-community/ufs-weather-model/pull/2483) | Fernando  |  Grant     | 11/21 | open | No  | Yes |         |  |
 | [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) | Zach  |  Nick     | 11/22 | open | No  | Yes |         |  |
 | [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung     | 11/25 | open | No  | Yes |         | needs pre-test |
 
