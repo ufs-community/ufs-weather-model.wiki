@@ -36,21 +36,21 @@ Currently, the UFS WM supports the Tier-1 platforms listed below. Although plans
 | hdf5 |1.14.0|1.14.0|
 | netcdf |4.9.2||
 | netcdf-c ||4.9.2|
-| netcdf-fortran ||4.6.0|
+| netcdf-fortran ||4.6.1|
 | pio |2.5.10||
 | parallelio ||2.5.10|
-| esmf |8.5.0|8.5.0|
-| fms |2023.02.01|2023.02.01|
+| esmf |8.6.0|8.6.0|
+| fms |2024.01|2024.01|
 | bacio |2.4.1|2.4.1|
 | crtm |2.4.0|2.4.0|
-| g2 |3.4.5|3.4.5|
-| g2tmpl |1.10.2|1.10.2|
-| ip |3.3.3|4.3.0|
-| sp |2.3.3|2.3.3|
-| w3emc |2.9.2|2.10.0|
+| g2 |3.5.1|3.5.1|
+| g2tmpl |1.13.0|1.13.0|
+| ip |4.0.0|4.3.0|
+| sp |2.3.3|2.5.0|
+| w3emc |2.12.0|2.10.0|
 | gftl-shared |1.6.1|1.6.1|
-| mapl |2.40.3-esmf-8.5.0|2.40.3-esmf-8.5.0|
-| scotch |7.0.3|7.0.4|
+| mapl |2.40.3-esmf-8.6.0|2.40.3-esmf-8.6.0|
+| scotch |7.0.4|7.0.4|
 
 
 # Tier-2 platforms
