@@ -20,7 +20,7 @@ Currently, the UFS WM supports the Tier-1 platforms listed below. Although plans
 # Status of supported software library stack 
 | Platforms   | WCOSS2          | Hera           | Hercules     | Gaea             | Jet           | Orion      | Derecho            | AWS   |
 | :---        | :---            | :---           | :---         | :---             | :---          | :---       | :---               | :---  |
-| Compiler    |Intel 19.1.3.304 | Intel 2021.5.0 | Intel 2021.9.0 | Intel 2023.1.0 |Intel 2021.5.0|intel 2021.9.0|intel 2021.10.0    | GNU 9.3.0 |
+| Compiler    |Intel 19.1.3.304 | Intel 2021.5.0 | Intel 2021.9.0 | Intel 2023.2.0 |Intel 2021.5.0|intel 2021.9.0|intel 2021.10.0    | GNU 9.3.0 |
 | MPI         |cray mpich 8.1.12| impi 2021.5.1  | impi 2021.9.0| Cray MPICH 8.1.25|impi 2021.5.1 |impi 2021.9.0 | cray-mpich 8.1.25 |      |
 | Python      |                 | 3.9.2          | 3.9.12       | 3.9.12           |3.10.8        |3.9.7         |  3.10.8    |             |      
 | Compiler    |                 |  GNU 13.3.0    | GNU 12.2.0   |                  |              |              |            |             |  
