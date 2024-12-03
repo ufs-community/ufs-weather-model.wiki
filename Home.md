@@ -26,7 +26,7 @@ The [Developer Information](https://github.com/ufs-community/ufs-weather-model/w
 
 ## The `ufs-weather-model` Hierarchical Repository Structure
 
-The `ufs-weather-model` repository supports several UFS applications. It contains atmosphere, ocean, sea ice, CDEPS data atmosphere, stochastic physics, CMEPS mediator and wave components along with some infrastructure components. Each of these components has its own repository. All the repositories are currently located in GitHub with public access to the broad community. Below is the `ufs-weather-model` hierarchical repository structure:
+The `ufs-weather-model` repository supports several UFS applications. It contains atmosphere, ocean, sea ice, CDEPS data atmosphere, stochastic physics, CMEPS mediator, and wave components along with some infrastructure components. Each of these components has its own repository. All the repositories are currently located in GitHub with public access to the broad community. Below is the `ufs-weather-model` hierarchical repository structure:
 
 <img src='images/WMHierarchicalRepositoryStructureDiagram.png' width='75%'>
 
