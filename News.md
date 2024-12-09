@@ -1,3 +1,9 @@
+### 2024-10-11
+The UFS WM incorporated the GFDL Land Model 4.0 (LM4) component via [PR #2146](https://github.com/ufs-community/ufs-weather-model/pull/2146). 
+
+### 2024-09-17
+The UFS WM incorporated the Community Fire Behavior Model with FV3ATM Coupling via [PR #2220](https://github.com/ufs-community/ufs-weather-model/pull/2220).
+
 ### 2024-08-16
 The Derecho allocation for NRAL accounts has run out (see [dashboard](https://noaa-epic-dashboard.s3.amazonaws.com/index.html) for allocation details). As a result, testing on Derecho will be slowed down until the end of September when allocations are reset for FY 2025. 
 
