@@ -35,7 +35,7 @@ The starting point for downloading and building prerequisite libraries is the [s
 
 The model source code is hosted on the [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) repository on GitHub. Check that `git` is installed on your machine and that you can reach GitHub. See [Set Up Git](https://help.github.com/articles/set-up-git/) and [Getting Started with GitHub](https://github.com/ufs-community/ufs/wiki/Getting-Started-with-GitHub) for more details.
 
-### Where to download/install
+### Where to Download/Install
 
 All files need to be visible to the compute nodes on your machine. Please go to the appropriate working directory for your system and project.
 
