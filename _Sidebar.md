@@ -22,11 +22,11 @@
 ---
 ### [UFS](/ufs-community/ufs/wiki)
 #### Applications (include workflow)
-  * [UFS Medium Range Weather Application](/ufs-community/ufs-mrweather-app/wiki)
   * [UFS Short Range Weather Application](/ufs-community/ufs-srweather-app/wiki)
+  * [global-workflow](https://github.com/NOAA-EMC/global-workflow/wiki)
+  * [Hurricane Analysis and Forecast System](https://github.com/hafs-community/HAFS/wiki)
 #### Models
   * [UFS Weather Model](/ufs-community/ufs-weather-model/wiki)
-  * [UFS Hurricane Analysis and Forecast System Model](/ufs-community/ufs-hafs-model/wiki)
 #### Utilities
   * [spack-stack](https://github.com/JCSDA/spack-stack) - builds prerequisite software stack for the UFS WM, including NCEPLIBS and NCEPLIBS-external
     * [NCEPLIBS](/NOAA-EMC/NCEPLIBS/wiki) - builds bundled library dependencies
