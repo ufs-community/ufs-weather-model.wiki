@@ -17,4 +17,5 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2448](https://github.com/ufs-community/ufs-weather-model/pull/2448) |   |  Brian      |  | Open | No | No |     |
 | [#2533](https://github.com/ufs-community/ufs-weather-model/pull/2533) |   |  Dusan     |  | Open | No  | No |          |
+| [#2488](https://github.com/ufs-community/ufs-weather-model/pull/2488) |   |       |  | Open | No  | No |          |
 
