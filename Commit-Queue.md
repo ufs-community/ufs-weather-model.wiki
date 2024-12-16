@@ -18,6 +18,6 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2442](https://github.com/ufs-community/ufs-weather-model/pull/2442) |   |  Nick      |  | Open | Yes | Yes |   Draft  |
-| [#2498](https://github.com/ufs-community/ufs-weather-model/pull/2498) |   |  Gillian     |  | Merged | No  | No |      Draft    |
+| [#2448](https://github.com/ufs-community/ufs-weather-model/pull/2448) |   |  Brian      |  | Open | No | No |     |
+| [#2533](https://github.com/ufs-community/ufs-weather-model/pull/2533) |   |  Dusan     |  | Open | No  | No |          |
 
