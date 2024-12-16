@@ -8,7 +8,8 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) + [#2528](https://github.com/ufs-community/ufs-weather-model/pull/2528) | Fernando  |  Nick/Daniel     | 12/13 | Open | Yes  |  |         |  |
-| [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong  |  Grant     | 12/16 | Open | Yes  | No |         |  |
+| [#2485](https://github.com/ufs-community/ufs-weather-model/pull/2485) | Jong  |  Grant     | 12/16 | Open | Yes  | No |   5th recon rrfsv1      |  |
+| [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong  |  Grant     | 12/17 | Open | Yes  | No |   6th recon rrfsv1      |  |
 | [#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Wen     | 11/19 | Merged | No  | Yes |         |  |
 | [#2482](https://github.com/ufs-community/ufs-weather-model/pull/2482) | Fernando  |  Grant     | 11/20 | Merged | No  | Yes |         |  |
 | [#2483](https://github.com/ufs-community/ufs-weather-model/pull/2483) | Fernando  |  Grant     | 11/21 | open | No  | Yes |         |  |
