@@ -8,9 +8,9 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) + [#2528](https://github.com/ufs-community/ufs-weather-model/pull/2528) | Fernando  |  Nick/Daniel     | 12/13 | Open | Yes  |  |         |  |
-| [#2485](https://github.com/ufs-community/ufs-weather-model/pull/2485) | Jong  |  Grant     | 12/16 | Open | Yes  | No |   | 5th recon rrfsv1      |
-| [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong  |  Grant     | 12/17 | Open | Yes  | No |   | 6th recon rrfsv1      |
-| [#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Fabio     | 12/18 | Open | Yes  | No |         | field alias consistency |
+| [#2485](https://github.com/ufs-community/ufs-weather-model/pull/2485) | Jong  |  Grant     | 12/16 | Open |No|Yes|   | 5th recon rrfsv1      |
+| [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong  |  Grant     | 12/17 | Open |No|Yes|   | 6th recon rrfsv1      |
+| [#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Fabio     | 12/18 | Open |No|Yes|   | field alias consistency |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
