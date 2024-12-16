@@ -7,8 +7,8 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2415](https://github.com/ufs-community/ufs-weather-model/pull/2415) | Fernando  |  Tseganeh     | 11/13-11/18 | Merged | Yes  | Yes |         |  |
-| [#2419](https://github.com/ufs-community/ufs-weather-model/pull/2419) | Fernando  |  Nick     | 11/18 | Open | No  | Yes |         |  |
+| [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) + [#2528](https://github.com/ufs-community/ufs-weather-model/pull/2528) | Fernando  |  Nick/Daniel     | 12/13 | Open | Yes  |  |         |  |
+| [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Fernando  |  Nick     | 11/18 | Open | No  | Yes |         |  |
 | [#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Wen     | 11/19 | Merged | No  | Yes |         |  |
 | [#2482](https://github.com/ufs-community/ufs-weather-model/pull/2482) | Fernando  |  Grant     | 11/20 | Merged | No  | Yes |         |  |
 | [#2483](https://github.com/ufs-community/ufs-weather-model/pull/2483) | Fernando  |  Grant     | 11/21 | open | No  | Yes |         |  |
