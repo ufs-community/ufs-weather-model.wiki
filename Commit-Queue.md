@@ -10,6 +10,7 @@
 | [#2469](https://github.com/ufs-community/ufs-weather-model/pull/2469) + [#2528](https://github.com/ufs-community/ufs-weather-model/pull/2528) | Fernando  |  Nick/Daniel     | 12/13 | Open | No  | Yes |         |  |
 | [#2485](https://github.com/ufs-community/ufs-weather-model/pull/2485) | Jong  |  Grant     | 12/16 | Open |No|Yes|   | 5th recon rrfsv1, conus cases update      |
 | [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong  |  Grant     | 12/17 | Open |No|No|   | 6th recon rrfsv1,fms io, add diags      |
+| [#2530](https://github.com/ufs-community/ufs-weather-model/pull/2530) | Fernando  |  Grant     | 12/30 | Open |No|Yes|   | 7th recon rrfsv1      |
 | [#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Fabio     | 12/18 | Open |No|Yes|   | field alias consistency |
 
 ## Planned
