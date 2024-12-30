@@ -11,7 +11,7 @@
 | [#2485](https://github.com/ufs-community/ufs-weather-model/pull/2485) | Jong  |  Grant     | 12/16 | merged |No|Yes|   | 5th recon rrfsv1, conus cases update      |
 | [#2530](https://github.com/ufs-community/ufs-weather-model/pull/2530) | Fernando  |  Grant     | 12/30 | Open |No|Yes|   | 7th recon rrfsv1      |
 | [#2531](https://github.com/ufs-community/ufs-weather-model/pull/2531) | Fernando  |  Grant     | 12/31 | Open |No|Yes|   | 8th recon rrfsv1      |
-| [#2543](https://github.com/ufs-community/ufs-weather-model/pull/2543)+[#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Daniel/Fabio     | 01/02 | Open |No|Yes|   | WLCLK tunning+field alias consistency |
+| [#2543](https://github.com/ufs-community/ufs-weather-model/pull/2543)+[#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Daniel/Fabio     | 01/02 | Open |No|Yes|   | time step tunning+field alias consistency |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
