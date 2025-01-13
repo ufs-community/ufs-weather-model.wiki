@@ -19,5 +19,4 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) |   |  Grant     |  | Open | No  | No | RRFSv1 Sixth recon PR         |
-| [#2488](https://github.com/ufs-community/ufs-weather-model/pull/2488) |   |  Jili     |  | Open | No  | Yes | Prod/RRFSv1 PR         |
 
