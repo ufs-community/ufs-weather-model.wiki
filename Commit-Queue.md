@@ -13,6 +13,7 @@
 | [#2532](https://github.com/ufs-community/ufs-weather-model/pull/2532) | Jong  |  Jessica     | 01/15 | Open |No|Yes|   |      |
 | [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung     | 01/16 | Open |No|Yes|   |      |
 | [#2548](https://github.com/ufs-community/ufs-weather-model/pull/2548) | Jong  |  Rhae-sung     | 01/20 | Open |No|Yes|   |      |
+| [#2556](https://github.com/ufs-community/ufs-weather-model/pull/2556) | Jong  |  Jiande     | 01/22 | Open |No|No|   |      |
 
 
 ## Planned
