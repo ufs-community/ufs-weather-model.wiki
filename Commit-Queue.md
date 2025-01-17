@@ -10,7 +10,7 @@
 | [#2543](https://github.com/ufs-community/ufs-weather-model/pull/2543)+[#2489](https://github.com/ufs-community/ufs-weather-model/pull/2489) | Jong  |  Daniel/Fabio     | 01/02 | Open |No|Yes|   | time step tunning+field alias consistency |
 | [#2532](https://github.com/ufs-community/ufs-weather-model/pull/2532) + [#2549](https://github.com/ufs-community/ufs-weather-model/pull/2549) + [#2544](https://github.com/ufs-community/ufs-weather-model/pull/2544)| Fernando  |  Grant/Jessica/Dom     | 01/13 | Open |Yes|No|   | WW3 new input      |
 | [#2387](https://github.com/ufs-community/ufs-weather-model/pull/2387) | Fernando  |  Ufuk     | 01/14 | Open |No|Yes|   |  land baseline changes    |
-| [#2532](https://github.com/ufs-community/ufs-weather-model/pull/2532) | Jong  |  Jessica     | 01/15 | Open |No|Yes|   |      |
+| [#2550](https://github.com/ufs-community/ufs-weather-model/pull/2550) | Jong  |  Jessica     | 01/15 | Open |No|Yes|   |      |
 | [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung     | 01/16 | Open |No|Yes|   |      |
 | [#2548](https://github.com/ufs-community/ufs-weather-model/pull/2548) | Jong  |  Rhae-sung     | 01/20 | Open |No|Yes|   |      |
 | [#2556](https://github.com/ufs-community/ufs-weather-model/pull/2556) | Jong  |  Jiande     | 01/22 | Open |No|No|   |      |
