@@ -20,5 +20,5 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) |   |  Grant     |  | Open | No  | No | RRFSv1 Sixth recon PR         |
-| [#2396](https://github.com/ufs-community/ufs-weather-model/pull/2396) |   |  Denise     |  | Open | No  | No |          |
+| [#2396](https://github.com/ufs-community/ufs-weather-model/pull/2396) |   |  Denise     |  | Merged | No  | No |          |
 
