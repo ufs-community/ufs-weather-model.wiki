@@ -13,7 +13,7 @@
 | [#2548](https://github.com/ufs-community/ufs-weather-model/pull/2548) | Jong      |  Rhae-sung| 01/29 | Open |No |Yes|   |      |
 | [#2553](https://github.com/ufs-community/ufs-weather-model/pull/2553) | Fernando  |  Larissa  | 01/30 | Open |No |Yes|   |      |
 | [#2564](https://github.com/ufs-community/ufs-weather-model/pull/2564) | Jong      |  Denise   | 02/03 | Open |Yes|Yes|   |      |
-| [#2569](https://github.com/ufs-community/ufs-weather-model/pull/2569) | Fernando  |  Nick     | 02/04 | Open |No |Yes|   |      |
+| [#2569](https://github.com/ufs-community/ufs-weather-model/pull/2569) | Fernando  |  Nick     | 02/04 | Open |No |Yes|   |   need review on sub-component PR    |
 
 
 ## Planned
