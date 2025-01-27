@@ -11,12 +11,9 @@
 | [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong      |  Grant    | 01/27 | Open |No|No |   |  RRFSv1 recon  |
 | [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung     | 01/16 | Open |No|Yes|   |      |
 | [#2548](https://github.com/ufs-community/ufs-weather-model/pull/2548) | Jong  |  Rhae-sung     | 01/20 | Open |No|Yes|   |      |
-| [#2556](https://github.com/ufs-community/ufs-weather-model/pull/2556) | Jong  |  Jiande     | 01/22 | Merged |No|No|   |      |
 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) |   |  Grant     |  | Open | No  | No | RRFSv1 Sixth recon PR         |
-       |
 | [#2550](https://github.com/ufs-community/ufs-weather-model/pull/2550) |   |  Jessica   |  | Open | No  | Yes|      |
