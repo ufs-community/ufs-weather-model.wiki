@@ -7,7 +7,7 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2387](https://github.com/ufs-community/ufs-weather-model/pull/2387) | Fernando  |  Ufuk     | 01/14 | Open |No |Yes|   |  land baseline changes    |
+| [#2387](https://github.com/ufs-community/ufs-weather-model/pull/2387) | Fernando  |  Ufuk     | 01/14 | Merged |No |Yes|   |  land baseline changes    |
 | [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong      |  Grant    | 01/27 | Open |No |No |   |  RRFSv1 recon  |
 | [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung| 01/28 | Open |No |Yes|   |      |
 | [#2548](https://github.com/ufs-community/ufs-weather-model/pull/2548) | Jong      |  Rhae-sung| 01/29 | Open |No |Yes|   |      |
