@@ -8,10 +8,10 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong      |  Grant    | 02/10 | Open |No |No |   |  SRW release priority |
-| [#2576](https://github.com/ufs-community/ufs-weather-model/pull/2576) | Jong      |  Haiqin   | 02/11 | Open |No |Yes|   |  SRW release priority |
-| [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) | Fernando  |  Dustin  | 02/12 | Open |No |Yes|   |      |
+| [#2576](https://github.com/ufs-community/ufs-weather-model/pull/2576) | Fernando      |  Haiqin   | 02/11 | Open |No |Yes|   |  SRW release priority |
+| [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) | Jong  |  Dustin  | 02/12 | Open |No |Yes|   |      |
 | [#2553](https://github.com/ufs-community/ufs-weather-model/pull/2553) | Fernando  |  Larissa  | 02/13 | Open |No |Yes|   |      |
-| [#2572](https://github.com/ufs-community/ufs-weather-model/pull/2572) | Fernando  |  Sam  | 02/17 | Open |No |No|   |      |
+| [#2572](https://github.com/ufs-community/ufs-weather-model/pull/2572) | Jong  |  Sam  | 02/17 | Open |No |No|   |      |
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) | Fernando  |  Bin  | 02/18 | Open |Yes |Yes|   |  need subcomponent reviews    |
 
 
