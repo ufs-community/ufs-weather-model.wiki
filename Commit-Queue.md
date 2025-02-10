@@ -17,5 +17,8 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
+| [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) |   |  Rhae-sung   | | Open | No | Yes|      |
 | [#2550](https://github.com/ufs-community/ufs-weather-model/pull/2550) |   |  Jessica  | | Open | No  | Yes|      |
 | [#2564](https://github.com/ufs-community/ufs-weather-model/pull/2564) |   |  Denise   | | Open | Yes | Yes|      |
+
+
