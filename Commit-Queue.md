@@ -7,16 +7,15 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2387](https://github.com/ufs-community/ufs-weather-model/pull/2387) | Fernando  |  Ufuk     | 01/14 | Merged |No |Yes|   |  land baseline changes    |
-| [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong      |  Grant    | 01/27 | Open |No |No |   |  RRFSv1 recon  |
-| [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung| 01/28 | Open |No |Yes|   |      |
-| [#2548](https://github.com/ufs-community/ufs-weather-model/pull/2548) | Jong      |  Rhae-sung| 01/29 | Merged |No |Yes|   |      |
-| [#2553](https://github.com/ufs-community/ufs-weather-model/pull/2553) | Fernando  |  Larissa  | 01/30 | Open |No |Yes|   |      |
-| [#2564](https://github.com/ufs-community/ufs-weather-model/pull/2564) | Jong      |  Denise   | 02/03 | Open |Yes|Yes|   |      |
-| [#2569](https://github.com/ufs-community/ufs-weather-model/pull/2569) | Fernando  |  Nick     | 02/04 | Open |No |Yes|   |   need review on sub-component PR    |
+| [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) | Jong      |  Grant    | 02/10 | Open |No |No |   |  SRW release priority |
+| [#2576](https://github.com/ufs-community/ufs-weather-model/pull/2576) | Jong      |  Haiqin   | 02/11 | Open |No |Yes|   |  SRW release priority |
+| [#2553](https://github.com/ufs-community/ufs-weather-model/pull/2553) | Fernando  |  Larissa  | 02/12 | Open |No |Yes|   |      |
+| [#2572](https://github.com/ufs-community/ufs-weather-model/pull/2572) | Fernando  |  Sam  | 02/13 | Open |No |No|   |      |
+| [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) | Fernando  |  Bin  | 02/14 | Open |Yes |Yes|   |  need subcomponent reviews    |
 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2550](https://github.com/ufs-community/ufs-weather-model/pull/2550) |   |  Jessica   |  | Open | No  | Yes|      |
+| [#2550](https://github.com/ufs-community/ufs-weather-model/pull/2550) |   |  Jessica  | | Open | No  | Yes|      |
+| [#2564](https://github.com/ufs-community/ufs-weather-model/pull/2564) |   |  Denise   | | Open | Yes | Yes|      |
