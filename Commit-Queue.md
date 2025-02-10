@@ -11,8 +11,8 @@
 | [#2576](https://github.com/ufs-community/ufs-weather-model/pull/2576) | Fernando      |  Haiqin   | 02/11 | Open |No |Yes|   |  SRW release priority |
 | [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) | Jong  |  Dustin  | 02/12 | Open |No |Yes|   |      |
 | [#2553](https://github.com/ufs-community/ufs-weather-model/pull/2553) | Fernando  |  Larissa  | 02/13 | Open |No |Yes|   |      |
-| [#2572](https://github.com/ufs-community/ufs-weather-model/pull/2572) | Jong  |  Sam  | 02/17 | Open |No |No|   |      |
-| [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) | Fernando  |  Bin  | 02/18 | Open |Yes |Yes|   |  need subcomponent reviews    |
+| [#2572](https://github.com/ufs-community/ufs-weather-model/pull/2572) | Jong  |  Sam  | 02/18 | Open |No |No|   |      |
+| [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) | Fernando  |  Bin  | 02/19 | Open |Yes |Yes|   |  need subcomponent reviews    |
 
 
 ## Planned
