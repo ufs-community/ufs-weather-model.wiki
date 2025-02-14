@@ -9,7 +9,7 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2529](https://github.com/ufs-community/ufs-weather-model/pull/2529) + [#2572](https://github.com/ufs-community/ufs-weather-model/pull/2572) | Jong      |  Grant/Sam    | 02/10 | Open |No |No |   |  SRW release priority |
 | [#2597](https://github.com/ufs-community/ufs-weather-model/pull/2597) | Jong      |  Grant   | 02/14 | Open |No |Yes|   |  SRW release priority |
-| [#2601](https://github.com/ufs-community/ufs-weather-model/pull/2601) + [#2576](https://github.com/ufs-community/ufs-weather-model/pull/2576)| Fernando      |  Grant/Haiqin   | 02/13 | Open |No |Yes|   |  SRW release priority, rap/hrrr baseline update |
+| [#2601](https://github.com/ufs-community/ufs-weather-model/pull/2601) + [#2576](https://github.com/ufs-community/ufs-weather-model/pull/2576)| Fernando      |  Grant/Haiqin   | 02/13 | Merged |No |Yes|   |  SRW release priority, rap/hrrr baseline update |
 | [#2550](https://github.com/ufs-community/ufs-weather-model/pull/2550) | Jong          |  Jessica  |02/18 | Open |Yes | Yes|  | Ready, HR5    |
 | [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) | Fernando  |  Dustin  | 02/19 | Open |No |Yes|   |      |
 | [#2553](https://github.com/ufs-community/ufs-weather-model/pull/2553) | Jong  |  Larissa  | 02/20 | Open |No |Yes|   |      |
