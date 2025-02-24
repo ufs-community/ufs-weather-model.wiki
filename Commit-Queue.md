@@ -13,7 +13,7 @@
 | [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung  | 02/26-27 | Open |No |Yes|   |      |
 | [#2553](https://github.com/ufs-community/ufs-weather-model/pull/2553) | Jong  |  Larissa  | 02/28 | Open |No |Yes|   |      |
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) | Fernando  |  Bin  | 03/03 | Open |Yes |Yes|   |      |
-| [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) | Jong  |  Dusan  | 03/04 | Open |Yes |No|   |      |
+| [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) | Jong  |  Dusan  | 03/04 | Open |No |Yes|   |      |
 
 
 ## Planned
