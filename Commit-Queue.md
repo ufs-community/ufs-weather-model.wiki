@@ -13,7 +13,7 @@
 | [#2629](https://github.com/ufs-community/ufs-weather-model/pull/2629) | Fernando  |  Brian  | 03/12 | Open |Yes |Yes|   |   Priority   |
 | [#2567](https://github.com/ufs-community/ufs-weather-model/pull/2567) | Jong  |  Lisa  | 03/13 | Open | No |Yes|   |      |
 | [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) | Fernando  |  Dusan  | 03/17 | Open |No |Yes|   |      |
-| [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) | Jong  |  Soren  | 03/18 | Open |No |No|   |   need FV3 review and approval   |
+| [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) | Jong  |  Soren  | 03/18 | Open |No |No|   |   need FV3 review   |
 
 
 ## Planned
