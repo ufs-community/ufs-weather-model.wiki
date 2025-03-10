@@ -7,17 +7,16 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2550](https://github.com/ufs-community/ufs-weather-model/pull/2550) | Jong          |  Jessica  |02/18 | merged |Yes | Yes|  | Ready, HR5    |
-| [#2442](https://github.com/ufs-community/ufs-weather-model/pull/2442) + [#2599](https://github.com/ufs-community/ufs-weather-model/pull/2599)| Fernando      |  Nick/Jesse   | 02/24 | merged |Yes |Yes|   |  Priority |
-| [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) | Jong  |  Dustin  | 02/25 | Open |No |Yes|   |  on hold    |
-| [#2487](https://github.com/ufs-community/ufs-weather-model/pull/2487) | Fernando  |  Rhae-sung  | 02/26-27 | Open |No |Yes|   |   Priority   |
-| [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) | Fernando  |  Bin  | 03/03 | Open |Yes |Yes|   |      |
-| [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) | Jong  |  Dusan  | 03/04 | Open |No |Yes|   |      |
+| [#2625](https://github.com/ufs-community/ufs-weather-model/pull/2625) + [#2632](https://github.com/ufs-community/ufs-weather-model/pull/2632) + [#2628](https://github.com/ufs-community/ufs-weather-model/pull/2628)| Jong          |  Anning/Santha/Bruce  |03/06 | Open | No | No |  |     |
+| [#2442](https://github.com/ufs-community/ufs-weather-model/pull/2635) | Fernando      |  Wen  | 03/10 | Open | No |Yes|   |  Priority |
+| [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) + [#2621](https://github.com/ufs-community/ufs-weather-model/pull/2621) | Jong  |  Dustin/Jessica  | 03/11 | Open |Yes |Yes|   |      |
+| [#2629](https://github.com/ufs-community/ufs-weather-model/pull/2629) | Fernando  |  Brian  | 03/12 | Open |No |Yes|   |   Priority   |
+| [#2567](https://github.com/ufs-community/ufs-weather-model/pull/2567) | Jong  |  Lisa  | 03/13 | Open | No |Yes|   |      |
+| [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) | Jong  |  Dusan  | 03/14 | Open |No |Yes|   |      |
 
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2564](https://github.com/ufs-community/ufs-weather-model/pull/2564) |   |  Denise   | | Open | Yes | Yes|      |
-| [#2553](https://github.com/ufs-community/ufs-weather-model/pull/2553) |  |  Larissa  | 02/28 | Open |No |Yes|        |
 
