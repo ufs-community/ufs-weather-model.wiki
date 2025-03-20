@@ -10,7 +10,7 @@
 | [#2625](https://github.com/ufs-community/ufs-weather-model/pull/2625) + [#2632](https://github.com/ufs-community/ufs-weather-model/pull/2632) + [#2628](https://github.com/ufs-community/ufs-weather-model/pull/2628)| Jong          |  Anning/Santha/Bruce  |03/06 | Merged | No | No |  |  Priority   |
 | [#2442](https://github.com/ufs-community/ufs-weather-model/pull/2635) | Fernando      |  Wen  | 03/10 | Merged | No |Yes|   |  Priority |
 | [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503)  | Jong  |  Dustin  | 03/11 | Open |Yes |Yes|   |   on hold   |
-|  [#2621](https://github.com/ufs-community/ufs-weather-model/pull/2621) | Jong  |  Jessica  | 03/11 | Open |Yes |Yes|   |   Priority   |
+|  [#2621](https://github.com/ufs-community/ufs-weather-model/pull/2621) | Jong  |  Jessica  | 03/11 | Merged |Yes |Yes|   |   Priority   |
 | [#2629](https://github.com/ufs-community/ufs-weather-model/pull/2629) | Fernando  |  Brian  | 03/12 | Merged |Yes |Yes|   |   Priority   |
 | [#2567](https://github.com/ufs-community/ufs-weather-model/pull/2567) | Jong  |  Lisa  | 03/13 | Open | No |Yes|   |      |
 | [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) | Fernando  |  Dusan  | 03/17 | Open |No |Yes|   |      |
