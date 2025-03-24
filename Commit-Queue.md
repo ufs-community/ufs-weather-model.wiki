@@ -9,7 +9,7 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2591](https://github.com/ufs-community/ufs-weather-model/pull/2591) + [#2504](https://github.com/ufs-community/ufs-weather-model/pull/2504) + [#2655](https://github.com/ufs-community/ufs-weather-model/pull/2655)| Fernando          |  Dusan/Dom  |03/24 | Open | No | No |  |     |
 | [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) + [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660)| Jong      |  Dusan/Grant  | 03/25 | Open | No |Yes|   |   |
-| [#2610](https://github.com/ufs-community/ufs-weather-model/pull/2610) + [#2651](https://github.com/ufs-community/ufs-weather-model/pull/2651) | Fernando  |  Dom/Duston  | 03/26 | Open |No |No|   |      |
+| [#2610](https://github.com/ufs-community/ufs-weather-model/pull/2610) + [#2651](https://github.com/ufs-community/ufs-weather-model/pull/2651) | Fernando  |  Dom/Dustin  | 03/26 | Open |No |No|   |      |
 |  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503)| Jong  |  Soren/Dustin  | 03/11 | Open|No |Yes|   |   new baseline cases   |
 | [#2629](https://github.com/ufs-community/ufs-weather-model/pull/2629) | Fernando  |  Brian  | 03/12 | Merged |Yes |Yes|   |   Priority   |
 | [#2567](https://github.com/ufs-community/ufs-weather-model/pull/2567) | Jong  |  Lisa  | 03/13 | Open | No |Yes|   |      |
