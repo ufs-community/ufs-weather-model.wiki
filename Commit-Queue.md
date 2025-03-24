@@ -19,4 +19,4 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 | [#2642](https://github.com/ufs-community/ufs-weather-model/pull/2642) |   |  Li   | | Open | No | No|      |
-
+| [#2655](https://github.com/ufs-community/ufs-weather-model/pull/2655) |   |  Dusan   | | Open | No | No|      |
