@@ -8,7 +8,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2591](https://github.com/ufs-community/ufs-weather-model/pull/2591) + [#2504](https://github.com/ufs-community/ufs-weather-model/pull/2504)| Fernando          |  Dusan/Dom  |03/24 | Merged | No | No |  |     |
-| [#2664](https://github.com/ufs-community/ufs-weather-model/pull/2664) + [#2642](https://github.com/ufs-community/ufs-weather-model/pull/2642)| Fernando          |  Denise/Li  |03/26 | Open | No | No |  | priority    |
+| [#2664](https://github.com/ufs-community/ufs-weather-model/pull/2664) | Fernando          |  Denise  |03/26 | Open | No | No |  | priority    |
 | [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) + [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660)| Jong      |  Dusan/Grant  | 03/27 | Open | No |Yes|   |   |
 | [#2610](https://github.com/ufs-community/ufs-weather-model/pull/2610) + [#2651](https://github.com/ufs-community/ufs-weather-model/pull/2651) | Fernando  |  Dom/Dustin  | 03/28 | Open |No |No|   |      |
 |  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503)| Jong  |  Soren/Dustin  | 03/31 | Open|No |Yes|   |   new baseline cases   |
