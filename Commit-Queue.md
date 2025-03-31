@@ -8,11 +8,11 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2591](https://github.com/ufs-community/ufs-weather-model/pull/2591) + [#2504](https://github.com/ufs-community/ufs-weather-model/pull/2504)| Fernando          |  Dusan/Dom  |03/24 | Merged | No | No |  |     |
-| [#2664](https://github.com/ufs-community/ufs-weather-model/pull/2664) | Fernando          |  Denise  |03/26 | Open | No | No |  | priority    |
-| [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) + [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660)| Jong      |  Dusan/Grant  | 03/27 | Open | No |Yes|   |   |
-| [#2610](https://github.com/ufs-community/ufs-weather-model/pull/2610) + [#2651](https://github.com/ufs-community/ufs-weather-model/pull/2651) | Fernando  |  Dom/Dustin  | 03/28 | Open |No |No|   |      |
-|  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503)| Jong  |  Soren/Dustin  | 03/31 | Open|No |Yes|   |   new baseline cases   |
-| [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) | Fernando  |  Gillian  | 04/01 | Open |No |Yes|   |      |
+| [#2664](https://github.com/ufs-community/ufs-weather-model/pull/2664) | Fernando          |  Denise  |03/26 | Merged | No | No |  | priority    |
+| [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) + [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660)| Jong      |  Dusan/Grant  | 04/01 | Open | No |Yes|   |   |
+| [#2610](https://github.com/ufs-community/ufs-weather-model/pull/2610) + [#2651](https://github.com/ufs-community/ufs-weather-model/pull/2651) | Fernando  |  Dom/Dustin  | 04/02 | Open |No |No|   |      |
+|  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503)| Jong  |  Soren/Dustin  | 04/03 | Open|No |Yes|   |   new baseline cases   |
+| [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) | Fernando  |  Gillian  | 04/04 | Open |No |Yes|   |      |
 
 
 ## Planned
@@ -20,4 +20,4 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 | [#2642](https://github.com/ufs-community/ufs-weather-model/pull/2642) |   |  Li   | | Open | No | No|      |
-| [#2655](https://github.com/ufs-community/ufs-weather-model/pull/2655) |   |  Dusan   | | Open | No | No|      |
+| [#2655](https://github.com/ufs-community/ufs-weather-model/pull/2655) |  03/31 |  Dusan   | | Open | No | No|      |
