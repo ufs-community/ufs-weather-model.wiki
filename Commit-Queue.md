@@ -13,7 +13,8 @@
 | [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660)| Fernando      |  Grant  | 04/09 | Open | No |Yes|   |   |
 |  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503)| Jong  |  Soren/Dustin  | 04/10 | Open|No |Yes|   |   new baseline cases   |
 |  [#2573](https://github.com/ufs-community/ufs-weather-model/pull/2573) + [#2659](https://github.com/ufs-community/ufs-weather-model/pull/2659)| Fernando  |  Dustin/Dom  | 04/14 | Open|No |No|   |      |
-
+|  [#2661](https://github.com/ufs-community/ufs-weather-model/pull/2661) | Jong  |  Grant  | 04/15 | Open|No |Yes|   |      |
+|  [#2663](https://github.com/ufs-community/ufs-weather-model/pull/2663) | Fernando  |  Denise  | 04/16 | Open|No |Yes| New input  |      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
