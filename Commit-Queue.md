@@ -21,4 +21,4 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 | [#2642](https://github.com/ufs-community/ufs-weather-model/pull/2642) |   |  Li   | | Open | No | No|      |
-| [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) | Fernando  |  Gillian  | 04/06 | Open |No |Yes|         |
+| [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) |   |  Gillian  |  | Open |No |Yes|         |
