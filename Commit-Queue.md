@@ -7,8 +7,8 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) | Jong      |  Dusan  | 04/02 | Open | No |Yes|   |   |
-| [#2682](https://github.com/ufs-community/ufs-weather-model/pull/2682) | Fernando  |  Wen    | 04/07 | Open | No |Yes|   | High priority  |
+| [#2595](https://github.com/ufs-community/ufs-weather-model/pull/2595) | Jong      |  Dusan  | 04/02 | Merged | No |Yes|   |   |
+| [#2682](https://github.com/ufs-community/ufs-weather-model/pull/2682) | Fernando  |  Wen    | 04/07 | Merged | No |Yes|   | High priority  |
 | [#2655](https://github.com/ufs-community/ufs-weather-model/pull/2655) | Jong      |  Dusan  | 04/08 | Open | No | No|   |   hot fix     |
 | [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660)| Fernando      |  Grant  | 04/09 | Open | No |Yes|   |   |
 |  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503)| Jong  |  Soren/Dustin  | 04/10 | Open|No |Yes|   |   new baseline cases   |
