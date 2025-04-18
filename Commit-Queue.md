@@ -22,7 +22,7 @@
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|      |
+| [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 | [#2642](https://github.com/ufs-community/ufs-weather-model/pull/2642) |   |  Li   | | Open | No | No|      |
 | [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) |   |  Gillian  |  | Open |No |Yes|         |
