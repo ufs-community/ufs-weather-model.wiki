@@ -14,7 +14,6 @@
 |  [#2695](https://github.com/ufs-community/ufs-weather-model/pull/2695) + [#2659](https://github.com/ufs-community/ufs-weather-model/pull/2659) | Jong  |  Denise/Dom  | 04/15 | Merged|No |No|   |      |
 |  [#2697](https://github.com/ufs-community/ufs-weather-model/pull/2697) | Jong  |  Jiande  | 04/16 | Open|No |Yes|   |   Urgent   |
 |  [#2698](https://github.com/ufs-community/ufs-weather-model/pull/2698) + [#2674](https://github.com/ufs-community/ufs-weather-model/pull/2674) | Fernando  |  Denise/Daniel  | 04/18 | Open|No |No|   |   High priority   |
-
 |  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) | Jong  |  Soren/Dustin  | 04/21 | Open|No |Yes|   |   new baseline cases   |
 |  [#2573](https://github.com/ufs-community/ufs-weather-model/pull/2573) | Fernando  |  Dustin  | 04/22 | Open|No |No|   |      |
 |  [#2661](https://github.com/ufs-community/ufs-weather-model/pull/2661) | Jong  |  Grant  | 04/23 | Open|No |Yes|   |      |
