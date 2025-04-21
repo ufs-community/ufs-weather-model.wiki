@@ -8,11 +8,12 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 |  [#2697](https://github.com/ufs-community/ufs-weather-model/pull/2697) | Jong  |  Jiande  | 04/16 | Merged|No |Yes|   |   Urgent   |
-|  [#2698](https://github.com/ufs-community/ufs-weather-model/pull/2698) + [#2674](https://github.com/ufs-community/ufs-weather-model/pull/2674) | Fernando  |  Denise/Daniel  | 04/18 | Open|No |No|   |   High priority   |
-|  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) | Jong  |  Soren/Dustin  | 04/21 | Open|No |Yes|   |   new baseline cases   |
-|  [#2573](https://github.com/ufs-community/ufs-weather-model/pull/2573) | Fernando  |  Dustin  | 04/22 | Open|No |No|   |      |
-|  [#2661](https://github.com/ufs-community/ufs-weather-model/pull/2661) | Jong  |  Grant  | 04/23 | Open|No |Yes|   |      |
-|  [#2663](https://github.com/ufs-community/ufs-weather-model/pull/2663) | Fernando  |  Denise  | 04/24 | Open|Yes|Yes|   |      |
+|  [#2698](https://github.com/ufs-community/ufs-weather-model/pull/2698) + [#2674](https://github.com/ufs-community/ufs-weather-model/pull/2674) | Fernando  |  Denise/Daniel  | 04/18 | Merged|No |No|   |   High priority   |
+|  [#2604](https://github.com/ufs-community/ufs-weather-model/pull/2604) + [#2708](https://github.com/ufs-community/ufs-weather-model/pull/2708) | Jong  |  Soren/Dusan  | 04/21 | Open|No |No|   |      |
+|  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) | Fernando  |  Dustin  | 04/22 | Open|No |Yes|   |  New baseline cases    |
+|  [#2573](https://github.com/ufs-community/ufs-weather-model/pull/2573) | Fernando  |  Dustin  | 04/23 | Open|No |No|   |      |
+|  [#2661](https://github.com/ufs-community/ufs-weather-model/pull/2661) | Jong  |  Grant  | 04/24 | Open|No |Yes|   |      |
+|  [#2663](https://github.com/ufs-community/ufs-weather-model/pull/2663) | Fernando  |  Denise  | 04/25 | Open|Yes|Yes|   |      |
 |  [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong  |  Nick  | 04/28 | Open|No|Yes|   |  new cases    |
 |  [#2700](https://github.com/ufs-community/ufs-weather-model/pull/2700) | Fernando  |  Ming  | 04/29 | Open|No|No|   |      |
 
