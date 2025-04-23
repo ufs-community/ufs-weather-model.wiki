@@ -14,8 +14,6 @@
 |  [#2573](https://github.com/ufs-community/ufs-weather-model/pull/2573) | Fernando  |  Dustin  | 04/23 | Open|No |No|   |      |
 |  [#2661](https://github.com/ufs-community/ufs-weather-model/pull/2661) | Jong  |  Grant  | 04/24 | Open|No |Yes|   |      |
 |  [#2663](https://github.com/ufs-community/ufs-weather-model/pull/2663) | Fernando  |  Denise  | 04/25 | Open|Yes|Yes|   |      |
-|  [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong  |  Nick  | 04/28 | Open|No|Yes|   |  new cases    |
-|  [#2700](https://github.com/ufs-community/ufs-weather-model/pull/2700) | Fernando  |  Ming  | 04/29 | Open|No|No|   |      |
 
 
 ## Planned
