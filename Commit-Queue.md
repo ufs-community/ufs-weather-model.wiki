@@ -12,7 +12,7 @@
 |  [#2663](https://github.com/ufs-community/ufs-weather-model/pull/2663) | Fernando  |  Denise  | 05/02 | Open|Yes|Yes|   |      |
 | [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) | Jong  |  Gillian  |  | Open |No |Yes|   |      |
 | [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  |  | Open |Yes |Yes|   |      |
-
+| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Jong  |  Dwesl  |  | Open |No |No|   |      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
