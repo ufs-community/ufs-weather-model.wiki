@@ -8,25 +8,25 @@ Note that EPIC program support for Jet is ending. See the announcement [here](ht
 | Platform  | Responsibility for tests | Test coverage | Status |
 | ----------| ------------------------ | ------------- | ------ |
 | NOAA WCOSS2 with default Intel 19 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Hera** with default Intel 2022 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Hera** with default Intel 2021.5.0 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hera** with GNU 13.3.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hercules** with default Intel 2021.9.0 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hercules** with GNU 12.2.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Gaea (C5)** with default Intel 2023.1.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Jet** with default Intel 2022 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
-| MSU **Orion** with default Intel 2022 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Gaea (C5)** with default Intel 2023.2.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Gaea (C6)** with default Intel 2023.2.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+| MSU **Orion** with default Intel 2021.9.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
 | NCAR CISL **Derecho** with default Intel 2021.10.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | AWS with docker container using GNU 9.3.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 
 # Status of supported software library stack 
-| Platforms   | WCOSS2          | Hera           | Hercules     | Gaea             | Jet           | Orion      | Derecho            | AWS   |
-| :---        | :---            | :---           | :---         | :---             | :---          | :---       | :---               | :---  |
-| Compiler    |Intel 19.1.3.304 | Intel 2021.5.0 | Intel 2021.9.0 | Intel 2023.2.0 |Intel 2021.5.0|intel 2021.9.0|intel 2021.10.0    | GNU 9.3.0 |
-| MPI         |cray mpich 8.1.12| impi 2021.5.1  | impi 2021.9.0| Cray MPICH 8.1.25|impi 2021.5.1 |impi 2021.9.0 | cray-mpich 8.1.25 |      |
-| Python      |                 | 3.9.2          | 3.9.12       | 3.9.12           |3.10.8        |3.9.7         |  3.10.8    |             |      
-| Compiler    |                 |  GNU 13.3.0    | GNU 12.2.0   |                  |              |              |            |             |  
-| MPI         |                 |  openmpi 4.1.6 | mvapich2 2.3.7|                 |              |              |            |             |      
-| Python       |                |  3.9.2         |              |                  |              |              |            |             |  
+| Platforms   | WCOSS2          | Hera           | Hercules     | Gaea             | Orion      | Derecho            | AWS   |
+| :---        | :---            | :---           | :---         | :---             | :---       | :---               | :---  |
+| Compiler    |Intel 19.1.3.304 | Intel 2021.5.0 | Intel 2021.9.0 | Intel 2023.2.0 |intel 2021.9.0|intel 2021.10.0    | GNU 9.3.0 |
+| MPI         |cray mpich 8.1.12| impi 2021.5.1  | impi 2021.9.0| Cray MPICH 8.1.25|impi 2021.9.0 | cray-mpich 8.1.25 |      |
+| Python      |                 | 3.9.2          | 3.9.12       | 3.9.12           |3.9.7         |  3.10.8    |             |      
+| Compiler    |                 |  GNU 13.3.0    | GNU 12.2.0   |                  |              |            |             |  
+| MPI         |                 |  openmpi 4.1.6 | mvapich2 2.3.7|                 |              |            |             |      
+| Python       |                |  3.9.2         |              |                  |              |            |             |  
 
 
 | Platforms   | WCOSS2   | ufs_common: Hera/Gaea/Jet/Orion/Cheyenne/AWS       |
