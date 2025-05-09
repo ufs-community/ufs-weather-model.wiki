@@ -11,9 +11,9 @@
 | [#2690](https://github.com/ufs-community/ufs-weather-model/pull/2690) | Jong  |  Denise  | 05/05 | Merged |No |Yes|   | Priority     |
 | [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) | Jong  |  Gillian  | 05/06 | Merged |No |No|   |   Priority   |
 |  [#2663](https://github.com/ufs-community/ufs-weather-model/pull/2663) | Fernando  |  Denise  | 05/07 | Merged|Yes|Yes|   |      |
-| [#2717](https://github.com/ufs-community/ufs-weather-model/pull/2717) +  [#2729](https://github.com/ufs-community/ufs-weather-model/pull/2729) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |  Jong  |  Daniel/Jiande/Dustin  | 05/09 | Open |No |Yes|   | priority: MOM6 hash fix, adds gfdl-mp v3 new cases     |
+| [#2729](https://github.com/ufs-community/ufs-weather-model/pull/2729) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |  Jong  |  Jiande/Dustin  | 05/09 | Open |No |Yes|   | priority: MOM6 hash fix, adds gfdl-mp v3 new cases     |
 | [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 05/14 | Open |Yes |Yes|   |      |
-| [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong |  Nick  | 05/15 | Open |Yes |Yes|   |      |
+| [#2717](https://github.com/ufs-community/ufs-weather-model/pull/2717) + [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong |  Daniel/Nick  | 05/15 | Open |Yes |Yes|   |      |
 | [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 05/16 | Open |No |Yes|   |      |
 
 ## Planned
