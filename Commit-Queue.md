@@ -11,12 +11,15 @@
 | [#2690](https://github.com/ufs-community/ufs-weather-model/pull/2690) | Jong  |  Denise  | 05/05 | Merged |No |Yes|   | Priority     |
 | [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) | Jong  |  Gillian  | 05/06 | Merged |No |No|   |   Priority   |
 |  [#2663](https://github.com/ufs-community/ufs-weather-model/pull/2663) | Fernando  |  Denise  | 05/07 | Open|Yes|Yes|   |      |
-| [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 05/08 | Open |Yes |Yes|   |      |
-| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Jong  |  Dwesl  | 05/12 | Open |No |No|   |      |
+| [#2717](https://github.com/ufs-community/ufs-weather-model/pull/2717) +  [#2729](https://github.com/ufs-community/ufs-weather-model/pull/2729) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |  Jong  |  Daniel/Jiande/Dustin  | 05/09 | Open |No |Yes|   | adds gfdl-mp v3 new cases     |
+| [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 05/14 | Open |Yes |Yes|   |      |
+| [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong |  Nick  | 05/15 | Open |Yes |Yes|   |      |
+| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 05/16 | Open |No |No|   |      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
-|  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  to confirm fixes  |
+|  [#2694](https://github.com/ufs-community/ufs-weather-model/pull/2694) |   |  Natalie  |  | Open|No |No|  Priority  |
+|  [#2693](https://github.com/ufs-community/ufs-weather-model/pull/2693) |   |  Cameron  |  | Open|No |No|  Priority  |
