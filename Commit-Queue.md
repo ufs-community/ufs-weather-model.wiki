@@ -14,7 +14,7 @@
 | [#2717](https://github.com/ufs-community/ufs-weather-model/pull/2717) +  [#2729](https://github.com/ufs-community/ufs-weather-model/pull/2729) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |  Jong  |  Daniel/Jiande/Dustin  | 05/09 | Open |No |Yes|   | adds gfdl-mp v3 new cases     |
 | [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 05/14 | Open |Yes |Yes|   |      |
 | [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong |  Nick  | 05/15 | Open |Yes |Yes|   |      |
-| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 05/16 | Open |No |No|   |      |
+| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 05/16 | Open |No |Yes|   |      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
