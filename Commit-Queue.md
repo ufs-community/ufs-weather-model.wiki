@@ -7,19 +7,17 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-|  [#2715](https://github.com/ufs-community/ufs-weather-model/pull/2715) + [#2721](https://github.com/ufs-community/ufs-weather-model/pull/2721)| Fernando  |  Denise/Dusan  | 05/01 | Merged|No|No|   |   Priority   |
-| [#2690](https://github.com/ufs-community/ufs-weather-model/pull/2690) | Jong  |  Denise  | 05/05 | Merged |No |Yes|   | Priority     |
-| [#2633](https://github.com/ufs-community/ufs-weather-model/pull/2633) | Jong  |  Gillian  | 05/06 | Merged |No |No|   |   Priority   |
-|  [#2663](https://github.com/ufs-community/ufs-weather-model/pull/2663) | Fernando  |  Denise  | 05/07 | Merged|Yes|Yes|   |      |
-| [#2729](https://github.com/ufs-community/ufs-weather-model/pull/2729) + [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |  Jong  |  Jiande/Dustin  | 05/09 | Open |No |Yes|   | priority: MOM6 hash fix, adds gfdl-mp v3 new cases     |
-| [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 05/14 | Open |Yes |Yes|   |      |
-| [#2717](https://github.com/ufs-community/ufs-weather-model/pull/2717) + [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong |  Daniel/Nick  | 05/15 | Open |Yes |Yes|   |      |
-| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 05/16 | Open |No |Yes|   |      |
+| [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 05/17 | Open |Yes |Yes|   |      |
+| [#2727](https://github.com/ufs-community/ufs-weather-model/pull/2727) + [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong |  Daniel/Nick  | 05/18 | Open |Yes |Yes|   |      |
+| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 05/19 | Open |No |Yes|   |      |
+| [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) | Jong  |  Ted  | 05/20 | Open |Yes |Yes|   |      |
+| [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 05/21 | Open |No |Yes|   |      |
+| [#2737](https://github.com/ufs-community/ufs-weather-model/pull/2737) | Fernando  |  Jessica  | 05/23 | Open |No |Yes|   |      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
-|  [#2694](https://github.com/ufs-community/ufs-weather-model/pull/2694) |   |  Natalie  |  | Open|No |No|  Priority  |
-|  [#2693](https://github.com/ufs-community/ufs-weather-model/pull/2693) |   |  Cameron  |  | Open|No |No|  Priority  |
+|  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases  |
+|  [#2693](https://github.com/ufs-community/ufs-weather-model/pull/2693) |  05/16 |  Cameron  |  | Open|No |No|  Priority  |
