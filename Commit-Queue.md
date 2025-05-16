@@ -11,7 +11,7 @@
 | [#2727](https://github.com/ufs-community/ufs-weather-model/pull/2727) + [#2691](https://github.com/ufs-community/ufs-weather-model/pull/2691) | Jong |  Daniel/Nick  | 05/18 | Open |Yes |Yes|   |      |
 | [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 05/19 | Open |No |Yes|   |      |
 | [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) | Jong  |  Ted  | 05/20 | Open |Yes |Yes|   |      |
-| [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 05/21 | Open |No |Yes|   |      |
+| [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 05/21 | Open |Yes |Yes|   |      |
 | [#2737](https://github.com/ufs-community/ufs-weather-model/pull/2737) | Fernando  |  Jessica  | 05/23 | Open |No |No|   |      |
 
 ## Planned
