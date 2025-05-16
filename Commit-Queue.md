@@ -20,4 +20,4 @@
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 |  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases  |
-|  [#2693](https://github.com/ufs-community/ufs-weather-model/pull/2693) |  05/16 |  Cameron  |  | Open|No |No|  Priority  |
+|  [#2693](https://github.com/ufs-community/ufs-weather-model/pull/2693) |  05/16 |  Cameron  |  | Open|Yes |Yes|  Priority, add a new case on tests-dev  |
