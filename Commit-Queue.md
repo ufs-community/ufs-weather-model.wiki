@@ -12,7 +12,7 @@
 | [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 05/19 | Open |No |Yes|   |      |
 | [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) | Jong  |  Ted  | 05/20 | Open |Yes |Yes|   |      |
 | [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 05/21 | Open |Yes |Yes|   |      |
-| [#2737](https://github.com/ufs-community/ufs-weather-model/pull/2737) | Fernando  |  Jessica  | 05/23 | Open |No |No|   |      |
+| [#2737](https://github.com/ufs-community/ufs-weather-model/pull/2737) | Fernando  |  Jessica  | 05/23 | Open |No |No|   |   GSFv17 priority   |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
@@ -21,3 +21,7 @@
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 |  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases  |
 |  [#2693](https://github.com/ufs-community/ufs-weather-model/pull/2693) |  Jong |  Cameron  | 05/16 | Open|Yes |Yes|  Priority, add a new case on tests-dev  |
+|  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) |   |  Weizhong  |  | Open|No |Yes|  GSFv17 Priority  |
+|  [#2730](https://github.com/ufs-community/ufs-weather-model/pull/2730) |   |  Xiaqiong  |  | Open|No |Yes|  GSFv17 Priority  |
+|  [#2739](https://github.com/ufs-community/ufs-weather-model/pull/2739) |   |  Christian  |  | Open|No |No|  GSFv17 Priority  |
+
