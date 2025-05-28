@@ -24,7 +24,7 @@
 |  [#2693](https://github.com/ufs-community/ufs-weather-model/pull/2693) |  Jong |  Cameron  |  | Merged |Yes |Yes|  Priority, add a new case on tests-dev  |
 |  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) |   |  Weizhong  | 05/29 | Open|No |Yes|  GSFv17 Priority, debugging on-going  |
 |  [#2730](https://github.com/ufs-community/ufs-weather-model/pull/2730) |   |  Xiaqiong  | 05/30 | Open|No |Yes|  GSFv17 Priority  |
-|  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) |   |  Rhae-sung  |  | Open|No |Yes|  GSFv17 Priority  |
+|  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) |   |  Ruiyu  |  | Open|No |Yes|  GSFv17 Priority  |
 |  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) |   |  Rhae-sung  |  | Open|No |Yes|  GSFv17 Priority  |
 |  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) |   |             |  | Open|No |Yes|  Hafs Priority  |
 
