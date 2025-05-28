@@ -23,7 +23,7 @@
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 |  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases, fix was applied  |
 |  [#2693](https://github.com/ufs-community/ufs-weather-model/pull/2693) |  Jong |  Cameron  |  | Merged |Yes |Yes|  Priority, add a new case on tests-dev  |
-|  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) |   |  Weizhong  |  | Open|No |Yes|  GSFv17 Priority  |
+|  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) |   |  Weizhong  |  | Open|No |Yes|  GSFv17 Priority, debugging on-going  |
 |  [#2730](https://github.com/ufs-community/ufs-weather-model/pull/2730) |   |  Xiaqiong  |  | Open|No |Yes|  GSFv17 Priority  |
 
 
