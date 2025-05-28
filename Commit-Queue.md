@@ -7,7 +7,6 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2737](https://github.com/ufs-community/ufs-weather-model/pull/2737)  | Fernando  |  Jessica  |  | Merged |No |No|   |   GSFv17 priority, final update is underway  |
 |  [#2739](https://github.com/ufs-community/ufs-weather-model/pull/2739) | Jong  |  Christian  | 05/28 | Open|No |Yes| | GSFv17 Priority, final review is underway  |
 | [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 06/05 | Open |Yes |Yes|   |   fix is done   |
 | [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 06/06 | Open |No |Yes|   |      |
