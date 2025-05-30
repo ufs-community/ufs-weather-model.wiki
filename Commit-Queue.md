@@ -25,6 +25,6 @@
 |  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) |   |  Ruiyu  |  | Open|No |Yes|  GSFv17 Priority  |
 |  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) |   |  Rhae-sung  |  | Open|No |Yes|  GSFv17 Priority  |
 |  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) |   |  Bin           |  | Open|No |No|  Hafs Priority  |
-|  [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) |   |  Jiande           |  | Open|No |Yes|  Priority  |
-|  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           |  | Open|No |Yes|  Priority  |
+|  [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) |   |  Jiande           |  | Open|No |No|  Priority  |
+|  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           |  | Open|No |Yes|  GFSv17 Priority  |
 
