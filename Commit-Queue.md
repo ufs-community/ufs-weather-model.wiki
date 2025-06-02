@@ -8,8 +8,8 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 |  [#2739](https://github.com/ufs-community/ufs-weather-model/pull/2739) | Jong  |  Christian  | 05/28 | Open|No |Yes| | GSFv17 Priority, final review is underway  |
-| [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 06/09 | Open |Yes |Yes|   |   fix is done   |
-| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 06/10 | Open |No |Yes|   |      |
+| [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Fernando  |  Anning  | 06/10 | Open |Yes |Yes|   |   fix is done   |
+| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 06/11 | Open |No |Yes|   |      |
 | [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) | Jong  |  Ted  | 06/11 | Open |Yes |Yes|   |      |
 | [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 06/12 | Open |Yes |Yes|   |      |
 
@@ -20,11 +20,11 @@
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 |  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases, fix was applied  |
-|  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) |   |  Weizhong  | 05/29 | Open|No |Yes|  GSFv17 Priority  |
-|  [#2730](https://github.com/ufs-community/ufs-weather-model/pull/2730) |   |  Xiaqiong  | 05/30 | Open|No |Yes|  GSFv17 Priority  |
-|  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) |   |  Ruiyu  |  | Open|No |Yes|  GSFv17 Priority  |
-|  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) |   |  Rhae-sung  |  | Open|No |Yes|  GSFv17 Priority  |
-|  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) |   |  Bin           |  | Open|No |No|  Hafs Priority  |
-|  [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) |   |  Jiande           |  | Open|No |No|  Priority  |
+|  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) |   |  Weizhong  | 06/02 | Open|No |Yes|  GSFv17 Priority  |
+|  [#2730](https://github.com/ufs-community/ufs-weather-model/pull/2730) |   |  Xiaqiong  | 06/03 | Open|No |Yes|  GSFv17 Priority  |
+|  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) |   |  Ruiyu  | 06/04  | Open|No |Yes|  GSFv17 Priority  |
+|  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) |   |  Rhae-sung  | 06/05 | Open|No |Yes|  GSFv17 Priority  |
+|  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) |   |  Bin           | 06/06 | Open|No |No|  Hafs Priority  |
+|  [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) |   |  Jiande           | 06/09 | Open|No |No|  Priority  |
 |  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           |  | Open|No |Yes|  GFSv17 Priority  |
 
