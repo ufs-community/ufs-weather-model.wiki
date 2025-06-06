@@ -20,7 +20,7 @@
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 |  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases, fix was applied  |
-|  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) | Fernando  |  Weizhong  | 06/02 | Open|No |Yes|  GSFv17 Priority  |
+|  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) | Fernando  |  Weizhong  | 06/02 | Merged|No |Yes|  GSFv17 Priority  |
 |  [#2730](https://github.com/ufs-community/ufs-weather-model/pull/2730) | Chad  |  Xiaqiong  | 06/06 | Open|No |Yes|  GSFv17 Priority  |
 |  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) | Fernado  |  Ruiyu  | 06/09  | Open|No |Yes|  GSFv17 Priority  |
 |  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) | Chad  |  Rhae-sung  | 06/10 | Open|No |Yes|  GSFv17 Priority  |
