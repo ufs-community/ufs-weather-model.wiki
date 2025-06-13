@@ -21,10 +21,10 @@
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 |  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases, fix was applied  |
 |  [#2723](https://github.com/ufs-community/ufs-weather-model/pull/2723) | Fernando  |  Weizhong  | 06/02 | Merged|No |Yes|  GSFv17 Priority  |
-|  [#2730](https://github.com/ufs-community/ufs-weather-model/pull/2730) | Chad  |  Xiaqiong  | 06/06 | Open|No |Yes|  GSFv17 Priority  |
-|  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) | Fernado  |  Ruiyu  | 06/09  | Open|No |Yes|  GSFv17 Priority  |
-|  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) | Chad  |  Rhae-sung  | 06/10 | Open|No |Yes|  GSFv17 Priority  |
-|  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) | Fernado  |  Bin           | 06/11 | Open|No |No|  Hafs Priority  |
-|  [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) |   |  Jiande           | 06/12 | Open|No |No|  Priority  |
+|  [#2730](https://github.com/ufs-community/ufs-weather-model/pull/2730) | Chad  |  Xiaqiong  | 06/06 | Merged|No |Yes|  GSFv17 Priority  |
+|  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) | Fernado  |  Ruiyu  | 06/12  | Open|No |Yes|  GSFv17 Priority  |
+|  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) | Chad  |  Rhae-sung  | 06/13-6/16 | Open|No |Yes|  GSFv17 Priority  |
+|  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) | Fernado  |  Bin           | 06/17 | Open|No |No|  Hafs Priority  |
+|  [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) |   |  Jiande           | 06/18 | Open|No |No|  Priority  |
 |  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           |  | Open|No |Yes|  GFSv17 Priority  |
 
