@@ -25,6 +25,6 @@
 |  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) | Fernado  |  Ruiyu  | 06/12  | Open|No |Yes|  GSFv17 Priority  |
 |  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) | Chad  |  Rhae-sung  | 06/13-6/16 | Open|No |Yes|  GSFv17 Priority  |
 |  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) | Fernado  |  Bin           | 06/17 | Open|No |No|  Hafs Priority  |
-|  [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) |   |  Jiande           | 06/18 | Open|No |No|  Priority  |
-|  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           |  | Open|No |Yes|  GFSv17 Priority  |
+|  [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) |   |  Jiande           | 06/17-06/18 | Open|No |No|  Priority  |
+|  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           | 06/19 | Open|No |Yes|  GFSv17 Priority  |
 
