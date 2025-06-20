@@ -25,5 +25,5 @@
 |  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           | 06/24 | Open|No |Yes|  GFSv17 Priority  |
 |  [#2650](https://github.com/ufs-community/ufs-weather-model/pull/2650)  |   |  Ratko           | 06/26 | Open|No |Yes| S.S-1.9.2 update   |
 |  [#2777](https://github.com/ufs-community/ufs-weather-model/pull/2777) +  [#2779](https://github.com/ufs-community/ufs-weather-model/pull/2779)|   |  Nick/Daniel           | 06/27 | Open|No |No|  CMEPS bug fix  |
-|  [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444)  |   |  Cameron           | 06/28 | Open|No |Yes| URSA on-boarding   |
+|  [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444)  |   |  Cameron           | 06/30 | Open|No |Yes| URSA on-boarding   |
 
