@@ -7,10 +7,10 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Jong  |  Anning  | 07/01 | Open |Yes |Yes|   |   fix is done   |
-| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 07/02 | Open |No |Yes|   |      |
-| [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) | Jong  |  Ted  | 07/03 | Open |Yes |Yes|   |      |
-| [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 07/07 | Open |Yes |Yes|   |      |
+| [#2684](https://github.com/ufs-community/ufs-weather-model/pull/2684) | Jong  |  Anning  | 07/07 | Open |Yes |Yes|   |   fix is done   |
+| [#2707](https://github.com/ufs-community/ufs-weather-model/pull/2707) | Fernando  |  Dwesl  | 07/08 | Open |No |Yes|   |      |
+| [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) | Jong  |  Ted  | 07/09 | Open |Yes |Yes|   |      |
+| [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 07/10 | Open |Yes |Yes|   |      |
 
 
 ## Planned
@@ -19,11 +19,8 @@
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 |  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases, fix was applied  |
-|  [#2747](https://github.com/ufs-community/ufs-weather-model/pull/2747) | Fernado  |  Ruiyu  | 06/12  | Merged|No |Yes|  GSFv17 Priority  |
-|  [#2752](https://github.com/ufs-community/ufs-weather-model/pull/2752) | Chad  |  Rhae-sung  | 06/20 | Merged|No |Yes|  GSFv17 Priority  |
-|  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) +  [#2763](https://github.com/ufs-community/ufs-weather-model/pull/2763) + [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) +  [#2761](https://github.com/ufs-community/ufs-weather-model/pull/2761)| Fernado  |  Bin/Weiguo/Jiande/Neil           | 06/23 | Open|No |No|  High Priority  |
-|  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           | 06/24 | Open|No |Yes|  GFSv17 Priority  |
-|  [#2650](https://github.com/ufs-community/ufs-weather-model/pull/2650)  |   |  Ratko           | 06/26 | Open|No |Yes| S.S-1.9.2 update   |
-|  [#2777](https://github.com/ufs-community/ufs-weather-model/pull/2777) +  [#2779](https://github.com/ufs-community/ufs-weather-model/pull/2779)|   |  Nick/Daniel           | 06/27 | Open|No |No|  CMEPS bug fix  |
-|  [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444)  |   |  Cameron           | 06/30 | Open|No |Yes| URSA on-boarding   |
-
+|  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) +  [#2763](https://github.com/ufs-community/ufs-weather-model/pull/2763) + [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) +  [#2761](https://github.com/ufs-community/ufs-weather-model/pull/2761)| Fernado  |  Bin/Weiguo/Jiande/Neil           | 06/26 | Open|No |No|  High Priority  |
+|  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           | 06/27-6/30 | Open|No |Yes|  GFSv17 Priority  |
+|  [#2650](https://github.com/ufs-community/ufs-weather-model/pull/2650)  |   |  Ratko           | 07/01 | Open|No |Yes| S.S-1.9.2 update   |
+|  [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444)  |   |  Cameron           | 07/02 | Open|No |Yes| URSA on-boarding   |
+|  [#2777](https://github.com/ufs-community/ufs-weather-model/pull/2777) +  [#2779](https://github.com/ufs-community/ufs-weather-model/pull/2779)|   |  Nick/Daniel           | 07/03 | Open|No |No|  CMEPS bug fix  |
