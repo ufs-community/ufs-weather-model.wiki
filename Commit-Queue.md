@@ -19,8 +19,8 @@
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   | | Open | No | Yes|      |
 |  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |  | Open|No |Yes|  Add new cases, fix was applied  |
-|  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) +  [#2763](https://github.com/ufs-community/ufs-weather-model/pull/2763) + [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) +  [#2761](https://github.com/ufs-community/ufs-weather-model/pull/2761)| Fernado  |  Bin/Weiguo/Jiande/Neil           | 06/26 | Open|No |No|  High Priority  |
-|  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           | 06/27-6/30 | Open|No |Yes|  GFSv17 Priority  |
+|  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) +  [#2763](https://github.com/ufs-community/ufs-weather-model/pull/2763) + [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) +  [#2761](https://github.com/ufs-community/ufs-weather-model/pull/2761)| Fernado  |  Bin/Weiguo/Jiande/Neil           | 06/26 | Merged|No |No|  High Priority  |
+|  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           | 06/27-6/30 | Merged|No |Yes|  GFSv17 Priority  |
 |  [#2650](https://github.com/ufs-community/ufs-weather-model/pull/2650)  |   |  Ratko           | 07/01 | Open|No |Yes| S.S-1.9.2 update   |
 |  [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444)  |   |  Cameron           | 07/02 | Open|No |Yes| URSA on-boarding   |
 |  [#2777](https://github.com/ufs-community/ufs-weather-model/pull/2777) +  [#2779](https://github.com/ufs-community/ufs-weather-model/pull/2779)|   |  Nick/Daniel           | 07/03 | Open|No |No|  CMEPS bug fix  |
