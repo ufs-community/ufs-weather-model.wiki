@@ -22,6 +22,6 @@
 |  [#2734](https://github.com/ufs-community/ufs-weather-model/pull/2734) +  [#2763](https://github.com/ufs-community/ufs-weather-model/pull/2763) + [#2757](https://github.com/ufs-community/ufs-weather-model/pull/2757) +  [#2761](https://github.com/ufs-community/ufs-weather-model/pull/2761)| Fernado  |  Bin/Weiguo/Jiande/Neil           | 06/26 | Merged|No |No|  High Priority  |
 |  [#2624](https://github.com/ufs-community/ufs-weather-model/pull/2624) |   |  Denise           | 06/27-6/30 | Merged|No |Yes|  GFSv17 Priority  |
 |  [#2650](https://github.com/ufs-community/ufs-weather-model/pull/2650)  |   |  Ratko           | 07/01 | Merged|No |Yes| S.S-1.9.2 update   |
-|  [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444)  |   |  Cameron           | 07/02 | Merged|No |Yes| URSA on-boarding   |
+|  [#2471](https://github.com/ufs-community/ufs-weather-model/pull/2471)  |   |  Cameron           | 07/02 | Merged|No |Yes| URSA on-boarding   |
 |  [#2777](https://github.com/ufs-community/ufs-weather-model/pull/2777) +  [#2779](https://github.com/ufs-community/ufs-weather-model/pull/2779)|   |  Nick/Daniel           | 07/07 | Open|No |No|  CMEPS bug fix  |
 |  [#2790](https://github.com/ufs-community/ufs-weather-model/pull/2790) +  [#2740](https://github.com/ufs-community/ufs-weather-model/pull/2740) +  [#2714](https://github.com/ufs-community/ufs-weather-model/pull/2714)|   |  Grant/Sam/Nick           | 07/09 | Open|No |No|  Physics combined PRs  |
