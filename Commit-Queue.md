@@ -18,6 +18,5 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2630](https://github.com/ufs-community/ufs-weather-model/pull/2630) |   |  Patrick   |7/15 | Open | No | Yes|      |
-|  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |7/14  | Open|No |Yes|  Add new cases, fix was applied  |
-|  [#2777](https://github.com/ufs-community/ufs-weather-model/pull/2777) +  [#2779](https://github.com/ufs-community/ufs-weather-model/pull/2779)|   |  Nick/Daniel           | 07/07 | Merged|No |No|  CMEPS bug fix  |
+|  [#2503](https://github.com/ufs-community/ufs-weather-model/pull/2503) |   |  Dustin  |7/14  | Open|No |Yes|  Add new cases, hafs priority  |
 |  [#2790](https://github.com/ufs-community/ufs-weather-model/pull/2790) +  [#2740](https://github.com/ufs-community/ufs-weather-model/pull/2740) +  [#2714](https://github.com/ufs-community/ufs-weather-model/pull/2714)|   |  Grant/Sam/Nick           | 07/09 | Open|No |No|  Physics combined PRs  |
