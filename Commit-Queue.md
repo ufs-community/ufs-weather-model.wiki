@@ -20,3 +20,4 @@
 | [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) |   |  Dustin   | | Open | Yes | Yes|   new input and case   |
 | [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) |   |  Daniel   | | Open | No | Yes|      |
 | [#2796](https://github.com/ufs-community/ufs-weather-model/pull/2796) |   |  Denise   | | Open | No | No|      |
+| [#2819](https://github.com/ufs-community/ufs-weather-model/pull/2819) |   |  Ben   | | Open | Yes | Yes|      |
