@@ -7,10 +7,10 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) | Jong  |  Ted  | 07/18 | Open |Yes |Yes|   |      |
-| [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 07/22 | Open |Yes |Yes|   |      |
-| [#2753](https://github.com/ufs-community/ufs-weather-model/pull/2753) | Jong  |  Dusan  | 07/23 | Open |No |Yes|   |      |
-| [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) | Jong  |  Ming  | 07/25 | Open |Yes |Yes|   |      |
+| [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) | Jong  |  Ted  | 07/24 | Open |Yes |Yes|   |      |
+| [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) | Fernando  |  Denise  | 07/25 | Open |Yes |Yes|   |      |
+| [#2753](https://github.com/ufs-community/ufs-weather-model/pull/2753) | Jong  |  Dusan  | 07/29 | Open |No |Yes|   |      |
+| [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) | Jong  |  Ming  | 07/30 | Open |Yes |Yes|   |      |
 
 
 ## Planned
@@ -20,4 +20,4 @@
 | [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) |   |  Dustin   | | Open | Yes | Yes|   new input and case   |
 | [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) |   |  Daniel   | | Open | No | Yes|      |
 | [#2796](https://github.com/ufs-community/ufs-weather-model/pull/2796) |   |  Denise   | | Open | No | No|      |
-| [#2819](https://github.com/ufs-community/ufs-weather-model/pull/2819) |   |  Ben   | | Open | Yes | Yes|      |
+| [#2819](https://github.com/ufs-community/ufs-weather-model/pull/2819) | 07/28  |  Ben   | | Open | Yes | Yes|   priority   |
