@@ -14,7 +14,8 @@
 | [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) | Fernando  |  Dustin   | 7/30 | Open | Yes | Yes|  |  new input and case, MPAS   |
 | [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) | Jong  |  Daniel   | 8/1 | Open | No | Yes|   |   |
 | [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) | Fernando  |  Ming  | 08/04 | Open |Yes |Yes|   |      |
-
+| [#2818](https://github.com/ufs-community/ufs-weather-model/pull/2818) | Jong  |  Dusan  | 08/05 | Open |No |No|   |      |
+| [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 08/06 | Open |No |Yes|   |   bug fixes ww3 parallel field output   |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
