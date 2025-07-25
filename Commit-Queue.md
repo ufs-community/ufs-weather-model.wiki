@@ -9,9 +9,11 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2733](https://github.com/ufs-community/ufs-weather-model/pull/2733) + [#2796](https://github.com/ufs-community/ufs-weather-model/pull/2796)| Fernando  |  Denise  | 07/25 | Open |Yes |Yes|   |      |
 | [#2819](https://github.com/ufs-community/ufs-weather-model/pull/2819) | Jong  |  Barry  | 07/26-7/27 | Open |Yes |Yes|   |  Priority    |
-| [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) | Jong  |  Bin  | 07/27-7/28 | Open |No |No |   |  Priority    |
+| [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) | Fernando  |  Bin  | 07/27-7/28 | Open |No |No |   |  Priority    |
 | [#2753](https://github.com/ufs-community/ufs-weather-model/pull/2753) | Jong  |  Dusan  | 07/29 | Open |No |Yes|   |      |
-| [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) | Fernando  |  Ming  | 07/30 | Open |Yes |Yes|   |      |
+| [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) | Fernando  |  Dustin   | 7/30 | Open | Yes | Yes|  |  new input and case, MPAS   |
+| [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) | Jong  |  Daniel   | 8/1 | Open | No | Yes|   |   |
+| [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) | Fernando  |  Ming  | 08/04 | Open |Yes |Yes|   |      |
 
 
 ## Planned
@@ -19,5 +21,4 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) |   |  Ted  |  | Open |Yes |Yes|   |      |
-| [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) |   |  Dustin   | | Open | Yes | Yes|   new input and case, MPAS   |
-| [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) |   |  Daniel   | | Open | No | Yes|      |
+
