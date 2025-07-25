@@ -21,4 +21,5 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) |   |  Bin   | | Open | No | Yes|   new input   |
 | [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) |   |  Ted  |  | Open |Yes |Yes|   |      |
+| [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|   |   weekly run   |
 
