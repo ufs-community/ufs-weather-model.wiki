@@ -7,7 +7,7 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) + [#2849](https://github.com/ufs-community/ufs-weather-model/pull/2849)| Fernando  |  Ted /Bin | 08/04 | Open |Yes |Yes|   |  | priority to update MOM6 (G-W), add new case   |
+| [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) + [#2849](https://github.com/ufs-community/ufs-weather-model/pull/2849)| Fernando  |  Ted /Bin | 08/04 | Open |Yes |Yes|     | priority to update MOM6 (G-W), add new case   |
 | [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) | Jong  |  Bin   |08/05 | Open | No | Yes|   | priority, new input   |
 | [#2753](https://github.com/ufs-community/ufs-weather-model/pull/2753) | Jong  |  Dusan  | 08/06 | Open |No |Yes|   |      |
 | [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) | Fernando  |  Dustin   | 08/07 | Open | Yes | Yes|  |  new input and case, MPAS   |
