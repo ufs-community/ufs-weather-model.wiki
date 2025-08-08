@@ -7,8 +7,7 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2719](https://github.com/ufs-community/ufs-weather-model/pull/2719) + [#2849](https://github.com/ufs-community/ufs-weather-model/pull/2849)| Fernando  |  Ted /Bin | 08/04 | Open |Yes |Yes|     | priority to update MOM6 (G-W), add new case   |
-| [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) | Jong  |  Bin   |08/06 | Open | No | Yes|   | priority, new input   |
+| [#2584](https://github.com/ufs-community/ufs-weather-model/pull/2584) +  [#2850](https://github.com/ufs-community/ufs-weather-model/pull/2850)| Jong  |  Bin/Natalie   |08/06 | Open | No | Yes|   | priority, new input   |
 | [#2753](https://github.com/ufs-community/ufs-weather-model/pull/2753) | Fernando  |  Dusan  | 08/07 | Open |No |Yes|   |   priority   |
 | [#2836](https://github.com/ufs-community/ufs-weather-model/pull/2836) | Jong  |  Daniel  | 08/08 | Open |No |Yes|   |   priority   |
 | [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) | Fernando  |  Dustin   | 08/11 | Open | Yes | Yes|  |  new input and case, MPAS   |
