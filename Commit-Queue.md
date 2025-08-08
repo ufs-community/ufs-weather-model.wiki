@@ -23,4 +23,4 @@
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
 | [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) |   |  Brian  |  | Open |No |Yes|   LSM/LANDICE parameters      |
 | [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) |   |  Daniel   |  | Open | No | Yes|      |
-| [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) |   |  Ming  |  | Open |Yes |Yes|         |
+| [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) |   |  Ming  |  | Open |Yes |Yes|    GFS IAU reproducibility     |
