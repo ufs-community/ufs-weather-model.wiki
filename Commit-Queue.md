@@ -20,6 +20,6 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) |   |  Bin  | | Open |No |No |     Priority, WIP    |
-| [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|   |   weekly run   |
+| [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
 | [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) |   |  Brian  |  | Open |No |Yes|   |      |
 
