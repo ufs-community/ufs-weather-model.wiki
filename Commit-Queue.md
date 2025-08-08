@@ -11,8 +11,8 @@
 | [#2753](https://github.com/ufs-community/ufs-weather-model/pull/2753) | Fernando  |  Dusan  | 08/07 | Open |No |Yes|   |   priority   |
 | [#2836](https://github.com/ufs-community/ufs-weather-model/pull/2836) | Jong  |  Daniel  | 08/08 | Open |No |Yes|   |   priority   |
 | [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) | Fernando  |  Dustin   | 08/11 | Open | Yes | Yes|  |  new input and case, MPAS   |
-| [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) | Jong  |  Daniel   | 08/12 | Open | No | Yes|   |   |
-| [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) | Fernando  |  Ming  | 08/13 | Open |Yes |Yes|   |      |
+| [#2841](https://github.com/ufs-community/ufs-weather-model/pull/2841) + [#2852](https://github.com/ufs-community/ufs-weather-model/pull/2852)| Jong  |  Nick/Jessica   | 08/12 | Open | Yes | Yes|   | Priority  |
+| [#2851](https://github.com/ufs-community/ufs-weather-model/pull/2851) | Fernando  |  Ming  | 08/13 | Open |No |Yes|   |  Priority    |
 | [#2818](https://github.com/ufs-community/ufs-weather-model/pull/2818) | Jong  |  Dusan  | 08/14 | Open |No |No|   |      |
 | [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 08/15 | Open |No |Yes|   |   bug fixes ww3 parallel field output   |
 
@@ -22,4 +22,5 @@
 | [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) |   |  Bin  | | Open |No |No |     Priority, WIP    |
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
 | [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) |   |  Brian  |  | Open |No |Yes|   LSM/LANDICE parameters      |
-
+| [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) |   |  Daniel   |  | Open | No | Yes|      |
+| [#2784](https://github.com/ufs-community/ufs-weather-model/pull/2784) |   |  Ming  |  | Open |Yes |Yes|         |
