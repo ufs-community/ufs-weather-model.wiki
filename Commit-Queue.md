@@ -7,14 +7,14 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) | Fernando  |  Dustin   | 08/25 | Open | Yes | Yes|  |  new input and case, MPAS   |
 | [#2851](https://github.com/ufs-community/ufs-weather-model/pull/2851) | Fernando  |  Ming  | 08/19 | Open |No |Yes|   |  Priority for GFS   |
-| [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 08/20 | Open |No |Yes|   |   bug fixes ww3 parallel field output   |
-| [#2818](https://github.com/ufs-community/ufs-weather-model/pull/2818) | Jong  |  Dusan  | 08/21 | Open |No |No|   |      |
+| [#2818](https://github.com/ufs-community/ufs-weather-model/pull/2818) + [#2862](https://github.com/ufs-community/ufs-weather-model/pull/2862)| Jong  |  Dusan/Denise  | 08/22 | Open |No |No|   |      |
+| [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) | Fernando  |  Dustin   | 08/25 | Open | Yes | Yes|  |  new input and case, MPAS   |
+
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) |   |  Bin  | | Open |No |No |     Priority, WIP    |
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
-| [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) |   |  Brian  |  | Open |No |Yes|   LSM/LANDICE parameters      |
-| [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788) |   |  Daniel   |  | Open | No | Yes|      |
+| [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) + [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788)|   |  Brian/Daniel  |  | Open |No |Yes|   LSM/LANDICE and cdmbgwd setting      |
+| [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) |   |  Keston   |  | Open | No | Yes|  bug fixes ww3 parallel field output    |
