@@ -17,4 +17,4 @@
 | [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) |   |  Bin  | | Open |No |No |     Priority, WIP    |
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
 | [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) + [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788)|   |  Brian/Daniel  |  | Open |No |Yes|   LSM/LANDICE and cdmbgwd setting      |
-| [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) |   |  Keston   |  | Open | No | Yes|  bug fixes ww3 parallel field output    |
+| [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) |   |  Keston   |  | Open | No | Yes|  bug fixes ww3 parallel field output, WIP    |
