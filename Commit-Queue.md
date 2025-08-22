@@ -9,6 +9,7 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2818](https://github.com/ufs-community/ufs-weather-model/pull/2818) + [#2862](https://github.com/ufs-community/ufs-weather-model/pull/2862) + [#2802](https://github.com/ufs-community/ufs-weather-model/pull/2802)| Jong  |  Dusan/Denise/Gillian  | 08/22 | Open |No |No|   |      |
 | [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) + [#2634](https://github.com/ufs-community/ufs-weather-model/pull/2634)| Fernando  |  Dustin/Gillian   | 08/25 | Open | Yes | Yes|  |  new input and case, MPAS   |
+| [#2870](https://github.com/ufs-community/ufs-weather-model/pull/2870) | Jong  |  Wei   | 08/26 | Open | No | No|  |  add container modulefile   |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
