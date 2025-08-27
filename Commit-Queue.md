@@ -11,11 +11,11 @@
 | [#2780](https://github.com/ufs-community/ufs-weather-model/pull/2780) + [#2634](https://github.com/ufs-community/ufs-weather-model/pull/2634)| Fernando  |  Dustin/Gillian   | 08/25 | Open | Yes | Yes|  |  new input and case, MPAS   |
 | [#2870](https://github.com/ufs-community/ufs-weather-model/pull/2870) | Jong  |  Wei   | 08/26 | Open | No | No|  |  priority for UIFCW, add container modulefile   |
 | [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) + [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788)| Fernando  |  Brian/Daniel  | 08/27 | Open |No |Yes|   | LSM/LANDICE and cdmbgwd setting      |
-| [#2866](https://github.com/ufs-community/ufs-weather-model/pull/2866) | Jong  |  Jiande  | 09/01 | Open |No |Yes|   |      |
+| [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) | Jong  |  Bin  | 09/01 | Open |No |No|   |  Priority    |
+| [#2866](https://github.com/ufs-community/ufs-weather-model/pull/2866) | Fernando  |  Jiande  | 09/02 | Open |No |Yes|   |      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
-| [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) |   |  Bin  | | Open |No |No |     Priority, WIP    |
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
 | [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) |   |  Keston   |  | Open | No | Yes|  bug fixes ww3 parallel field output, WIP    |
