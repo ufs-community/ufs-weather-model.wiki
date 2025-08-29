@@ -13,6 +13,7 @@
 | [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) + [#2788](https://github.com/ufs-community/ufs-weather-model/pull/2788)| Fernando  |  Brian/Daniel  | 08/27 | Open |No |Yes|   | LSM/LANDICE and cdmbgwd setting      |
 | [#2806](https://github.com/ufs-community/ufs-weather-model/pull/2806) | Jong  |  Bin  | 09/02 | Open |No |Yes|   |  Priority    |
 | [#2866](https://github.com/ufs-community/ufs-weather-model/pull/2866) | Fernando  |  Jiande  | 09/03 | Open |No |Yes|   |      |
+| [#2872](https://github.com/ufs-community/ufs-weather-model/pull/2872) | Jong  |  Lisa  | 09/04 | Open |No |Yes|   |  Priority    |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
