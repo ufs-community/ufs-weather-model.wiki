@@ -17,5 +17,5 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
-| [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) |   |  Keston   |  | Open | No | Yes|  bug fixes ww3 parallel field output, WIP    |
+| [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) |   |  Keston   |  | Open | No | Yes|  bug fixes ww3 parallel field output    |
 | [#2689](https://github.com/ufs-community/ufs-weather-model/pull/2689) |   |  Denise  |  | Open |No |Yes|     depend on 2867   |
