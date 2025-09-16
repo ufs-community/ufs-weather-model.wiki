@@ -8,7 +8,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2866](https://github.com/ufs-community/ufs-weather-model/pull/2866) | Fernando  |  Jiande  | 09/11 | Merged |No |Yes|   |      |
-| [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) | Fernando  |  Brian  | 09/15 | Open |No |Yes|   | LSM/LANDICE and cdmbgwd setting      |
+| [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) | Fernando  |  Brian  | 09/15 | Merged |No |Yes|   | LSM/LANDICE and cdmbgwd setting      |
 | [#2867](https://github.com/ufs-community/ufs-weather-model/pull/2867) | Gillian  |  Denise  | 09/17 | Open |No |No|   |      |
 | [#2689](https://github.com/ufs-community/ufs-weather-model/pull/2689) | Gillian  |  Denise  | 09/18 | Open |No |Yes|   |      |
 | [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 09/19 | Open |No |Yes|   | bug fixes ww3 parallel field output     |
