@@ -18,3 +18,5 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
 
+## Older PRs to Process
+[Table tracking older PRs](https://github.com/orgs/ufs-community/projects/70/) and their status to prepare them for the commit queue. 
