@@ -9,7 +9,7 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2866](https://github.com/ufs-community/ufs-weather-model/pull/2866) | Fernando  |  Jiande  | 09/11 | Merged |No |Yes|   |      |
 | [#2772](https://github.com/ufs-community/ufs-weather-model/pull/2772) | Fernando  |  Brian  | 09/15 | Merged |No |Yes|   | LSM/LANDICE and cdmbgwd setting      |
-| [#2867](https://github.com/ufs-community/ufs-weather-model/pull/2867) | Gillian  |  Denise  | 09/17 | Open |No |No|   |      |
+| [#2867](https://github.com/ufs-community/ufs-weather-model/pull/2867) + [#2842](https://github.com/ufs-community/ufs-weather-model/pull/2842) | Gillian  |  Denise  | 09/17 | Open |No |No|   |      |
 | [#2689](https://github.com/ufs-community/ufs-weather-model/pull/2689) | Gillian  |  Denise  | 09/18 | Open |No |Yes|   |      |
 | [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 09/19 | Open |No |Yes|   | bug fixes ww3 parallel field output     |
 
@@ -18,5 +18,5 @@
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
 
-## Older PRs to Process
-[Table tracking older PRs](https://github.com/orgs/ufs-community/projects/70/) and their status to prepare them for the commit queue. 
+## PRs to Process/Evaluate
+[Table tracking other PRs](https://github.com/orgs/ufs-community/projects/70/) and their status to prepare them for the commit queue. 
