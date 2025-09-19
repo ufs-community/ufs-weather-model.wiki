@@ -11,6 +11,8 @@
 | [#2689](https://github.com/ufs-community/ufs-weather-model/pull/2689) | Gillian  |  Denise  | 09/18 | Open |No |Yes|   |      |
 | [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 09/19 | Open |No |Yes|   | bug fixes ww3 parallel field output     |
 | [#2406](https://github.com/ufs-community/ufs-weather-model/pull/2406) |   |  Dusan  | 09/22 | Open |No |No|   |      |
+| [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660) |   |  Grant  | 09/23 | Open |No |Yes|   |      |
+
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
