@@ -10,9 +10,14 @@
 | [#2866](https://github.com/ufs-community/ufs-weather-model/pull/2866) | Fernando  |  Jiande  | 09/11 | Merged |No |Yes|   |      |
 | [#2689](https://github.com/ufs-community/ufs-weather-model/pull/2689) | Gillian  |  Denise  | 09/18 | Open |No |Yes|   |      |
 | [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 09/19 | Open |No |Yes|   | bug fixes ww3 parallel field output     |
-| [#2406](https://github.com/ufs-community/ufs-weather-model/pull/2406) |   |  Dusan  | 09/22 | Open |No |No|   |      |
-| [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660) |   |  Grant  | 09/23 | Open |No |Yes|   |      |
-| [#2823](https://github.com/ufs-community/ufs-weather-model/pull/2823) |   |  Dustin  | 09/24 | Open |No |Yes|   |      |
+| [#2886](https://github.com/ufs-community/ufs-weather-model/pull/2886) |   | Mike   | 09/22 | Open |No |Yes|   |   high priority   |
+| [#2889](https://github.com/ufs-community/ufs-weather-model/pull/2889) |   | Nick   | 09/23 | Open |No |No|   |   high priority   |
+| [#2406](https://github.com/ufs-community/ufs-weather-model/pull/2406) |   |  Dusan  | 09/24 | Open |No |No|   |      |
+| [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660) |   |  Grant  | 09/25 | Open |No |Yes|   |      |
+| [#2823](https://github.com/ufs-community/ufs-weather-model/pull/2823) |   |  Dustin  | 09/29 | Open |No |Yes|   |      |
+| [#2880](https://github.com/ufs-community/ufs-weather-model/pull/2880) |   |  Dom  | 09/30 | Open |No |Yes|   |      |
+| [#2881](https://github.com/ufs-community/ufs-weather-model/pull/2881) |   |  Dustin  | 10/01 | Open |No |Yes|   |      |
+| [#2882](https://github.com/ufs-community/ufs-weather-model/pull/2882) |   |  Grant  | 10/02 | Open |No |No|   |      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
