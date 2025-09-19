@@ -18,6 +18,7 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    |
 | [#2749](https://github.com/ufs-community/ufs-weather-model/pull/2749) |   |  Daniel  |  | Open |Yes |Yes|     weekly run   |
+| [#2766](https://github.com/ufs-community/ufs-weather-model/pull/2766) |   |  Nick  |  | Open |No |No|       |
 
 ## PRs to Process/Evaluate
 [Table tracking other PRs](https://github.com/orgs/ufs-community/projects/70/) and their status to prepare them for the commit queue. 
