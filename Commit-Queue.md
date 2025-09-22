@@ -7,8 +7,6 @@
 ## Top of commit queue (meets requirements)
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
-| [#2866](https://github.com/ufs-community/ufs-weather-model/pull/2866) | Fernando  |  Jiande  | 09/11 | Merged |No |Yes|   |      |
-| [#2689](https://github.com/ufs-community/ufs-weather-model/pull/2689) | Gillian  |  Denise  | 09/18 | Merged |No |Yes|   |      |
 | [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 09/19 | Open |No |Yes|   | bug fixes ww3 parallel field output     |
 | [#2886](https://github.com/ufs-community/ufs-weather-model/pull/2886) | Gillian  | Mike   | 09/22 | Open |No |Yes|   |   high priority   |
 | [#2889](https://github.com/ufs-community/ufs-weather-model/pull/2889) | Jong  | Nick   | 09/23 | Open |No |No|   |   high priority   |
