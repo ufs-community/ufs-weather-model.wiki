@@ -1,9 +1,9 @@
 > [!WARNING]
-> Several RDHPCS will have machine downtime the week of Sept. 22: 
+> Several RDHPCS had machine downtime the week of Sept. 22: 
 > - **Gaea C6** (Sept. 22-24, for OS upgrade; Sept. 26 for spack-stack reinstallation)
 > - **Orion/Hercules** (Sept. 23-25 for machine and filesystem maintenance)
 > 
-> This will slow down WM PR testing/processing. 
+> This has slowed down WM PR testing/processing. Testing has resumed, but the Commit Queue timeline has been pushed back by approximately one week. 
 
 # UFS Weather Model Commit Queue
 * The issue numbers and pull request number below refer to the issues/PRs in the GitHub repository.
