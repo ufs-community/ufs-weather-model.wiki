@@ -11,8 +11,8 @@
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Component/Pre-test Review | Comment |
 | :--  | :---       | :---              | :---       | :---   | :---            | :---        | :---    | :---    | 
 | [#2444](https://github.com/ufs-community/ufs-weather-model/pull/2444) + [#2826](https://github.com/ufs-community/ufs-weather-model/pull/2826) | Fernando  |  Keston  | 09/30 | In Testing (combined into #2444) |No |Yes|   | bug fixes ww3 parallel field output     |
-| [#2886](https://github.com/ufs-community/ufs-weather-model/pull/2886) | Gillian  | Mike   | 09/26-29 | Merged |No |Yes|   |   high priority   |
-| [#2889](https://github.com/ufs-community/ufs-weather-model/pull/2889) | Jong  | Nick   | 09/26 | Merged |No |No|   |   high priority   |
+| [#2886](https://github.com/ufs-community/ufs-weather-model/pull/2886) | Gillian  | Mike   | 09/26 | Merged |No |Yes|   |   high priority   |
+| [#2889](https://github.com/ufs-community/ufs-weather-model/pull/2889) | Jong  | Nick   | 09/18 | Merged |No |No|   |   high priority   |
 | [#2913](https://github.com/ufs-community/ufs-weather-model/pull/2913) + [#2654](https://github.com/ufs-community/ufs-weather-model/pull/2654) + [#2902](https://github.com/ufs-community/ufs-weather-model/pull/2902) | Jong |  Daniel  | 10/1 | Open |No |Yes|   | high priority |
 | [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660) | Jong  |  Grant  | 10/2 | Open |No |Yes|   |      |
 | [#2823](https://github.com/ufs-community/ufs-weather-model/pull/2823) | Gillian  |  Dustin  | 10/3 | Open |No |Yes|   |      |
