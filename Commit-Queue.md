@@ -17,8 +17,8 @@
 | [#2660](https://github.com/ufs-community/ufs-weather-model/pull/2660) | Jong  |  Grant  | 10/2 | Open |No |Yes|   |      |
 | [#2823](https://github.com/ufs-community/ufs-weather-model/pull/2823) | Gillian  |  Dustin  | 10/3 | Open |No |Yes|   |      |
 | [#2880](https://github.com/ufs-community/ufs-weather-model/pull/2880) | Fernando  |  Dom  | 10/6 | Open |No |Yes|   |      |
-| [#2881](https://github.com/ufs-community/ufs-weather-model/pull/2881) | Gillian  |  Dustin  | 10/07 | Open |No |Yes|   |      |
-| [#2882](https://github.com/ufs-community/ufs-weather-model/pull/2882) | Fernando  |  Grant  | 10/08 | Open |No |No|   |      |
+| [#2881](https://github.com/ufs-community/ufs-weather-model/pull/2881) | Gillian  |  Dustin  | 10/7 | Open |No |Yes|   |      |
+| [#2882](https://github.com/ufs-community/ufs-weather-model/pull/2882) | Fernando  |  Grant  | 10/8 | Open |No |No|   |      |
 
 ## Planned
 | PR # | CM Assigned| Submitted by.	| Testing On | Status | New Input Data? | BL Changes? | Comment |
