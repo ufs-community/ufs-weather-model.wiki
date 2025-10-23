@@ -1,6 +1,6 @@
 # Welcome to the UFS Weather Model wiki!
 
-The `ufs-weather-model` repository contains the model code and external links needed to build the Unified Forecast System (UFS) atmospheric model ([fv3atm](https://github.com/NOAA-EMC/fv3atm)) and associated components, including ocean, wave, land, and aerosol models. This weather model is used in several of the UFS applications, including the the Short-Range Weather (SRW) Application and the Medium-Range Weather (MRW) Application.
+The `ufs-weather-model` repository contains the model code and external links needed to build the Unified Forecast System (UFS) atmospheric model ([ufsatm](https://github.com/NOAA-EMC/ufsatm)) and associated components, including ocean, wave, land, and aerosol models. This weather model is used in several of the UFS applications, such as the Short-Range Weather (SRW) Application. 
 
 This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section that leads users through a quick example. It also includes a [Developer Information](https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information) page with information on the Commit Queue, testing, and recent updates.
 
