@@ -15,7 +15,7 @@
   * [News](News)
   * [Making code changes in the UFS weather model using the GitHub repository](Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
   * [UFS weather model code commit tutorial recordings](UFS-weather-model-code-commit-tutorial-recordings)
-  * [Building model](Building-model)
+  * [Building the model](Building-model)
   * [Running regression tests](Running-regression-test-using-rt.sh)
   * [Regression Test Policy for Weather Model Platforms and Compilers](Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
   * [Running operational requirements tests](https://github.com/ufs-community/ufs-weather-model/wiki/Running-operational-requirements-tests)
