@@ -1,9 +1,6 @@
-This page is under construction
+## How to build the UFS Weather Model
 
-
-## How to build using build.sh from the top-level directory (ie, ``ufs-weather-model``)
-
-- build.sh is a simple wrapper that calls CMake build system
+The most straightforward way to run the UFS WM is to use the regression testing (RT) framework. The RT framework will load modulefiles, build (compile) the desired WM configuration, and run the test(s).  
 
 ### 1) load the required modules
 ```
@@ -19,7 +16,7 @@ This page is under construction
 
    * export before the call to build.sh, for example: 
 ```
-  export CMAKE_FLAGS="-DAPP=S2S -DCCPP_SUITES=FV3_GFS_2017_coupled,FV3_GFS_v16_coupled"
+  export CMAKE_FLAGS="-DAPP=S2S -DCCPP_SUITES=FV3_GFS_v17_coupled_p8"
   ./build.sh
 ```
   * build using one-line command, several examples:
@@ -33,7 +30,7 @@ Build the ufs-weather-model ATM app (standalone ATM):
 Build the ufs-weather-model ATMW app (standalone ATM with waves):
 
 ```
-    CMAKE_FLAGS="-DAPP=ATMW -DCCPP_SUITES=FV3_GFS_2017_coupled,FV3_GFS_v16_coupled" ./build.sh > output 2>&1 &
+    CMAKE_FLAGS="-DAPP=ATMW -DCCPP_SUITES=FV3_GFS_v17_p8" ./build.sh > output 2>&1 &
 ```
 
 Build the ufs-weather-model S2S app (atm/ice/ocean): 
