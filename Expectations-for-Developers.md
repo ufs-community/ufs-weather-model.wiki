@@ -12,6 +12,8 @@
 > Do NOT run with the `-c` option when producing the log and `test_changes.list` file that you plan to upload. 
 > Code managers need to see which tests (if any) will fail using the current baselines. Using the `-c` option will produce passes for baseline-changing tests, and the tests will not be added to `test_changes.list`.
 
+Code managers will recreate baselines when necessary as part of the PR merge process. Developers are welcome to test with `-c` and run against their newly created baselines using `-m` as part of their own testing process to ensure reproducibility, but the logs produced from these steps should not be the ones uploaded to the PR. 
+
 
 ## Review Expectations
 * Before we can schedule a PR for testing, all subcomponent PRs need to be approved.  
