@@ -14,18 +14,14 @@ The most straightforward way to run the UFS WM is to use the regression testing 
 ```
 ### 2) Build command, one line or multi-line
 
+The UFS Weather Model can be built in one of several configurations see the [configuration options](https://ufs-weather-model.readthedocs.io/en/develop/ConfigParameters.html#configuration-options) in the Users Guide (UG)  for common options. The CMAKE_FLAGS environment variable specifies which configuration to build using the -DAPP and -DCCPP_SUITES variables. Users set which components to build using -DAPP. Users select the CCPP suite(s) by setting the CCPP_SUITES environment variable at build time in order to have one or more CCPP physics suites available at runtime. Multiple suites can be set. Additional variables, such as -D32BIT=ON, can be set if the user chooses.
+
    * export before the call to build.sh, for example: 
 ```
   export CMAKE_FLAGS="-DAPP=S2S -DCCPP_SUITES=FV3_GFS_v17_coupled_p8"
   ./build.sh
 ```
-  * build using one-line command, several examples:
-
-Build the ufs-weather-model ATM app (standalone ATM):
-
-```
-    CMAKE_FLAGS="-DAPP=ATM -DCCPP_SUITES=FV3_GFS_v16" ./build.sh > output 2>&1 &
-```
+  * build using one-line command, for example:
 
 Build the ufs-weather-model ATMW app (standalone ATM with waves):
 
@@ -33,33 +29,7 @@ Build the ufs-weather-model ATMW app (standalone ATM with waves):
     CMAKE_FLAGS="-DAPP=ATMW -DCCPP_SUITES=FV3_GFS_v17_p8" ./build.sh > output 2>&1 &
 ```
 
-Build the ufs-weather-model S2S app (atm/ice/ocean): 
-```
-    CMAKE_FLAGS="-DAPP=S2S -DCCPP_SUITES=FV3_GFS_2017_coupled,FV3_GFS_v16_coupled" ./build.sh > output 2>&1 &
-```
-
-Build the ufs-weather-model S2S app (coupled atm/ice/ocean) with debugging flags turned on, with verbose build messages, using a single build job and a specified build directory:
-
-```
-   CMAKE_FLAGS="-DAPP=S2S -DDEBUG=ON -DCCPP_SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled" BUILD_VERBOSE=1 BUILD_JOBS=1 
-   BUILD_DIR=test_cpld ./build.sh > output 2>&1 &
-```
-
-Build the ufs-weather-model S2SW app (coupled atm/ice/ocean/waves):
- 
-```
-   CMAKE_FLAGS="-DAPP=S2SW -DCCPP_SUITES=FV3_GFS_2017_coupled,FV3_GFS_2017_satmedmf_coupled,FV3_GFS_v15p2_coupled,FV3_GFS_v16beta_coupled" ./build.sh >output 2>&1 &
-```
-
-Build the ufs-weather-model NemsDATM app (NemsDATM/ocean/ice): 
-
-```
-   CMAKE_FLAGS="-DAPP=DATM_NEMS" ./build.sh >output 2>&1 &
-```
-
-In each case, the executable will be build/ufs_model. The CCPP_SUITES file used must be an existing SDF. To be sure you are using a current SDF, reference the available options in tests/rt.conf or check the files located in ``FV3/ccpp/suites``.
-
-If you edit source code files, just run the same command again. CMake does not need to be cleaned (as much).
+In each case, the executable will be build/ufs_model. The CCPP_SUITES file used must be an existing SDF. To ensure you are using a current SDF, refer to the available options in tests/rt.conf or check the files in ``ufsatm/ccpp/suites``.
 
 ## compile.sh
 - File location is `ufs-weather-model/tests`
