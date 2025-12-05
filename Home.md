@@ -15,7 +15,6 @@ Depending on what you are doing, you may need different versions of the User's G
 | [Tag ufs-srw-v3.0.0-doc](https://ufs-weather-model.readthedocs.io/en/release-public-v3.0.0/) | Documentation for the version of the UFS WM used in the most recent [SRW App release (v3.0.0)](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0) |
 | [Tag ufs-srw-v2.2.0-doc]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.2.0-doc/) | Documentation for the version of the UFS WM used in the [SRW App release (v2.2.0)](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) |
 | [Tag ufs-srw-v2.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.1.0/) | Documentation for the version of the UFS WM used in the [SRW App v2.1.0 release](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.1.0) |
-| [Tag ufs-v1.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-v1.1.0) | Documentation for the version of the UFS WM used in the [MRW App v1.1.0](https://github.com/ufs-community/ufs-mrweather-app/releases/tag/ufs-v1.1.0) and the [Graduate Student Test](https://github.com/ufs-community/ufs-weather-model/wiki/Graduate-Student-Test%3A-Weather-Model-CCN-Experiment). |
 
 You can also get expert help through a user support forum set up specifically for the UFS Weather Model.
 
