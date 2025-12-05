@@ -102,7 +102,7 @@ Then press the `i` key (for insert) and paste compile and run information into t
 COMPILE | atm_dyn32 | intel | -DAPP=ATM -DCCPP_SUITES=FV3_GFS_v16 -D32BIT=ON | | fv3 |
 RUN | control_c48  | + <machine>   | baseline |
 ```
-where `<machine>` refers to your machine name. Valid machine names are: Acorn, WCOSS2, Gaea, Hera, Jet, S4, Orion, Hercules, Derecho, Stampede, Expanse, Discover, NOAA Cloud. Press the `esc` key, and then type `:wq` to save and quit the file editor.
+where `<machine>` refers to your machine name. Valid machine names are: Acorn, WCOSS2, GaeaC6, Ursa, S4, Orion, Hercules, Derecho, Discover, NOAA Cloud. Press the `esc` key, and then type `:wq` to save and quit the file editor.
 
 In `rt.sh`, users may also need to modify `dprefix` so that the script creates experiment directories in the correct location. 
 
