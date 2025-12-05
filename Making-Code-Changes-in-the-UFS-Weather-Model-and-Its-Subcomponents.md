@@ -159,7 +159,7 @@ All development on the [ufs-weather-model] repository **MUST** have a correspond
     MACHINE_ID=<machine>
     source ./module-setup.sh
     module use $PWD/modulefiles
-    module load ufs_<machine>.<compiler> (i.e. ufs_orion.intel, ufs_hera.intel, ufs_hera.gnu)
+    module load ufs_<machine>.<compiler> (i.e. ufs_orion.intel, ufs_ursa.intel, ufs_ursa.gnu)
     ```
 * Setting flags:
     * Export before the call to `build.sh`:
