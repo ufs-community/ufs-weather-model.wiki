@@ -16,7 +16,6 @@ Users who want to request a feature enhancement or the addition of a new feature
 * [Commit Queue](https://github.com/ufs-community/ufs-weather-model/wiki/Commit-Queue)
 * [UFS Weather Model Project Board](https://github.com/orgs/ufs-community/projects/70/views/4)
 * [WCOSS2/Acorn Library Install Status](https://github.com/ufs-community/ufs-weather-model/wiki/WCOSS2-Acorn-Library-Install-Status)
-* [News](https://github.com/ufs-community/ufs-weather-model/wiki/News)
 * [Making code changes in the UFS weather model using the GitHub repository](https://github.com/ufs-community/ufs-weather-model/wiki/Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
 * [UFS weather model code commit tutorial recordings](https://github.com/ufs-community/ufs-weather-model/wiki/UFS-weather-model-code-commit-tutorial-recordings)
 * [Building model](https://github.com/ufs-community/ufs-weather-model/wiki/Building-model)
