@@ -59,7 +59,7 @@ The [ufs-weather-model] uses a CMake build environment which parallels well with
 * [AQM](/NOAA-EMC/AQM)
 * **CDEPS-interface**
   * [CDEPS](/NOAA-EMC/CDEPS)
-* [fv3atm](/NOAA-EMC/fv3atm)
+* [ufsatm](/NOAA-EMC/ufsatm)
   * [GFDL_atmos_cubed_sphere](/NOAA-EMC/GFDL_atmos_cubed_sphere)
   * [ccpp-framework](/NCAR/ccpp-framework)
   * [ccpp-physics](/NCAR/ccpp-physics)
@@ -190,29 +190,29 @@ When doing development work in subcomponents, you need to create a fork of the s
     * Go to your fork in GitHub and edit your `.gitmodules` file.
     * If you made changes in ufsatm that you want to bring in to the [ufs-weather-model], you would edit:
         ```
-        [submodule "FV3"]
-        path = FV3
-        url = https://github.com/NOAA-EMC/fv3atm
+        [submodule "UFS"]
+        path = UFS
+        url = https://github.com/NOAA-EMC/ufsatm
         branch = develop
         ```
-    * such that you comment out the url and branch lines and add the appropriate information from your personal fork of fv3atm to look like this:
+    * such that you comment out the url and branch lines and add the appropriate information from your personal fork of ufsatm to look like this:
         ```
-        [submodule "FV3"]
-        path = FV3
-        #url = https://github.com/NOAA-EMC/fv3atm
+        [submodule "UFS"]
+        path = UFS
+        #url = https://github.com/NOAA-EMC/ufsatm
         #branch = develop
-        url = https://github.com/<your_github_username>/fv3atm
+        url = https://github.com/<your_github_username>/ufsatm
         branch = <your branch name>
         ```
     * then `clone`, `checkout`, and `submodule update` as previously instructed.
 * If you have already used `clone` and `submodule update` locally:
     * You should update your `.gitmodules` file locally with the same changes indicated above:
-    * cd into your FV3 directory:
-        ```cd FV3```
+    * cd into your ufsatm directory:
+        ```cd ufsatm```
     * update your remotes
         ```
         git remote rename origin upstream
-        git remote add origin https://github.com/<your_github_username>/fv3atm
+        git remote add origin https://github.com/<your_github_username>/ufsatm
         ```
     * checkout your branch
         ```
