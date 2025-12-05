@@ -188,7 +188,7 @@ When doing development work in subcomponents, you need to create a fork of the s
 ### Bringing in your changes
 * If you have not yet cloned your fork locally using `git clone`:
     * Go to your fork in GitHub and edit your `.gitmodules` file.
-    * If you made changes in fv3atm that you want to bring in to the [ufs-weather-model], you would edit:
+    * If you made changes in ufsatm that you want to bring in to the [ufs-weather-model], you would edit:
         ```
         [submodule "FV3"]
         path = FV3
