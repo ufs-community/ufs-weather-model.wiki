@@ -5,7 +5,7 @@
   ./rt.sh -a <account> -e
   ```
 * Commit and push the updated `test_changes.list` file. 
-* Commit and push the log file (`RegressionTests_<machine>.log`). In the case of baseline changes, this log file will show failures, but this is fine as long as the failures are reasonable (e.g., a comparison failure because a test has baseline updates). It is the developer's responsibility to assess whether the failures are reasonable and whether code is scientifically valid. 
+* Commit and push the log file (`RegressionTests_<machine>.log` -- under `ufs-weather-model/tests/logs`). In the case of baseline changes, this log file will show failures, but this is fine as long as the failures are reasonable (e.g., a comparison failure because a test has baseline updates). It is the developer's responsibility to assess whether the failures are reasonable and whether code is scientifically valid. 
 * Exceptions: Regression testing is not required for WM-level text-only changes, such as documentation updates, or for updates to the WM CI, which do not touch the model code. 
 
 > [!IMPORTANT]
@@ -18,9 +18,10 @@ Code managers will recreate baselines when necessary as part of the PR merge pro
 ## Review Expectations
 Before we can schedule a PR for testing: 
 * All subcomponent PRs must be approved with the correct number of reviewers on each. 
-* Push a log with results from a run of the full RT suite on the most recent code. 
-  * No increased warnings or remarks
-* Push `test_changes.list` (even if empty)
+* Pretesting must be complete: 
+  * Push a log (`RegressionTests_<machine>.log`) with results from a run of the full RT suite _on the most recent code_. 
+    * No increased warnings or remarks
+  * Push `test_changes.list` (even if empty)
 * Fill out PR template. The PR should include: 
   * Description
   * _**Commit message**_
