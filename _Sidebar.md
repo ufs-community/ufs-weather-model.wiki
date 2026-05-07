@@ -17,7 +17,6 @@
   * [Running regression tests](Running-regression-test-using-rt.sh)
   * [Regression Test Policy for Weather Model Platforms and Compilers](Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
   * [Running operational requirements tests](https://github.com/ufs-community/ufs-weather-model/wiki/Running-operational-requirements-tests)
-  * [Porting to a new machine](Porting-to-a-new-machine)
 ---
 ### [UFS](/ufs-community/ufs/wiki)
 #### Applications (include workflow)
