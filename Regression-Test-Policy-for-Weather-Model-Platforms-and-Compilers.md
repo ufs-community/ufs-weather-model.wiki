@@ -1,6 +1,6 @@
 The regression test policy for the UFS Weather Model (WM) follows the general principles outlined in the [Regression Test Policy for UFS Platforms and Compilers](https://github.com/ufs-community/ufs/wiki/Regression-Test-Policy-for-UFS-Platforms-and-Compilers). The details for the UFS Weather Model are outlined below.
 
-Currently, the UFS WM supports the Tier-1 platforms listed below. Although plans are under consideration for adding Gaea C6, Ursa, and Rhea, these platforms are not yet supported for the UFS WM. 
+Currently, the UFS WM supports the Tier-1 platforms listed below. 
 
 # Tier-1 platforms
 Note that EPIC program support for Jet has ended. See the announcement [here](https://github.com/ufs-community/ufs-weather-model/discussions/2593). Additionally, support for Gaea C5 has ended. 
