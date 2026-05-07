@@ -1,5 +1,5 @@
 ## Testing
-For information on testing the `ufs-weather-model`, refer to the [regression test (RT) wiki](https://github.com/ufs-community/ufs-weather-model/wiki/Running-regression-test-using-rt.sh) and the [UFS WM User's Guide](https://ufs-weather-model.readthedocs.io/en/develop/BuildingAndRunning.html#running-the-model).
+For information on testing the `ufs-weather-model`, refer to the [Test Configuration](https://ufs-weather-model.readthedocs.io/en/develop/BuildingAndRunning.html#test-configuration). 
 
 ## Developer Support
 ### Questions
