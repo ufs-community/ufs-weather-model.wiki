@@ -9,7 +9,7 @@ Note that EPIC program support for Jet has ended. See the announcement [here](ht
 | ----------| ------------------------ | ------------- | ------ |
 | NOAA WCOSS2 with default Intel 19 software stack | EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Ursa** with default Intel OneAPI 2024.2.1 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
-| NOAA RDHPC **Hera** with GNU 13.3.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
+| NOAA RDHPC **Ursa** with GNU 12.4.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hercules** with default Intel 2021.9.0 software stack| EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Hercules** with GNU 12.2.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Gaea (C6)** with default Intel 2023.2.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
