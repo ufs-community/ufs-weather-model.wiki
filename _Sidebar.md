@@ -11,14 +11,12 @@
 ### [[Developer Information|https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information]]
   * [Commit Queue](Commit-Queue)
   * [Expectations for Developers](Expectations-for-Developers)
-  * [WCOSS2/Acorn Library Install Status](WCOSS2-Acorn-Library-Install-Status)
   * [Making code changes in the UFS weather model using the GitHub repository](Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
   * [UFS weather model code commit tutorial recordings](UFS-weather-model-code-commit-tutorial-recordings)
   * [Building the model](Building-model)
   * [Running regression tests](Running-regression-test-using-rt.sh)
   * [Regression Test Policy for Weather Model Platforms and Compilers](Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
   * [Running operational requirements tests](https://github.com/ufs-community/ufs-weather-model/wiki/Running-operational-requirements-tests)
-  * [Porting to a new machine](Porting-to-a-new-machine)
 ---
 ### [UFS](/ufs-community/ufs/wiki)
 #### Applications (include workflow)

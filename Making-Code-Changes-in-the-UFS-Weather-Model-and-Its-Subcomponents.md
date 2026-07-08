@@ -65,8 +65,6 @@ The [ufs-weather-model] uses a CMake build environment which parallels well with
   * [ccpp-physics](/NCAR/ccpp-physics)
   * [upp](/NOAA-EMC/UPP)
 * [GOCART](/GEOS-ESM/GOCART)
-* **HYCOM-interface**
-  * [HYCOM](/NOAA-EMC/HYCOM-src)
 * [stochastic_physics](/noaa-psd/stochastic_physics)
 * [WW3](/NOAA-EMC/WW3)
 * **MOM6-interface**
@@ -227,7 +225,7 @@ When doing development work in subcomponents, you need to create a fork of the s
     cd tests
     ./rt.sh -e -a <account> 
     ```
-* For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section of the wiki.  
+* For an in-depth tutorial on Regression Testing please see the [Regression Testing](https://ufs-weather-model.readthedocs.io/en/develop/BuildingAndRunning.html#using-the-regression-test-script) section of the User's Guide.  
 
 ### Adding a new test in rt.conf
 `rt.conf` contains test cases with operational or pre-operational model configurations. All the tests in `rt.conf` will be tested in every code update. Below are the requirements to add a feature test in `rt.conf`:  
@@ -243,19 +241,19 @@ Once all of your commits have been completed and you have passed all the regress
     ```shell
     git remote -v
     ```
-    * You should see something like the following if it is already setup correctly:
+    * You should see something like the following if it is already set up correctly:
     ```shell
     upstream        https://github.com/ufs-community/ufs-weather-model (fetch)  
     upstream        https://github.com/ufs-community/ufs-weather-model (push)  
     origin  https://github.com/your_github_account/ufs-weather-model (fetch)  
     origin  https://github.com/your_github_account/ufs-weather-model (push)
     ```  
-1. If you are missing upstream then you need to setup your remotes to add the authoritative repository:
+1. If you are missing upstream, then you need to set up your remotes to add the authoritative repository:
     ```shell
     git remote add upstream https://github.com/ufs-community/ufs-weather-model
     ```
    Upstream remote may be used to sync your feature branch with the latest develop/master branch in the official repository
-1. Lastly, you should check again to make sure your remotes look like above.
+1. Lastly, you should check again to make sure your remotes look like the ones above.
     
 ### Pushing Changes
 * Push all your commits to your fork.
