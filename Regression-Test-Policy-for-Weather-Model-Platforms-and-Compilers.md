@@ -14,7 +14,6 @@ Note that EPIC program support for Jet has ended. See the announcement [here](ht
 | NOAA RDHPC **Hercules** with GNU 12.2.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
 | NOAA RDHPC **Gaea (C6)** with default Intel 2023.2.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | MSU **Orion** with default Intel 2021.9.0 software stack | EPIC/EMC | EPIC/EMC-PROD tests (rt.conf) | Implemented |
-| NCAR CISL **Derecho** with default Intel 2021.10.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 | AWS with docker container using GNU 9.3.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
 
 # Status of supported software library stack 
@@ -58,12 +57,18 @@ Note that EPIC program support for Jet has ended. See the announcement [here](ht
 
 | Platform  | Responsibility for tests | Test coverage | Status |
 | ----------| ------------------------ | ------------- | ------ |
+| NCAR CISL **Derecho** with default Intel 2021.10.0 software stack | EPIC/EMC | EMC-PROD tests (rt.conf) | Implemented |
+
+# Tier-3 platforms
+
+| Platform  | Responsibility for tests | Test coverage | Status |
+| ----------| ------------------------ | ------------- | ------ |
 | Linux platforms with GNU 9.1.0 compiler and MPICH 3.3.1 MPI library (cloud platforms?) | TBD | TBD | Implemented |
 | Linux platforms with Intel 19 compiler and MVAPICH2 2.3.2 MPI library (cloud platforms?) | TBD | TBD | Implemented |
 | macOS platforms with LLVM clang 9.x.y + GNU gfortran 9.m.n compiler and mpich 3.r.s MPI library | TBD | TBD | Implemented |
 | macOS platforms with GNU gcc+gfortran 9.x.y and mpich 3.r.s MPI library | TBD | TBD  | Implemented |
 
-# Tier-3 platforms
+# Tier-4 platforms
 
 * Linux platforms with other combinations and/or other versions of the Intel or GNU compiler and MPI libraries than those listed above.
 * NAG compiler.
