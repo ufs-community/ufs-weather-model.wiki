@@ -1,4 +1,8 @@
 ## Testing Expectations
+### Scientific Testing
+In general, developers are responsible for ensuring that their developments have been tested for scientific validity. Different subcomponents may have different policies or require different types of tests, so the WM does not enforce any specific testing. It is expected that subcomponent CMs have done their due diligence when approving a subcomponent PR. 
+
+### Required WM RT Testing
 * Run the full RT suite, preferably on Ursa, Hercules, or Derecho (unless changes are specific to a different machine).
   Developers often choose to add the `-e` or `-r` options, too, to expedite testing:
   ```
@@ -22,6 +26,7 @@ Before we can schedule a PR for testing:
   * Push a log (`RegressionTests_<machine>.log`) with results from a run of the full RT suite _on the most recent code_. 
     * No increased warnings or remarks
   * Push `test_changes.list` (even if empty)
+* CI must be passing at all levels, or the failure must be expected/allowable and noted on the PR. 
 * Fill out PR template. The PR should include: 
   * Description
   * _**Commit message**_
