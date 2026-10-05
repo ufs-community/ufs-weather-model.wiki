@@ -11,7 +11,7 @@
 ### [[Developer Information|https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information]]
   * [Commit Queue](Testing-Expectations-&-Commit-Queue)
   * [Expectations for Developers](Expectations-for-Developers)
-  * [Regression Test Policy for Weather Model Platforms and Compilers](Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
+  * [Supported Platforms](Regression-Test-Policy-for-Weather-Model-Platforms-and-Compilers)
   * [Making code changes in the UFS weather model using the GitHub repository](Making-code-changes-in-the-UFS-weather-model-and-its-subcomponents)
   * [UFS weather model code commit tutorial recordings](UFS-weather-model-code-commit-tutorial-recordings)
   * [Building the model](Building-model)
