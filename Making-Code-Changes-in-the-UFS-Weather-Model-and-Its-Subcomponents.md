@@ -59,14 +59,12 @@ The [ufs-weather-model] uses a CMake build environment which parallels well with
 * [AQM](/NOAA-EMC/AQM)
 * **CDEPS-interface**
   * [CDEPS](/NOAA-EMC/CDEPS)
-* [fv3atm](/NOAA-EMC/fv3atm)
+* [ufsatm](/NOAA-EMC/ufsatm)
   * [GFDL_atmos_cubed_sphere](/NOAA-EMC/GFDL_atmos_cubed_sphere)
   * [ccpp-framework](/NCAR/ccpp-framework)
   * [ccpp-physics](/NCAR/ccpp-physics)
   * [upp](/NOAA-EMC/UPP)
 * [GOCART](/GEOS-ESM/GOCART)
-* **HYCOM-interface**
-  * [HYCOM](/NOAA-EMC/HYCOM-src)
 * [stochastic_physics](/noaa-psd/stochastic_physics)
 * [WW3](/NOAA-EMC/WW3)
 * **MOM6-interface**
@@ -159,7 +157,7 @@ All development on the [ufs-weather-model] repository **MUST** have a correspond
     MACHINE_ID=<machine>
     source ./module-setup.sh
     module use $PWD/modulefiles
-    module load ufs_<machine>.<compiler> (i.e. ufs_orion.intel, ufs_hera.intel, ufs_hera.gnu)
+    module load ufs_<machine>.<compiler> (i.e. ufs_orion.intel, ufs_ursa.intel, ufs_ursa.gnu)
     ```
 * Setting flags:
     * Export before the call to `build.sh`:
@@ -188,31 +186,31 @@ When doing development work in subcomponents, you need to create a fork of the s
 ### Bringing in your changes
 * If you have not yet cloned your fork locally using `git clone`:
     * Go to your fork in GitHub and edit your `.gitmodules` file.
-    * If you made changes in fv3atm that you want to bring in to the [ufs-weather-model], you would edit:
+    * If you made changes in ufsatm that you want to bring in to the [ufs-weather-model], you would edit:
         ```
-        [submodule "FV3"]
-        path = FV3
-        url = https://github.com/NOAA-EMC/fv3atm
+        [submodule "UFS"]
+        path = UFS
+        url = https://github.com/NOAA-EMC/ufsatm
         branch = develop
         ```
-    * such that you comment out the url and branch lines and add the appropriate information from your personal fork of fv3atm to look like this:
+    * such that you comment out the url and branch lines and add the appropriate information from your personal fork of ufsatm to look like this:
         ```
-        [submodule "FV3"]
-        path = FV3
-        #url = https://github.com/NOAA-EMC/fv3atm
+        [submodule "UFS"]
+        path = UFS
+        #url = https://github.com/NOAA-EMC/ufsatm
         #branch = develop
-        url = https://github.com/<your_github_username>/fv3atm
+        url = https://github.com/<your_github_username>/ufsatm
         branch = <your branch name>
         ```
     * then `clone`, `checkout`, and `submodule update` as previously instructed.
 * If you have already used `clone` and `submodule update` locally:
     * You should update your `.gitmodules` file locally with the same changes indicated above:
-    * cd into your FV3 directory:
-        ```cd FV3```
+    * cd into your ufsatm directory:
+        ```cd ufsatm```
     * update your remotes
         ```
         git remote rename origin upstream
-        git remote add origin https://github.com/<your_github_username>/fv3atm
+        git remote add origin https://github.com/<your_github_username>/ufsatm
         ```
     * checkout your branch
         ```
@@ -227,7 +225,7 @@ When doing development work in subcomponents, you need to create a fork of the s
     cd tests
     ./rt.sh -e -a <account> 
     ```
-* For an in-depth tutorial on Regression Testing please see the [Regression Testing](Running-regression-test-using-rt.sh) section of the wiki.  
+* For an in-depth tutorial on Regression Testing please see the [Regression Testing](https://ufs-weather-model.readthedocs.io/en/develop/BuildingAndRunning.html#using-the-regression-test-script) section of the User's Guide.  
 
 ### Adding a new test in rt.conf
 `rt.conf` contains test cases with operational or pre-operational model configurations. All the tests in `rt.conf` will be tested in every code update. Below are the requirements to add a feature test in `rt.conf`:  
@@ -243,19 +241,19 @@ Once all of your commits have been completed and you have passed all the regress
     ```shell
     git remote -v
     ```
-    * You should see something like the following if it is already setup correctly:
+    * You should see something like the following if it is already set up correctly:
     ```shell
     upstream        https://github.com/ufs-community/ufs-weather-model (fetch)  
     upstream        https://github.com/ufs-community/ufs-weather-model (push)  
     origin  https://github.com/your_github_account/ufs-weather-model (fetch)  
     origin  https://github.com/your_github_account/ufs-weather-model (push)
     ```  
-1. If you are missing upstream then you need to setup your remotes to add the authoritative repository:
+1. If you are missing upstream, then you need to set up your remotes to add the authoritative repository:
     ```shell
     git remote add upstream https://github.com/ufs-community/ufs-weather-model
     ```
    Upstream remote may be used to sync your feature branch with the latest develop/master branch in the official repository
-1. Lastly, you should check again to make sure your remotes look like above.
+1. Lastly, you should check again to make sure your remotes look like the ones above.
     
 ### Pushing Changes
 * Push all your commits to your fork.
