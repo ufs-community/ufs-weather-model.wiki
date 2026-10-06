@@ -1,6 +1,6 @@
 # Welcome to the UFS Weather Model wiki!
 
-The `ufs-weather-model` repository contains the model code and external links needed to build the Unified Forecast System (UFS) atmospheric model ([ufsatm](https://github.com/NOAA-EMC/ufsatm)) and associated components, including ocean, wave, land, and aerosol models. This weather model is used in several of the UFS applications, such as the Short-Range Weather (SRW) Application. 
+The `ufs-weather-model` repository contains the model code and external links needed to build the Unified Forecast System (UFS) atmospheric model ([ufsatm](https://github.com/NOAA-EMC/ufsatm)) and associated components, including ocean, wave, land, and aerosol models. This weather model is used in several of the UFS applications. 
 
 This wiki includes a [Getting Started](https://github.com/ufs-community/ufs-weather-model/wiki/Getting-Started) section that leads users through a quick example. It also includes a [Developer Information](https://github.com/ufs-community/ufs-weather-model/wiki/Developer-Information) page with information on the Commit Queue, testing, and recent updates.
 
@@ -13,8 +13,6 @@ Depending on what you are doing, you may need different versions of the User's G
 | :---    | :--- |
 | [Develop](https://ufs-weather-model.readthedocs.io/en/develop/) | Documentation for the head of the development branch. This may have gaps and errors. | 
 | [Tag ufs-srw-v3.0.0-doc](https://ufs-weather-model.readthedocs.io/en/release-public-v3.0.0/) | Documentation for the version of the UFS WM used in the most recent [SRW App release (v3.0.0)](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v3.0.0) |
-| [Tag ufs-srw-v2.2.0-doc]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.2.0-doc/) | Documentation for the version of the UFS WM used in the [SRW App release (v2.2.0)](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.2.0) |
-| [Tag ufs-srw-v2.1.0]( https://ufs-weather-model.readthedocs.io/en/ufs-srw-v2.1.0/) | Documentation for the version of the UFS WM used in the [SRW App v2.1.0 release](https://github.com/ufs-community/ufs-srweather-app/releases/tag/ufs-srw-v2.1.0) |
 
 You can also get expert help through a user support forum set up specifically for the UFS Weather Model.
 
