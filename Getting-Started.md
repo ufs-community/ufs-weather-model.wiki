@@ -57,25 +57,25 @@ The above commands do not require a GitHub account, but it is strongly recommend
 
 ## 3. Download Data
 
-The UFS Weather Model maintains regression test (RT) data on all Tier-1 systems and in a publicly available [data bucket](https://registry.opendata.aws/noaa-ufs-regtests/). Users on Tier-1 systems do not need to download data for existing RTs. Users on non-Tier-1 systems can find and download data for the most recent version of the RTs in the data bucket. For example, to run the `control_c48` test on a system with Intel compilers, users could run: 
+The UFS Weather Model maintains regression test (RT) data on all Tier-1 systems and in a publicly available [data bucket](https://registry.opendata.aws/noaa-ufs-regtests/). Users on Tier-1 systems do not need to download data for existing RTs. Users on non-Tier-1 systems can find and download data for the most recent version of the RTs in the data bucket. For example, to run the `control_c48` test on a system with Intel OneAPI compilers, users could run: 
 
 ```
 mkdir data
 cd data
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/atmf000.nc
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/atmf024.nc
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/sfcf000.nc
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/sfcf024.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/atmf000.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/atmf024.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/sfcf000.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/sfcf024.nc
 
 mkdir RESTART
 cd RESTART
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.coupler.res
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.fv_core.res.nc
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.fv_core.res.tile#.nc
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.fv_srf_wnd.res.tile#.nc
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.fv_tracer.res.tile#.nc
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.phy_data.tile#.nc
-wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20240301/control_c48_intel/RESTART/20210323.060000.sfc_data.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/RESTART/20210323.060000.coupler.res
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/RESTART/20210323.060000.fv_core.res.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/RESTART/20210323.060000.fv_core.res.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/RESTART/20210323.060000.fv_srf_wnd.res.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/RESTART/20210323.060000.fv_tracer.res.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/RESTART/20210323.060000.phy_data.tile#.nc
+wget https://noaa-ufs-regtests-pds.s3.amazonaws.com/develop-20261104/control_c48_oneapi/RESTART/20210323.060000.sfc_data.tile#.nc
 ```
 Note that users will need to replace `develop-20240301` in the path with the date for the data they wish to download, and the `wget` commands ending in `tile#.nc` will each need to be run 6 times, replacing `tile#.nc` with `tile1.nc`, `tile2.nc`, etc., through `tile6.nc`. Users can check the RT script they want to run for the list of data files they will need (see, e.g., list of files in the [control_c48 LIST_FILES](https://github.com/ufs-community/ufs-weather-model/blob/develop/tests/tests/control_c48) variable). 
 
@@ -99,7 +99,7 @@ vim my_rt.conf
 Then press the `i` key (for insert) and paste compile and run information into the file. This example uses the `control_c48` test:
 ```
 ### ATM tests ###
-COMPILE | atm_dyn32 | intel | -DAPP=ATM -DCCPP_SUITES=FV3_GFS_v16 -D32BIT=ON | | fv3 |
+COMPILE | atm_dyn32 | oneapi | -DAPP=ATM -DCCPP_SUITES=FV3_GFS_v16 -D32BIT=ON | | fv3 |
 RUN | control_c48  | + <machine>   | baseline |
 ```
 where `<machine>` refers to your machine name. Valid machine names are: Acorn, WCOSS2, GaeaC6, Ursa, S4, Orion, Hercules, Derecho, Discover, NOAA Cloud. Press the `esc` key, and then type `:wq` to save and quit the file editor.
